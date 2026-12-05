@@ -140,7 +140,7 @@ window.PROJECTS = [
 
 /* Places on the globe. pending:true = confirmed place, project details to come. */
 window.PLACES = {
- eg:{lat:30.04,lon:31.24,n:{en:'Egypt',ar:'مصر'},note:{en:'Home base, Cairo',ar:'المقر: القاهرة'}},
+ eg:{lat:30.04,lon:31.24,n:{en:'Egypt',ar:'مصر'},note:{en:'Work for clients in Egypt',ar:'أعمال لعملاء في مصر'}},
  sa:{lat:24.71,lon:46.68,n:{en:'Saudi Arabia',ar:'السعودية'}},
  qa:{lat:25.29,lon:51.53,n:{en:'Qatar',ar:'قطر'}},
  ae:{lat:25.2,lon:55.27,n:{en:'UAE',ar:'الإمارات'}},
