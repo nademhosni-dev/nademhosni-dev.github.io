@@ -5,6 +5,9 @@
    featured: true = shows big in the top grid
    ============================================================ */
 window.PROJECTS = [
+ {id:'fruit-benefits', s:{en:"Kids learn best when the lesson sings. I turned the benefits of fruit into a cast of superhero fruit characters and a catchy Arabic song, built the film from short AI-assisted clips into one continuous story, and tuned the pacing and music so children watch to the end.",ar:"الأطفال يتعلمون أفضل عندما يغني الدرس. حوّلت فوائد الفواكه إلى شخصيات فواكه خارقة وأغنية عربية جذابة، وبنيت الفيلم من مقاطع قصيرة بمساعدة الذكاء الاصطناعي في قصة واحدة متصلة، وضبطت الإيقاع والموسيقى حتى يشاهد الأطفال حتى النهاية."},  videos:['1252975758:8b3448666e'], country:null, tag:'kids',
+  t:{en:'The Benefits of Fruits: Kids Educational Song',ar:'فوائد الفواكه: أغنية تعليمية للأطفال'},
+  a:{en:'A cheerful kids educational video where superhero fruit characters teach healthy eating through song.',ar:'فيديو تعليمي مبهج للأطفال تعلّم فيه شخصيات فواكه خارقة عادات الأكل الصحي عبر الأغنية.'}},
  {id:'judicial-training', videos:['1252969187:7460a19478'], country:'ae', tag:'elearning',
   t:{en:'Judicial Training Center: Trainee Training',ar:'مركز التدريب العدلي: تدريب المتدربين'},
   a:{en:'A training-skills film for the Judicial Training Center: a presenter on camera with animated line icons and step markers that walk through training basics, learning theories, communication and trainer skills.',ar:'فيلم عن مهارات التدريب لمركز التدريب العدلي: مقدّم أمام الكاميرا مع أيقونات خطية متحركة ومؤشرات خطوات تشرح أساسيات التدريب ونظريات التعلم والتواصل ومهارات المدرّب.'},
