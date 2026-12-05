@@ -78,6 +78,10 @@ window.PROJECTS = [
  {id:'child-protection', s:{en:"A sensitive subject that has to be clear and gentle. I developed the characters and the illustrated world, used AI to widen the range of visuals, and animated and refined the result by hand so the message lands with care.",ar:"موضوع حساس يجب أن يكون واضحًا ولطيفًا. طورت الشخصيات والعالم المرسوم، واستعنت بالذكاء الاصطناعي لتوسيع نطاق الصور، ثم حرّكت النتيجة وصقلتها يدويًا لتصل الرسالة بعناية."},  videos:['1252913302'], country:'qa', featured:true, tag:'ai',
   t:{en:'Child Protection Awareness: AI-Assisted 2D Animation',ar:'التوعية بحماية الطفل: أنيميشن ثنائي الأبعاد بمساعدة الذكاء الاصطناعي'},
   a:{en:'AI-assisted 2D animation for a child protection awareness campaign.',ar:'أنيميشن ثنائي الأبعاد بمساعدة الذكاء الاصطناعي لحملة توعية بحماية الطفل.'}},
+ {id:'english-learning', videos:['1252976903:9a3d814c87','1252976932:c98e30bac1','1252981801:017ba1f213'], country:['eg','us'], tag:'elearning',
+  t:{en:'English-titled Learning Videos: Social Skills',ar:'فيديوهات تعليمية بعناوين إنجليزية: مهارات اجتماعية'},
+  a:{en:'Three animated learning videos on resolving conflict, understanding social anxiety and active listening, shown with Arabic subtitles and a sign-language interpreter on screen.',ar:'ثلاثة فيديوهات تعليمية متحركة عن حل الخلافات وفهم القلق الاجتماعي والاستماع الفعّال، تُعرض بترجمة عربية ومترجم لغة إشارة على الشاشة.'},
+  s:{en:"Social skills are easier to learn from a story than from a rule. Each video follows animated characters through a real situation, an argument, a moment of anxiety, a conversation where nobody listens, and the lesson lands on screen with short text. Arabic subtitles and a sign-language interpreter make it reachable for more viewers.",ar:"المهارات الاجتماعية أسهل في التعلم من قصة منها من قاعدة. كل فيديو يتابع شخصيات متحركة في موقف حقيقي: جدال، لحظة قلق، حوار لا يستمع فيه أحد، وتظهر الفكرة على الشاشة بنص قصير. الترجمة العربية ومترجم لغة الإشارة يجعلانه متاحًا لمشاهدين أكثر."}},
  {id:'know-ademy', s:{en:"Malware and cybersecurity are hard to explain in words. I turned them into illustrated characters and short scenes in Arabic, then tuned each scene until the idea was clear in one viewing.",ar:"البرمجيات الخبيثة والأمن السيبراني صعبة الشرح بالكلام. حوّلتها إلى شخصيات مرسومة ومشاهد قصيرة بالعربية، ثم ضبطت كل مشهد حتى تصل الفكرة من أول مشاهدة."},  videos:['1252936163'], country:'eg', featured:true, tag:'elearning',
   t:{en:'Know Ademy: E-learning Explainer',ar:'نو أكاديمي: شرح تعليمي'},
   a:{en:'Arabic e-learning animation with illustrated characters explaining malware and cybersecurity concepts.',ar:'أنيميشن تعليمي بالعربي بشخصيات مرسومة يشرح البرمجيات الخبيثة ومفاهيم الأمن السيبراني.'}},
@@ -144,7 +148,8 @@ window.PLACES = {
  az:{lat:40.41,lon:49.87,n:{en:'Azerbaijan',ar:'أذربيجان'},note:{en:'Fashion retail training films',ar:'أفلام تدريب لبراند أزياء'}},
  am:{lat:40.18,lon:44.51,n:{en:'Armenia',ar:'أرمينيا'},note:{en:'Fashion retail training films',ar:'أفلام تدريب لبراند أزياء'}},
  sy:{lat:33.51,lon:36.29,n:{en:'Syria',ar:'سوريا'},note:{en:'New project coming soon',ar:'مشروع جديد قريبًا'}},
- kz:{lat:51.16,lon:71.43,n:{en:'Kazakhstan',ar:'كازاخستان'},note:{en:'Fashion retail training films',ar:'أفلام تدريب لبراند أزياء'}}
+ kz:{lat:51.16,lon:71.43,n:{en:'Kazakhstan',ar:'كازاخستان'},note:{en:'Fashion retail training films',ar:'أفلام تدريب لبراند أزياء'}},
+ us:{lat:38,lon:-97,n:{en:'United States',ar:'الولايات المتحدة'},note:{en:'English-titled learning videos',ar:'فيديوهات تعليمية بعناوين إنجليزية'}}
 };
 
 window.TAGS = {
