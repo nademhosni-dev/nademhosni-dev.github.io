@@ -24,7 +24,7 @@ const I={
   lead:'أكثر من 8 سنوات آخذ المشروع من الفكرة الأولى حتى النسخة النهائية: الفكرة والسكربت والتصميم والأنيميشن والتسليم. محتوى تعليمي وأفلام براند وحملات وأعمال تفاعلية لعملاء في الخليج، بالذكاء الاصطناعي في خط الإنتاج ويد بشرية على كل لقطة.',
   seeWork:'شاهد الأعمال ▶',wa:'كلّمني واتساب',s1:'سنوات إدارة فنية',s2:'فيلم منشور',s3:'دول اشتغلت فيها',st1:'إدارة فنية',st2:'موشن وتفاعلي',st3:'مصنوع للخليج',
   workH:'الأعمال',workP:'اضغط على أي فيلم لتشاهده. كل مشروع هنا حقيقي ومنفّذ لعملاء حقيقيين.',more:'عرض كل الأفلام',less:'عرض أقل',
-  worldH:'صُنع هنا، يُشاهد هناك',worldP:'شاهد الكرة الأرضية تدور وتنفتح إلى خريطة. اضغط على أي دبوس لترى الأعمال.',
+  worldH:'صُنع هنا، يُشاهد هناك',worldP:'اضغط على أي دبوس لترى أعمال تلك الدولة.',
   aboutH:'أهلًا، أنا نديم',
   about1:'أنا مدير فني، وآخذ المشروع من أول فكرة حتى الملف النهائي: الفكرة والسكربت والشكل والأنيميشن والمونتاج.',
   about2:'أغلب أعمالي محتوى تعليمي بالعربية وأفلام براند وحملات وشروحات لجهات حكومية وجامعات وبنوك وعلامات تجارية في السعودية وقطر والإمارات وغيرها. منذ أكثر من 5 سنوات أدير المشاريع من الألف إلى الياء بنفسي، وأعمل أيضًا في الهوية والسوشيال ميديا.',
@@ -43,6 +43,7 @@ let tag='all',expanded=false,selPlace=null;
 const T=k=>I[lang][k];
 const P=window.PROJECTS,PL=window.PLACES;
 {const e=document.querySelector('[data-count="24"]');if(e){const n=P.reduce((a,p)=>a+p.videos.length,0);e.dataset.count=n;e.textContent=n}}
+{const e=document.querySelector('[data-i="s3"]');const b=e&&e.previousElementSibling;if(b){const n=new Set(P.flatMap(p=>[].concat(p.country||[]))).size;b.dataset.count=n;b.textContent=n}}
 
 function applyLang(){
  const h=document.documentElement;h.lang=lang;h.dir=lang==='ar'?'rtl':'ltr';localStorage.setItem('lang',lang);
