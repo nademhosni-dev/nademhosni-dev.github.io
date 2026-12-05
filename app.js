@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const WA='https://wa.me/201110245336';
 const I={
  en:{skip:'Skip to work',logoName:'Nadeem Hosni',nWork:'Work',nWorld:'World',nAbout:'About',nTools:'Tools',nAi:'AI',nHire:'Start a project',langBtn:'عربي',
-  bub:'Coffee ☕ → frames → repeat',kicker:'Art director · Cairo · idea to final cut',h1a:'I make ideas',h1b:'move.',
+  bub:'Coffee ☕ → frames → repeat',kicker:'Every frame tells a story',h1a:'I make ideas',h1b:'move.',
   lead:'8+ years taking projects from the first idea to the final cut: concept, script, design, animation and delivery. E-learning, brand films, campaigns and interactive work for clients across the Gulf, with AI in the pipeline and a human hand on every frame.',
   seeWork:'Watch the work ▶',wa:'Say hi on WhatsApp',s1:'years directing',s2:'films online',s3:'countries worked in',st1:'Art direction',st2:'Motion & interactive',st3:'Cairo → Gulf',
   workH:'The work',workP:'Tap any film to play it. Every project here is real, made for real clients.',more:'Show all films',less:'Show fewer',
@@ -20,7 +20,7 @@ const I={
   films:'films',soon:'Details coming soon',waMsg:'Hi Nadeem, I saw your portfolio and I would like to talk about a project.',waMsgP:'Hi Nadeem, I watched "%s" on your portfolio and I would like something similar.',
   ribbon:['Art Direction','Brand Films','E-learning','Campaigns','Interactive','Branding & Social','AI-assisted','Arabic + English']},
  ar:{skip:'تخطَّ إلى الأعمال',logoName:'نديم حسني',nWork:'الأعمال',nWorld:'العالم',nAbout:'نبذة',nTools:'الأدوات',nAi:'الذكاء الاصطناعي',nHire:'ابدأ مشروع',langBtn:'EN',
-  bub:'قهوة ☕ ← فريمات ← تكرار',kicker:'مدير فني · القاهرة · من الفكرة للنسخة النهائية',h1a:'أخلّي الأفكار',h1b:'تتحرك.',
+  bub:'قهوة ☕ ← فريمات ← تكرار',kicker:'كل فريم بيحكي',h1a:'أخلّي الأفكار',h1b:'تتحرك.',
   lead:'أكثر من 8 سنوات آخذ المشروع من الفكرة الأولى حتى النسخة النهائية: الفكرة والسكربت والتصميم والأنيميشن والتسليم. محتوى تعليمي وأفلام براند وحملات وأعمال تفاعلية لعملاء في الخليج، بالذكاء الاصطناعي في خط الإنتاج ويد بشرية على كل لقطة.',
   seeWork:'شاهد الأعمال ▶',wa:'كلّمني واتساب',s1:'سنوات إدارة فنية',s2:'فيلم منشور',s3:'دول اشتغلت فيها',st1:'إدارة فنية',st2:'موشن وتفاعلي',st3:'القاهرة ← الخليج',
   workH:'الأعمال',workP:'اضغط على أي فيلم لتشاهده. كل مشروع هنا حقيقي ومنفّذ لعملاء حقيقيين.',more:'عرض كل الأفلام',less:'عرض أقل',
@@ -115,7 +115,7 @@ function renderPlace(){
  $$('#placeCard .pl button').forEach(b=>b.onclick=()=>openProject(b.dataset.id));
 }
 function selectPlace(k){selPlace=selPlace===k?null:k;renderChips();renderPlace();$$('.pin').forEach(p=>p.classList.toggle('on',p.dataset.k===selPlace))}
-const LAB={eg:'l',sa:'l',qa:'b',ae:'r',jo:'l',sy:'t',az:'r',am:'l',kz:'t'};
+const LAB={eg:'l',sa:'l',qa:'b',ae:'r',jo:'l',sy:'t',az:'r',am:'l',kz:'t',us:'r'};
 function buildPins(){
  $('#pins').innerHTML=Object.keys(PL).map(k=>`<button class="pin" data-k="${k}" aria-label="${PL[k].n.en}"><span class="dot"></span><span class="lb ${LAB[k]}"></span></button>`).join('');
  $$('.pin').forEach(p=>p.onclick=()=>selectPlace(p.dataset.k));
@@ -153,39 +153,33 @@ function frame(now){
  const spinP=easeOut(clamp(p/.42)),e=REDUCE?1:easeBack(clamp((p-.40)/.38));
  if(p<.03)idle+=dt*25;
  const narrow=W<700;
- const S={cx:W/2,cy:H/2,R:Math.min(W,H)*.42,lat0:20*RAD,lon0:(45-(1-spinP)*540+idle),e,flon:narrow?48:46,flat:narrow?38:37.6,k:narrow?W/46:Math.min(W/62,(H-70)/32)};
+ const S={cx:W/2,cy:H/2,R:Math.min(W,H)*.42,lat0:20*RAD,lon0:(45-(1-spinP)*540+idle),e,flon:-32,flat:34,k:Math.min(W/196,(H-50)/62)};
  ctx.setTransform(DPR,0,0,DPR,0,0);ctx.clearRect(0,0,W,H);
  // ocean morph: circle -> full panel
  const ee=clamp(e,0,1.0),ex=Math.min(e,1.04);
  const gw=S.R*2,gh=S.R*2;const pw=gw+(W-6-gw)*ex,ph2=gh+(H-6-gh)*ex;
  const rad=S.R+(24-S.R)*clamp(ex);
- ctx.fillStyle='#4aa8ff';ctx.strokeStyle='rgba(120,200,255,.55)';ctx.lineWidth=1.5;
+ ctx.lineWidth=1.5;
  ctx.save();ctx.translate(S.cx,S.cy);
- ctx.save();ctx.shadowColor='rgba(53,160,255,.55)';ctx.shadowBlur=50;ctx.beginPath();ctx.roundRect(-pw/2,-ph2/2,pw,ph2,rad);ctx.fillStyle='#0a1233';ctx.fill();ctx.restore();
- ctx.beginPath();ctx.roundRect(-pw/2,-ph2/2,pw,ph2,rad);{const og=ctx.createRadialGradient(S.cx-pw*.1,S.cy-ph2*.15,10,S.cx,S.cy,Math.max(pw,ph2)*.6);og.addColorStop(0,'#14275f');og.addColorStop(1,'#070d26');ctx.fillStyle=og;ctx.fill();ctx.stroke();}
+  ctx.beginPath();ctx.roundRect(-pw/2,-ph2/2,pw,ph2,rad);ctx.fillStyle='#cfe3f2';ctx.fill();ctx.strokeStyle='rgba(30,60,100,.35)';ctx.stroke();
  ctx.clip();
  ctx.translate(-S.cx,-S.cy);
- // soft shine on globe
- if(ee<1){const g=ctx.createRadialGradient(S.cx-S.R*.4,S.cy-S.R*.45,S.R*.1,S.cx,S.cy,S.R);g.addColorStop(0,'rgba(120,190,255,.28)');g.addColorStop(.5,'rgba(255,255,255,0)');g.addColorStop(1,'rgba(27,27,47,.18)');ctx.globalAlpha=1-ee;ctx.fillStyle=g;ctx.fillRect(0,0,W,H);ctx.globalAlpha=1}
  // graticule feel in flat state
  // land dots
- function draw(list,r,alphaMul,off,dense){
-  const sets=[[],[]];
+ function draw(list,r,alphaMul,off,skipBox){
+  ctx.fillStyle='#6f9a73';
   for(let i=0;i<list.length;i++){
-   const d=list[i],q=proj(d[0]+off,d[1]+off,S);
+   const d=list[i];
+   if(skipBox&&d[0]>7&&d[0]<85&&d[1]>7&&d[1]<61)continue;
+   const q=proj(d[0]+off,d[1]+off,S);
    if(q.x<-20||q.x>W+20||q.y<-20||q.y>H+20)continue;
    if(!q.front&&e<.12)continue;
-   const hsh=Math.sin(d[0]*12.9898+d[1]*78.233)*43758.5453;
-   sets[(hsh-Math.floor(hsh))<.05?1:0].push(q.x,q.y,q.vis*alphaMul);
+   ctx.globalAlpha=q.vis*alphaMul;ctx.beginPath();ctx.arc(q.x,q.y,r,0,6.2832);ctx.fill();
   }
-  [['#2fc4f0',0],['#ff7ae0',1]].forEach(([col,k])=>{
-   const arr=sets[k];ctx.fillStyle=col;ctx.shadowColor=col;ctx.shadowBlur=dense?0:6;
-   for(let j=0;j<arr.length;j+=3){ctx.globalAlpha=arr[j+2];ctx.beginPath();ctx.arc(arr[j],arr[j+1],r,0,6.2832);ctx.fill()}ctx.shadowBlur=0;
-  });
  }
  const gl=1-clamp(ee*1.6);
- if(gl>0.01)draw(LAND,S.R*.0125*gl+S.k*.5*ee,gl,1,false);
- if(ee>0.02)draw(window.LAND2,S.k*.2*ee,clamp((ee-.05)*1.3),0,true);
+ draw(LAND,S.R*.0125+(S.k*.95-S.R*.0125)*ee,1,1,ee>0.5);
+ if(ee>0.02)draw(window.LAND2,S.k*.5*ee,clamp((ee-.05)*1.3),0,false);
  ctx.globalAlpha=1;ctx.restore();
  // pins
  $$('.pin').forEach(el=>{
