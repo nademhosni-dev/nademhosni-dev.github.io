@@ -42,6 +42,7 @@ let lang=(new URLSearchParams(location.search).get('lang')||localStorage.getItem
 let tag='all',expanded=false,selPlace=null;
 const T=k=>I[lang][k];
 const P=window.PROJECTS,PL=window.PLACES;
+{const e=document.querySelector('[data-count="24"]');if(e){const n=P.reduce((a,p)=>a+p.videos.length,0);e.dataset.count=n;e.textContent=n}}
 
 function applyLang(){
  const h=document.documentElement;h.lang=lang;h.dir=lang==='ar'?'rtl':'ltr';localStorage.setItem('lang',lang);
