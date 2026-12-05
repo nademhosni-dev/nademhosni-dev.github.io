@@ -124,13 +124,13 @@ html[dir=rtl] .wiggle{animation-name:nudgeR}@keyframes nudgeR{0%,100%{transform:
 .stage{position:relative;z-index:2;min-height:0}
 #globe{position:absolute;inset:0;width:100%;height:100%}
 #pins{position:absolute;inset:0;pointer-events:none}
-.pin{position:absolute;pointer-events:auto;transform:translate(-50%,-50%);background:none;border:0;cursor:pointer;font-family:var(--fb);opacity:0;transition:opacity .4s}
-.pin .dot{position:relative;display:block;width:14px;height:14px;margin:auto;background:#e0453a;border:2px solid #fff;border-radius:50%;transition:transform .3s var(--bounce)}
+.pin{position:absolute;pointer-events:auto;transform:translate(-50%,-100%);background:none;border:0;cursor:pointer;padding:0;font-family:var(--fb);opacity:0;transition:opacity .4s}
+.pin .dot{position:relative;display:block;width:20px;height:20px;margin:0 auto;background:#d93a2f;border:2px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 1px 3px rgba(0,0,0,.35);transition:transform .3s var(--bounce)}.pin .dot::after{content:'';position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px 0 0 -3px;background:#fff;border-radius:50%}
 @keyframes ping{from{transform:scale(.4);opacity:1}to{transform:scale(1.8);opacity:0}}
 .pin .lb{position:absolute;white-space:nowrap;font-size:.78rem;font-weight:600;background:#fff;color:#12203a;border:1px solid rgba(0,0,0,.2);border-radius:99px;padding:1px 11px;top:50%;transform:translateY(-50%)}
 .pin .lb.l{inset-inline-end:26px}.pin .lb.r{inset-inline-start:26px}.pin .lb.t{top:-26px;inset-inline-start:50%;transform:translateX(-50%)}.pin .lb.b{top:30px;inset-inline-start:50%;transform:translateX(-50%)}
 html[dir=rtl] .pin .lb.t,html[dir=rtl] .pin .lb.b{transform:translateX(50%)}
-.pin:hover .dot,.pin.on .dot{transform:scale(1.5)}
+.pin:hover .dot,.pin.on .dot{transform:rotate(-45deg) scale(1.25)}
 .chips{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .chips button{font:500 .85rem var(--fb);color:var(--tx);background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:99px;padding:5px 15px;cursor:pointer;transition:all .25s}
 .chips button:hover{border-color:var(--cy);box-shadow:0 0 18px rgba(53,220,255,.3)}.chips button.on{color:#050816;background:linear-gradient(120deg,var(--cy),var(--mi));border-color:transparent}.chips button small{opacity:.65;font-weight:500}
