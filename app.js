@@ -7,7 +7,7 @@ const I={
   lead:'8+ years turning scripts into animation that people actually watch to the end. E-learning, brand films and promos for clients across the Gulf, with AI in the pipeline and a human hand on every frame.',
   seeWork:'Watch the work ▶',wa:'Say hi on WhatsApp',s1:'years animating',s2:'films online',s3:'countries worked in',st1:'After Effects',st2:'2D / Motion',st3:'Cairo → Gulf',
   workH:'The work',workP:'Tap any film to play it. Every project here is real, made for real clients.',more:'Show all films',less:'Show fewer',
-  worldH:'Made here, watched there',worldP:'Scroll to spin the globe and unfold the map. Tap a pin to see the work.',
+  worldH:'Made here, watched there',worldP:'Watch the globe spin and unfold into the map. Tap a pin to see the work.',
   aboutH:"Hi, I'm Nadeem",
   about1:"I'm a motion graphics designer and 2D animator in Cairo. I take a script, a pile of ideas or a boring topic and turn it into something that moves, explains and sticks.",
   about2:'Most of my work is Arabic e-learning, brand films and promos for government bodies, universities, banks and brands in Saudi Arabia, Qatar, the UAE and beyond. For 5+ years I have produced brand films solo, from idea to final export.',
@@ -24,7 +24,7 @@ const I={
   lead:'أكثر من 8 سنوات في تحويل النصوص إلى أنيميشن يتابعه الناس للنهاية. محتوى تعليمي وأفلام براند وإعلانات لعملاء في الخليج، بالذكاء الاصطناعي في خط الإنتاج ويد بشرية على كل لقطة.',
   seeWork:'شاهد الأعمال ▶',wa:'كلّمني واتساب',s1:'سنوات أنيميشن',s2:'فيلم منشور',s3:'دول اشتغلت فيها',st1:'أفتر إفكتس',st2:'ثنائي الأبعاد / موشن',st3:'القاهرة ← الخليج',
   workH:'الأعمال',workP:'اضغط على أي فيلم لتشاهده. كل مشروع هنا حقيقي ومنفّذ لعملاء حقيقيين.',more:'عرض كل الأفلام',less:'عرض أقل',
-  worldH:'صُنع هنا، يُشاهد هناك',worldP:'مرّر لتدوير الكرة الأرضية وفتح الخريطة. اضغط على أي دبوس لترى الأعمال.',
+  worldH:'صُنع هنا، يُشاهد هناك',worldP:'شاهد الكرة الأرضية تدور وتنفتح إلى خريطة. اضغط على أي دبوس لترى الأعمال.',
   aboutH:'أهلًا، أنا نديم',
   about1:'أنا مصمم موشن جرافيك ومحرك ثنائي الأبعاد من القاهرة. آخذ نصًا أو أفكارًا متناثرة أو موضوعًا ثقيلًا وأحوّله إلى شيء يتحرك ويشرح ويبقى في الذاكرة.',
   about2:'أغلب أعمالي محتوى تعليمي بالعربية وأفلام براند وإعلانات لجهات حكومية وجامعات وبنوك وعلامات تجارية في السعودية وقطر والإمارات وغيرها. منذ أكثر من 5 سنوات أنتج أفلام البراند بمفردي، من الفكرة حتى التسليم.',
@@ -115,7 +115,7 @@ function renderPlace(){
  $$('#placeCard .pl button').forEach(b=>b.onclick=()=>openProject(b.dataset.id));
 }
 function selectPlace(k){selPlace=selPlace===k?null:k;renderChips();renderPlace();$$('.pin').forEach(p=>p.classList.toggle('on',p.dataset.k===selPlace))}
-const LAB={eg:'l',sa:'l',qa:'b',ae:'r',jo:'l',az:'r',am:'l',kz:'t'};
+const LAB={eg:'l',sa:'l',qa:'b',ae:'r',jo:'l',sy:'t',az:'r',am:'l',kz:'t'};
 function buildPins(){
  $('#pins').innerHTML=Object.keys(PL).map(k=>`<button class="pin" data-k="${k}" aria-label="${PL[k].n.en}"><span class="dot"></span><span class="lb ${LAB[k]}"></span></button>`).join('');
  $$('.pin').forEach(p=>p.onclick=()=>selectPlace(p.dataset.k));
@@ -125,14 +125,14 @@ function layoutPins(){$$('.pin').forEach(p=>p.querySelector('.lb').textContent=P
 /* globe */
 const cv=$('#globe'),ctx=cv.getContext('2d');let W=0,H=0,DPR=1;
 function size(){DPR=Math.min(devicePixelRatio||1,2);const r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*DPR;cv.height=H*DPR}
-addEventListener('resize',size);
+addEventListener('resize',()=>{size();settled=false});let settled=false;
 const LAND=window.LAND,RAD=Math.PI/180;
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 const easeOut=t=>1-Math.pow(1-t,3);
 const easeBack=t=>{const c1=1.4,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
 const REDUCE=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const WP=new URLSearchParams(location.search).get('wp');
-function progress(){if(WP!==null)return +WP;const w=$('#world'),r=w.getBoundingClientRect();const total=w.offsetHeight-innerHeight;return clamp(-r.top/total)}
+let T0=null;function progress(){if(WP!==null)return +WP;if(T0===null)T0=performance.now();return clamp((performance.now()-T0)/7000)}
 let tPrev=performance.now(),idle=0;
 function proj(lon,lat,S){
  // S: {R,cx,cy,lon0,lat0,e,k,fx,fy}
@@ -148,6 +148,7 @@ function frame(now){
  const dt=(now-tPrev)/1000;tPrev=now;
  const sr=$('#stage').getBoundingClientRect();if(sr.bottom<0||sr.top>innerHeight)return;
  if(!W)size();
+ if(settled)return;
  const p=REDUCE?1:progress();
  const spinP=easeOut(clamp(p/.42)),e=REDUCE?1:easeBack(clamp((p-.40)/.38));
  if(p<.03)idle+=dt*25;
@@ -193,6 +194,7 @@ function frame(now){
   el.style.opacity=show?1:0;el.style.pointerEvents=show?'auto':'none';
   el.style.left=q.x+'px';el.style.top=q.y+'px';
  });
+ if(p>=1&&e>=.99)settled=true;
 }
 window.addEventListener('load',()=>{size()});
 window.VMETA={};

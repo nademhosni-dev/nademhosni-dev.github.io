@@ -116,7 +116,7 @@ html[dir=rtl] .wiggle{animation-name:nudgeR}@keyframes nudgeR{0%,100%{transform:
 .hidden{display:none!important}
 
 /* world */
-.world{height:360vh;position:relative}
+.world{position:relative}
 .world-sticky{position:sticky;top:0;height:100vh;padding:86px clamp(14px,4vw,60px) 16px;display:grid;grid-template-rows:auto 1fr auto auto;gap:12px;background:radial-gradient(70% 70% at 50% 50%,#0e1740,#060914 75%);border-block:1px solid var(--line);overflow:hidden}
 .world-sticky::before{content:"";position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 80px 90px,#9db7ff,transparent),radial-gradient(1.5px 1.5px at 140px 50px,#fff,transparent),radial-gradient(1px 1px at 60px 140px,#ffd1f4,transparent);background-size:170px 170px;opacity:.5;animation:stars 90s linear infinite;pointer-events:none}
 @keyframes stars{to{background-position:170px 340px}}
