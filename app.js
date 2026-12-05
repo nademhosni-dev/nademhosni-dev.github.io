@@ -144,6 +144,12 @@ function proj(lon,lat,S){
  const e=S.e;
  return {x:S.cx+gx*(1-e)+fx*e,y:S.cy+gy*(1-e)+fy*e,front,vis:front?1:clamp((e-.1)/.5)};
 }
+let GC=null,GX=null,GI=null,TEX=null,TD=null;
+function ensureTex(){if(TEX)return;TEX=document.createElement('canvas');TEX.width=2048;TEX.height=1024;const c=TEX.getContext('2d');
+ c.fillStyle='#e8e5d8';c.strokeStyle='#9aa89a';c.lineWidth=1;c.lineJoin='round';
+ const X=lon=>(lon+180)/360*2048,Y=lat=>(90-lat)/180*1024;
+ window.POLY.forEach(r=>{c.beginPath();r.forEach((p,j)=>{j?c.lineTo(X(p[0]),Y(p[1])):c.moveTo(X(p[0]),Y(p[1]))});c.closePath();c.fill();c.stroke()});
+ TD=c.getImageData(0,0,2048,1024).data}
 function frame(now){
  requestAnimationFrame(frame);
  const dt=(now-tPrev)/1000;tPrev=now;
@@ -166,23 +172,32 @@ function frame(now){
  ctx.clip();
  ctx.translate(-S.cx,-S.cy);
  // graticule feel in flat state
- // land: real country outlines
- ctx.fillStyle='#e8e5d8';ctx.strokeStyle='#9aa89a';ctx.lineWidth=.7;ctx.lineJoin='round';
- const P=window.POLY;
- for(let i=0;i<P.length;i++){
-  const r=P[i];ctx.beginPath();let any=false;
-  for(let j=0;j<r.length;j++){
-   const g=proj(r[j][0],r[j][1],Object.assign({},S,{e:0})),f=proj(r[j][0],r[j][1],Object.assign({},S,{e:1}));
-   let gx=g.x,gy=g.y;if(!g.front){const dx=gx-S.cx,dy=gy-S.cy,m=Math.hypot(dx,dy)||1;gx=S.cx+dx/m*S.R;gy=S.cy+dy/m*S.R}
-   const x=gx*(1-e)+f.x*e,y=gy*(1-e)+f.y*e;
-   if(j===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
-  }
-  ctx.closePath();ctx.fill();ctx.stroke();
+ // land: real country outlines, drawn from an equirectangular texture
+ ensureTex();
+ const eC=clamp(e);
+ if(eC<1){
+  const R=Math.round(S.R),D=R*2;
+  if(!GC||GC.width!==D){GC=document.createElement('canvas');GC.width=GC.height=D;GX=GC.getContext('2d');GI=GX.createImageData(D,D)}
+  const px=GI.data,cl=Math.cos(S.lat0),sl=Math.sin(S.lat0),TW=TEX.width,TH=TEX.height;let o=0;
+  for(let j=0;j<D;j++){const y=-(j+.5-R)/R;for(let i=0;i<D;i++,o+=4){const x=(i+.5-R)/R,r2=x*x+y*y;
+   if(r2>=1){px[o+3]=0;continue}
+   const z=Math.sqrt(1-r2),sp=y*cl+z*sl,cd=z*cl-y*sl;
+   const lat=Math.asin(sp)/RAD;let lon=S.lon0+Math.atan2(x,cd)/RAD;lon=((lon+180)%360+360)%360-180;
+   const tx=Math.min(TW-1,Math.max(0,((lon+180)/360*TW)|0)),ty=Math.min(TH-1,Math.max(0,((90-lat)/180*TH)|0));
+   const t=(ty*TW+tx)*4;px[o]=TD[t];px[o+1]=TD[t+1];px[o+2]=TD[t+2];px[o+3]=TD[t+3];
+  }}
+  GX.putImageData(GI,0,0);
+  ctx.globalAlpha=1-eC;ctx.drawImage(GC,S.cx-R,S.cy-R);
+ }
+ if(eC>0){
+  const sc=.55+.45*Math.min(1,eC/.9);const kk=S.k*sc;
+  ctx.globalAlpha=Math.min(1,eC*1.4);
+  ctx.drawImage(TEX,S.cx+(-180-S.flon)*kk,S.cy-(90-S.flat)*kk,360*kk,180*kk);
  }
  ctx.globalAlpha=1;ctx.restore();
  // pins
  $$('.pin').forEach(el=>{
-  const pl=PL[el.dataset.k],q=proj(pl.lon,pl.lat,S);
+  const pl=PL[el.dataset.k],q=proj(pl.lon,pl.lat,e>.82?Object.assign({},S,{e:1}):S);
   const show=e>.82&&q.x>10&&q.x<W-10&&q.y>30&&q.y<H-6;
   el.style.opacity=show?1:0;el.style.pointerEvents=show?'auto':'none';
   el.style.left=q.x+'px';el.style.top=q.y+'px';
