@@ -153,7 +153,7 @@ function frame(now){
  const spinP=easeOut(clamp(p/.42)),e=REDUCE?1:easeBack(clamp((p-.40)/.38));
  if(p<.03)idle+=dt*25;
  const narrow=W<700;
- const S={cx:W/2,cy:H/2,R:Math.min(W,H)*.42,lat0:20*RAD,lon0:(45-(1-spinP)*540+idle),e,flon:narrow?48:46,flat:narrow?38:35.5,k:narrow?W/46:Math.max(W/62,H/36)};
+ const S={cx:W/2,cy:H/2,R:Math.min(W,H)*.42,lat0:20*RAD,lon0:(45-(1-spinP)*540+idle),e,flon:narrow?48:46,flat:narrow?38:37.6,k:narrow?W/46:Math.min(W/62,(H-70)/32)};
  ctx.setTransform(DPR,0,0,DPR,0,0);ctx.clearRect(0,0,W,H);
  // ocean morph: circle -> full panel
  const ee=clamp(e,0,1.0),ex=Math.min(e,1.04);
