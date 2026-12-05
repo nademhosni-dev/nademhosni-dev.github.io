@@ -5,7 +5,7 @@
    featured: true = shows big in the top grid
    ============================================================ */
 window.PROJECTS = [
- {id:'cenomi', videos:['1252963506:c9988b1a96','1252963535:61b83a3ea4','1252963574:050434f553'], country:['jo','az','am','kz'], tag:'brand',
+ {id:'cenomi', videos:['1252963507:f7bdadedee','1252963538:bf82a8566e','1252963575:a77e985e51'], country:['jo','az','am','kz'], tag:'brand',
   t:{en:'Cenomi: Retail Training Films',ar:'سينومي: أفلام تدريب للتجزئة'},
   a:{en:'A three-part training series for a fashion retail brand: a welcome film, a closing film and a store-safety walkthrough, built in the brand purple and pink.',ar:'سلسلة تدريبية من ثلاثة أفلام لبراند أزياء: فيلم ترحيبي وفيلم ختامي وشرح إجراءات السلامة في المتجر، بألوان البراند البنفسجي والوردي.'},
   s:{en:"A training guide has to feel like part of the brand, not a manual. I built a presenter in the store, opened the Cenomi Guide on screen, and turned each safety step into a clean card with its own icon. Same colors from the first frame to the last.",ar:"دليل التدريب يجب أن يشعر الموظف أنه جزء من البراند لا كتيّبًا جامدًا. بنيت شخصية مقدّم داخل المتجر، وفتحت دليل سينومي على الشاشة، وحوّلت كل خطوة أمان إلى بطاقة واضحة بأيقونة خاصة. ألوان البراند نفسها من أول لقطة إلى آخرها."}},
