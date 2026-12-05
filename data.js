@@ -85,9 +85,9 @@ window.PROJECTS = [
  {id:'know-ademy', s:{en:"Malware and cybersecurity are hard to explain in words. I turned them into illustrated characters and short scenes in Arabic, then tuned each scene until the idea was clear in one viewing.",ar:"البرمجيات الخبيثة والأمن السيبراني صعبة الشرح بالكلام. حوّلتها إلى شخصيات مرسومة ومشاهد قصيرة بالعربية، ثم ضبطت كل مشهد حتى تصل الفكرة من أول مشاهدة."},  videos:['1252936163'], country:'eg', featured:true, tag:'elearning',
   t:{en:'Know Ademy: E-learning Explainer',ar:'نو أكاديمي: شرح تعليمي'},
   a:{en:'Arabic e-learning animation with illustrated characters explaining malware and cybersecurity concepts.',ar:'أنيميشن تعليمي بالعربي بشخصيات مرسومة يشرح البرمجيات الخبيثة ومفاهيم الأمن السيبراني.'}},
- {id:'holiday-best', s:{en:"A travel promo has seconds to make someone want to book. I combined summer offers, the Dubai skyline and the app booking screens into one lively sequence, and tightened it until every second earned its place.",ar:"الإعلان السياحي أمامه ثوانٍ ليجعل المشاهد يريد الحجز. جمعت عروض الصيف وأفق دبي وشاشات الحجز في التطبيق في تسلسل حيوي واحد، وشددته حتى صارت كل ثانية في مكانها."},  videos:['1252907930','1252913821'], country:'ae', featured:true, tag:'promo',
+ {id:'holiday-best', s:{en:"A travel promo has seconds to make someone want to book. I combined summer offers, the Burj Al Arab and the app booking screens into one lively sequence, and tightened it until every second earned its place.",ar:"الإعلان السياحي أمامه ثوانٍ ليجعل المشاهد يريد الحجز. جمعت عروض الصيف وأفق دبي وشاشات الحجز في التطبيق في تسلسل حيوي واحد، وشددته حتى صارت كل ثانية في مكانها."},  videos:['1252907930','1252913821'], country:['ae','qa','tr','eg','am','az','ge','id','kz','vn','th'], commissioned:'qa', featured:true, tag:'promo',
   t:{en:'Holiday Best Gulf: Travel Promo',ar:'هوليداي بست الخليج: فيديو ترويجي للسفر'},
-  a:{en:'Travel promo with summer offers, the Dubai skyline and app booking screens.',ar:'فيديو ترويجي للسفر بعروض الصيف وأفق دبي وشاشات الحجز عبر التطبيق.'}},
+  a:{en:'Travel promo for Holiday Best Gulf: the Burj Al Arab, a phone booking flow and a "Hello Summer" page with eight destinations: Armenia, Azerbaijan, Georgia, Indonesia, Kazakhstan, Vietnam, Turkiye and Thailand.',ar:'فيديو ترويجي لهوليداي بست الخليج: برج العرب، وحجز الرحلة من الموبايل، وصفحة "Hello Summer" بثماني وجهات: أرمينيا وأذربيجان وجورجيا وإندونيسيا وكازاخستان وفيتنام وتركيا وتايلاند.'}},
  {id:'qatar-heritage', s:{en:"Heritage and a modern app in the same frame. I illustrated the world around the Qatar Heritage app on a phone and animated it for vertical viewing, so the app and its story arrive together.",ar:"التراث وتطبيق عصري في إطار واحد. رسمت العالم المحيط بتطبيق التراث القطري على الهاتف وحرّكته للعرض العمودي، فيصل التطبيق وقصته معًا."},  videos:['1252908280'], country:'qa', featured:true, tag:'promo',
   t:{en:'Qatar Heritage App: Promo',ar:'تطبيق التراث القطري: فيديو ترويجي'},
   a:{en:'Illustrated promo animation built around the Qatar Heritage app on a phone.',ar:'فيديو ترويجي مرسوم يدور حول تطبيق التراث القطري على الهاتف.'}},
@@ -149,6 +149,11 @@ window.PLACES = {
  am:{lat:40.18,lon:44.51,n:{en:'Armenia',ar:'أرمينيا'},note:{en:'Fashion retail training films',ar:'أفلام تدريب لبراند أزياء'}},
  sy:{lat:33.51,lon:36.29,n:{en:'Syria',ar:'سوريا'},note:{en:'New project coming soon',ar:'مشروع جديد قريبًا'}},
  kz:{lat:51.16,lon:71.43,n:{en:'Kazakhstan',ar:'كازاخستان'},note:{en:'Fashion retail training films',ar:'أفلام تدريب لبراند أزياء'}},
+ tr:{lat:39,lon:35,n:{en:'Turkiye',ar:'تركيا'}},
+ ge:{lat:42.3,lon:43.4,n:{en:'Georgia',ar:'جورجيا'}},
+ id:{lat:-2.5,lon:118,n:{en:'Indonesia',ar:'إندونيسيا'}},
+ vn:{lat:14,lon:108,n:{en:'Vietnam',ar:'فيتنام'}},
+ th:{lat:15,lon:101,n:{en:'Thailand',ar:'تايلاند'}},
  us:{lat:38,lon:-97,n:{en:'United States',ar:'الولايات المتحدة'},note:{en:'English-titled learning videos',ar:'فيديوهات تعليمية بعناوين إنجليزية'}}
 };
 
