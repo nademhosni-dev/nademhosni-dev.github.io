@@ -5,6 +5,10 @@
    featured: true = shows big in the top grid
    ============================================================ */
 window.PROJECTS = [
+ {id:'kids-interactive', videos:['1252968291:1bec047fe0'], country:null, tag:'kids',
+  t:{en:'Kids: Interactive Lesson Demos',ar:'أطفال: نماذج دروس تفاعلية'},
+  a:{en:'Recorded demos of interactive lessons for children: a balloon quiz, an Arabic letter game, a science experiment and a question game with platforms.',ar:'نماذج مسجّلة لدروس تفاعلية للأطفال: اختبار بالبالونات، لعبة ترتيب حروف عربية، تجربة علمية، وسؤال بأسلوب اللعبة.'},
+  s:{en:"A child stays with a lesson when the lesson asks something of them. These are interactive lessons I built and recorded: each one gives the child a task, answers back when they get it wrong, and keeps score. The Arabic one asks them to put the letters of a word in order, the science one walks them through the experiment step by step, and the quiz keeps the clock running.",ar:"الطفل يبقى مع الدرس عندما يُطلب منه أن يفعل شيئًا. هذه دروس تفاعلية بنيتها وسجّلتها: كل درس يعطي الطفل مهمة، ويرد عليه إذا أخطأ، ويحسب النتيجة. درس اللغة يطلب منه ترتيب حروف كلمة، ودرس العلوم يمشي معه في التجربة خطوة بخطوة، والاختبار يبقي المؤقت يعمل."}},
  {id:'ivory', videos:['1252967780:cc33171e76'], country:null, tag:'celebration', featured:true,
   t:{en:'Ivory: Ramadan Greeting Film',ar:'ايفوري: فيلم تهنئة رمضان'},
   a:{en:'A Ramadan greeting film for Ivory: an illustrated city at night, lanterns, fireworks and a cast of characters celebrating together.',ar:'فيلم تهنئة برمضان لشركة ايفوري: مدينة ليلية مرسومة بالفوانيس والألعاب النارية ومجموعة شخصيات تحتفل معًا.'},
@@ -138,5 +142,5 @@ window.PLACES = {
 
 window.TAGS = {
  all:{en:'All',ar:'الكل'}, elearning:{en:'E-learning',ar:'تعليمي'}, promo:{en:'Promo',ar:'ترويجي'},
- brand:{en:'Brand',ar:'براند'}, celebration:{en:'Celebration',ar:'مناسبات'}, gov:{en:'Government',ar:'جهات حكومية'}, ai:{en:'AI-assisted',ar:'بالذكاء الاصطناعي'}, motion:{en:'Motion',ar:'موشن'}
+ brand:{en:'Brand',ar:'براند'}, celebration:{en:'Celebration',ar:'مناسبات'}, gov:{en:'Government',ar:'جهات حكومية'}, ai:{en:'AI-assisted',ar:'بالذكاء الاصطناعي'}, motion:{en:'Motion',ar:'موشن'}, kids:{en:'Kids & interactive',ar:'أطفال وتفاعلي'}
 };
