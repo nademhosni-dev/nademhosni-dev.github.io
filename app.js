@@ -61,7 +61,7 @@ function renderFilters(){
 function card(p,i){
  const tl=p.t[lang],n=p.videos.length;
  return `<button class="pc" style="animation-delay:${Math.min(i,12)*50}ms" data-id="${p.id}" aria-label="${tl}">
-  <div class="th"><img loading="lazy" src="t_${p.videos[0]}.jpg" alt="${tl}"><span class="tg">${window.TAGS[p.tag][lang]}</span>${n>1?`<span class="nv">${n} ▶</span>`:''}<span class="play">▶</span></div>
+  <div class="th"><img loading="lazy" src="t_${String(p.videos[0]).split(':')[0]}.jpg" alt="${tl}"><span class="tg">${window.TAGS[p.tag][lang]}</span>${n>1?`<span class="nv">${n} ▶</span>`:''}<span class="play">▶</span></div>
   <div class="tx"><h3>${tl}</h3><p>${p.a[lang]}</p></div></button>`;
 }
 function renderGrid(){
@@ -80,7 +80,7 @@ let curP=null;
 function setVideo(id,v){
  const meta=window.VMETA&&window.VMETA[id];
  const el=$('#player');el.className='player'+(meta&&meta.h>meta.w?' tall':'');
- el.innerHTML=`<iframe src="https://player.vimeo.com/video/${id}?dnt=1&autoplay=1&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${curP.t[lang]}"></iframe>`;
+ el.innerHTML=`<iframe src="https://player.vimeo.com/video/${String(id).split(':')[0]}?${String(id).includes(':')?'h='+String(id).split(':')[1]+'&':''}dnt=1&autoplay=1&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${curP.t[lang]}"></iframe>`;
  $$('#vtabs button').forEach((b,i)=>b.classList.toggle('on',i===v));
 }
 function openProject(id){
@@ -102,7 +102,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#modal').hidden)closeMod
 $('#toolsList').innerHTML=TOOLS.map(t=>`<div class="tool"><i style="background:${t[2]}">${t[0]}</i>${t[1]}</div>`).join('');
 
 /* places */
-function placeProjects(k){return P.filter(p=>p.country===k)}
+function placeProjects(k){return P.filter(p=>p.country===k||(Array.isArray(p.country)&&p.country.includes(k)))}
 function renderChips(){
  $('#chips').innerHTML=Object.keys(PL).map(k=>{const n=placeProjects(k).length;return `<button data-k="${k}" class="${k===selPlace?'on':''}">${PL[k].n[lang]} ${n?`<small>${n}</small>`:''}</button>`}).join('');
  $$('#chips button').forEach(b=>b.onclick=()=>selectPlace(b.dataset.k));

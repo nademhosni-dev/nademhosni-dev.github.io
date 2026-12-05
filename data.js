@@ -5,6 +5,19 @@
    featured: true = shows big in the top grid
    ============================================================ */
 window.PROJECTS = [
+ {id:'cenomi', videos:['1252963506:c9988b1a96','1252963535:61b83a3ea4','1252963574:050434f553'], country:['jo','az','am','kz'], tag:'brand',
+  t:{en:'Cenomi: Retail Training Films',ar:'سينومي: أفلام تدريب للتجزئة'},
+  a:{en:'A three-part training series for a fashion retail brand: a welcome film, a closing film and a store-safety walkthrough, built in the brand purple and pink.',ar:'سلسلة تدريبية من ثلاثة أفلام لبراند أزياء: فيلم ترحيبي وفيلم ختامي وشرح إجراءات السلامة في المتجر، بألوان البراند البنفسجي والوردي.'},
+  s:{en:"A training guide has to feel like part of the brand, not a manual. I built a presenter in the store, opened the Cenomi Guide on screen, and turned each safety step into a clean card with its own icon. Same colors from the first frame to the last.",ar:"دليل التدريب يجب أن يشعر الموظف أنه جزء من البراند لا كتيّبًا جامدًا. بنيت شخصية مقدّم داخل المتجر، وفتحت دليل سينومي على الشاشة، وحوّلت كل خطوة أمان إلى بطاقة واضحة بأيقونة خاصة. ألوان البراند نفسها من أول لقطة إلى آخرها."}},
+ {id:'shorts-2d', videos:['1252937485:06d114b2f7','1252937449:62e6c10853','1252937211:2d6f43d155','1252937155:7fef6e26f3','1252937581:8cf3759a5b'], country:null, tag:'motion',
+  t:{en:'2D Character Animation Shorts',ar:'مشاهد أنيميشن ثنائي الأبعاد'},
+  a:{en:'Short character animation pieces: a snake, a swinging monkey, a walk cycle, balcony neighbors and a beach summer scene.',ar:'مشاهد قصيرة من أنيميشن الشخصيات: ثعبان، قرد يتأرجح، دورة مشي، جيران على البلكونة ومشهد صيفي على الشاطئ.'}},
+ {id:'e-and', videos:['1252937625:feb9489b1a'], country:null, tag:'motion',
+  t:{en:'e&: Motion Graphics Piece',ar:'e&: قطعة موشن جرافيك'},
+  a:{en:'A motion graphics piece for e&.',ar:'قطعة موشن جرافيك لـ e&.'}},
+ {id:'paper-texture', videos:['1252937543:b01fc8621f'], country:null, tag:'motion',
+  t:{en:'Paper Texture Motion Graphics',ar:'موشن جرافيك بملمس الورق'},
+  a:{en:'A motion graphics piece with a handmade paper texture look.',ar:'قطعة موشن جرافيك بمظهر ملمس الورق اليدوي.'}},
  {id:'founding-day', s:{en:"A national celebration needs to feel big and proud, not like a slideshow. I started from the 1727 mark and a simple idea: tie the story to a globe and a city skyline on a phone. Then I refined the layout, timing and transitions until the film moved as one piece.",ar:"احتفال وطني يجب أن يبدو كبيرًا وفخورًا لا مجرد عرض شرائح. بدأت من شعار 1727 وفكرة بسيطة: ربط القصة بكرة أرضية وأفق مدينة على الهاتف. ثم صقلت التكوين والتوقيت والانتقالات حتى صار الفيلم قطعة واحدة متناغمة."},  videos:['1252937102'], country:'sa', featured:true, tag:'celebration',
   t:{en:'Founding Day: Saudi Celebration Video',ar:'يوم التأسيس: فيديو احتفالي سعودي'},
   a:{en:'Saudi Founding Day motion graphics built around the 1727 logo, a globe and a phone showing a city skyline.',ar:'موشن جرافيك ليوم التأسيس السعودي حول شعار 1727 وكرة أرضية وهاتف يعرض أفق المدينة.'}},
@@ -85,10 +98,10 @@ window.PLACES = {
  sa:{lat:24.71,lon:46.68,n:{en:'Saudi Arabia',ar:'السعودية'}},
  qa:{lat:25.29,lon:51.53,n:{en:'Qatar',ar:'قطر'}},
  ae:{lat:25.2,lon:55.27,n:{en:'UAE',ar:'الإمارات'}},
- jo:{lat:31.95,lon:35.93,n:{en:'Jordan',ar:'الأردن'},pending:true,note:{en:'Fashion brand campaign (details soon)',ar:'حملة براند أزياء (التفاصيل قريبًا)'}},
- az:{lat:40.41,lon:49.87,n:{en:'Azerbaijan',ar:'أذربيجان'},pending:true,note:{en:'Fashion brand campaign (details soon)',ar:'حملة براند أزياء (التفاصيل قريبًا)'}},
- am:{lat:40.18,lon:44.51,n:{en:'Armenia',ar:'أرمينيا'},pending:true,note:{en:'Fashion brand campaign (details soon)',ar:'حملة براند أزياء (التفاصيل قريبًا)'}},
- kz:{lat:51.16,lon:71.43,n:{en:'Kazakhstan',ar:'كازاخستان'},pending:true,note:{en:'Fashion brand campaign (details soon)',ar:'حملة براند أزياء (التفاصيل قريبًا)'}}
+ jo:{lat:31.95,lon:35.93,n:{en:'Jordan',ar:'الأردن'},note:{en:'Fashion retail training films',ar:'أفلام تدريب لبراند أزياء'}},
+ az:{lat:40.41,lon:49.87,n:{en:'Azerbaijan',ar:'أذربيجان'},note:{en:'Fashion retail training films',ar:'أفلام تدريب لبراند أزياء'}},
+ am:{lat:40.18,lon:44.51,n:{en:'Armenia',ar:'أرمينيا'},note:{en:'Fashion retail training films',ar:'أفلام تدريب لبراند أزياء'}},
+ kz:{lat:51.16,lon:71.43,n:{en:'Kazakhstan',ar:'كازاخستان'},note:{en:'Fashion retail training films',ar:'أفلام تدريب لبراند أزياء'}}
 };
 
 window.TAGS = {
