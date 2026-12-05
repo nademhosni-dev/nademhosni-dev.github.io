@@ -5,6 +5,10 @@
    featured: true = shows big in the top grid
    ============================================================ */
 window.PROJECTS = [
+ {id:'ivory', videos:['1252967780:cc33171e76'], country:null, tag:'celebration', featured:true,
+  t:{en:'Ivory: Ramadan Greeting Film',ar:'ايفوري: فيلم تهنئة رمضان'},
+  a:{en:'A Ramadan greeting film for Ivory: an illustrated city at night, lanterns, fireworks and a cast of characters celebrating together.',ar:'فيلم تهنئة برمضان لشركة ايفوري: مدينة ليلية مرسومة بالفوانيس والألعاب النارية ومجموعة شخصيات تحتفل معًا.'},
+  s:{en:"A greeting film has to feel warm in the first few seconds. I built the night city and its skyline, designed the characters in their Ramadan clothes, and lit the scene with lanterns and fireworks. The film opens on a crescent and closes on a lantern, so the whole piece plays as one night.",ar:"فيلم التهنئة يجب أن يبعث الدفء من الثواني الأولى. بنيت المدينة الليلية وأفقها، وصممت الشخصيات بملابس رمضان، وأضأت المشهد بالفوانيس والألعاب النارية. يبدأ الفيلم بالهلال وينتهي بالفانوس، فيُقرأ العمل كله كلية واحدة."}},
  {id:'etimad', videos:['1252964718:733b226e8c','1252964792:f653545b9b','1252965919:deeb73a998','1252965963:bd02d9d230'], country:'sa', tag:'gov',
   t:{en:'Etimad: Government Platform Explainers',ar:'اعتماد: شروحات المنصة الحكومية'},
   a:{en:'Four explainers for the Saudi government Etimad platform: the accounting system, digital contracting, reports and information services.',ar:'أربعة أفلام شرح لمنصة اعتماد الحكومية السعودية: النظام المحاسبي والتعاقد الرقمي والتقارير والخدمات المعلوماتية.'}},
