@@ -5,6 +5,10 @@
    featured: true = shows big in the top grid
    ============================================================ */
 window.PROJECTS = [
+ {id:'judicial-training', videos:['1252969187:7460a19478'], country:'ae', tag:'elearning',
+  t:{en:'Judicial Training Center: Trainee Training',ar:'مركز التدريب العدلي: تدريب المتدربين'},
+  a:{en:'A training-skills film for the Judicial Training Center: a presenter on camera with animated line icons and step markers that walk through training basics, learning theories, communication and trainer skills.',ar:'فيلم عن مهارات التدريب لمركز التدريب العدلي: مقدّم أمام الكاميرا مع أيقونات خطية متحركة ومؤشرات خطوات تشرح أساسيات التدريب ونظريات التعلم والتواصل ومهارات المدرّب.'},
+  s:{en:"A talking-head film can go flat fast. I kept the presenter on one side and gave every point its own animated line icon on the other, with a step tracker at the top so the viewer always knows where they are in the course. The look stays dark and simple, in the center's colors.",ar:"الفيلم الذي يعتمد على مقدّم يتحدث قد يصبح جامدًا بسرعة. أبقيت المقدّم في جانب، وأعطيت كل فكرة أيقونة خطية متحركة في الجانب الآخر، مع شريط خطوات في الأعلى ليعرف المشاهد دائمًا أين وصل. الشكل داكن وبسيط بألوان المركز."}},
  {id:'islam-web', videos:['1252968707:eb80ac4279'], country:null, tag:'motion',
   t:{en:'Islam Web: Character Animation',ar:'إسلام ويب: أنيميشن شخصيات'},
   a:{en:'A 2D character scene for an Islamic media series: two men meet on a bench in a city park at night, with face-rig animation on both characters.',ar:'مشهد أنيميشن ثنائي الأبعاد لسلسلة إعلامية إسلامية: رجلان يلتقيان على مقعد في حديقة ليلية، بريج وجوه على الشخصيتين.'},
