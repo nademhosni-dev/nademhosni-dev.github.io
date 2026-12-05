@@ -36,7 +36,7 @@ window.PROJECTS = [
  {id:'no-admi', videos:['1252966073:25a454cd44'], country:null, tag:'elearning',
   t:{en:'No Admi: Cybersecurity Awareness',ar:'نو ادمي: التوعية بالأمن السيبراني'},
   a:{en:'An awareness explainer on malware and social-engineering attacks.',ar:'فيلم توعوي عن البرمجيات الضارة وهجمات الهندسة الاجتماعية.'}},
- {id:'afaq', videos:['1252964922:bb7c3c0ead','1252964949:7848e07cc3','1252966114:4e2df813b9','1252966159:291f0eddf2'], country:null, tag:'elearning',
+ {id:'afaq', videos:['1252964922:bb7c3c0ead','1252964949:7848e07cc3','1252966114:4e2df813b9','1252966159:291f0eddf2','1252973698:804aa95a55','1252973722:d9aacf1791'], country:null, tag:'elearning',
   t:{en:'Afaq Platform: Emotional Intelligence',ar:'منصة آفاق: الذكاء العاطفي'},
   a:{en:'A set of e-learning videos on emotional intelligence and goals for the Afaq platform.',ar:'مجموعة فيديوهات تعليمية عن الذكاء العاطفي والأهداف لمنصة آفاق.'}},
  {id:'ipa', videos:['1252966193:079647c429'], country:null, tag:'elearning',
