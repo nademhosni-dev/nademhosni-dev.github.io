@@ -147,7 +147,10 @@ html[dir=rtl] .pin .lb.t,html[dir=rtl] .pin .lb.b{transform:translateX(50%)}
 .place-card em{font-style:normal;color:var(--mut);font-size:.9rem}
 
 /* about */
-.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:start}
+.about-grid{display:grid;grid-template-columns:.72fr 1.1fr 1fr;gap:34px;align-items:start}
+.about-photo{position:relative;justify-self:center;width:min(300px,84%)}
+.about-photo .photo-frame{aspect-ratio:4/5}
+.about-avatar{position:absolute;bottom:-16px;inset-inline-end:-16px;width:88px;height:88px;border-radius:50%;border:3px solid var(--bg);box-shadow:0 0 24px rgba(255,196,0,.5)}
 .card{background:var(--glass);border:1px solid var(--line);border-radius:20px;padding:26px 30px;backdrop-filter:blur(8px)}
 .about-text p{color:#c9d1f0}.about-text p+p{margin-top:15px}
 .xp{list-style:none;display:grid;gap:14px;counter-reset:s}
