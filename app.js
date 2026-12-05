@@ -116,7 +116,7 @@ function renderPlace(){
  $$('#placeCard .pl button').forEach(b=>b.onclick=()=>openProject(b.dataset.id));
 }
 function selectPlace(k){selPlace=selPlace===k?null:k;renderChips();renderPlace();$$('.pin').forEach(p=>p.classList.toggle('on',p.dataset.k===selPlace))}
-const LAB={eg:'l',sa:'l',qa:'b',ae:'r',jo:'r',sy:'l',az:'r',am:'t',kz:'t',us:'r'};
+const LAB={eg:'l',sa:'l',qa:'b',ae:'r',jo:'r',sy:'l',az:'r',am:'t',kz:'t',us:'r',tr:'b',ge:'t',id:'b',vn:'r',th:'b'};
 function buildPins(){
  $('#pins').innerHTML=Object.keys(PL).map(k=>`<button class="pin" data-k="${k}" aria-label="${PL[k].n.en}"><span class="dot"></span><span class="lb ${LAB[k]}"></span></button>`).join('');
  $$('.pin').forEach(p=>p.onclick=()=>selectPlace(p.dataset.k));
