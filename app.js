@@ -7,7 +7,7 @@ const I={
   lead:'8+ years taking projects from the first idea to the final cut: concept, script, design, animation and delivery. E-learning, brand films, campaigns and interactive work for clients across the Gulf, with AI in the pipeline and a human hand on every frame.',
   seeWork:'Watch the work ▶',wa:'Say hi on WhatsApp',s1:'years directing',s2:'films online',s3:'countries worked in',st1:'Art direction',st2:'Motion & interactive',st3:'Built for the Gulf',
   workH:'The work',workP:'Tap any film to play it. Every project here is real, made for real clients.',more:'Show all films',less:'Show fewer',
-  worldH:'Made here, watched there',worldP:'Watch the globe spin and unfold into the map. Tap a pin to see the work.',
+  worldH:'Made here, watched there',worldP:'Tap a pin to see the work from that country.',
   aboutH:"Hi, I'm Nadeem",
   about1:"I'm an art director. I take a project from the first idea to the final file: the concept, the script, the look, the animation and the cut.",
   about2:'Most of my work is Arabic e-learning, brand films, campaigns and explainers for government bodies, universities, banks and brands in Saudi Arabia, Qatar, the UAE and beyond. For 5+ years I have run projects end to end on my own, and I also do branding and social content.',
@@ -153,7 +153,7 @@ function frame(now){
  const spinP=easeOut(clamp(p/.42)),e=REDUCE?1:easeBack(clamp((p-.40)/.38));
  if(p<.03)idle+=dt*25;
  const narrow=W<700;
- const S={cx:W/2,cy:H/2,R:Math.min(W,H)*.42,lat0:20*RAD,lon0:(45-(1-spinP)*540+idle),e,flon:-32,flat:34,k:Math.min(W/196,(H-50)/62)};
+ const S={cx:W/2,cy:H/2,R:Math.min(W,H)*.42,lat0:20*RAD,lon0:(45-(1-spinP)*540+idle),e,flon:12,flat:18,k:Math.min(W/335,(H-20)/140)};
  ctx.setTransform(DPR,0,0,DPR,0,0);ctx.clearRect(0,0,W,H);
  // ocean morph: circle -> full panel
  const ee=clamp(e,0,1.0),ex=Math.min(e,1.04);
@@ -165,21 +165,19 @@ function frame(now){
  ctx.clip();
  ctx.translate(-S.cx,-S.cy);
  // graticule feel in flat state
- // land dots
- function draw(list,r,alphaMul,off,skipBox){
-  ctx.fillStyle='#6f9a73';
-  for(let i=0;i<list.length;i++){
-   const d=list[i];
-   if(skipBox&&d[0]>7&&d[0]<85&&d[1]>7&&d[1]<61)continue;
-   const q=proj(d[0]+off,d[1]+off,S);
-   if(q.x<-20||q.x>W+20||q.y<-20||q.y>H+20)continue;
-   if(!q.front&&e<.12)continue;
-   ctx.globalAlpha=q.vis*alphaMul;ctx.beginPath();ctx.arc(q.x,q.y,r,0,6.2832);ctx.fill();
+ // land: real country outlines
+ ctx.fillStyle='#e8e5d8';ctx.strokeStyle='#9aa89a';ctx.lineWidth=.7;ctx.lineJoin='round';
+ const P=window.POLY;
+ for(let i=0;i<P.length;i++){
+  const r=P[i];ctx.beginPath();let any=false;
+  for(let j=0;j<r.length;j++){
+   const g=proj(r[j][0],r[j][1],Object.assign({},S,{e:0})),f=proj(r[j][0],r[j][1],Object.assign({},S,{e:1}));
+   let gx=g.x,gy=g.y;if(!g.front){const dx=gx-S.cx,dy=gy-S.cy,m=Math.hypot(dx,dy)||1;gx=S.cx+dx/m*S.R;gy=S.cy+dy/m*S.R}
+   const x=gx*(1-e)+f.x*e,y=gy*(1-e)+f.y*e;
+   if(j===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
   }
+  ctx.closePath();ctx.fill();ctx.stroke();
  }
- const gl=1-clamp(ee*1.6);
- draw(LAND,S.R*.0125+(S.k*.95-S.R*.0125)*ee,1,1,ee>0.5);
- if(ee>0.02)draw(window.LAND2,S.k*.5*ee,clamp((ee-.05)*1.3),0,false);
  ctx.globalAlpha=1;ctx.restore();
  // pins
  $$('.pin').forEach(el=>{
