@@ -5,6 +5,10 @@
    featured: true = shows big in the top grid
    ============================================================ */
 window.PROJECTS = [
+ {id:'islam-web', videos:['1252968707:eb80ac4279'], country:null, tag:'motion',
+  t:{en:'Islam Web: Character Animation',ar:'إسلام ويب: أنيميشن شخصيات'},
+  a:{en:'A 2D character scene for an Islamic media series: two men meet on a bench in a city park at night, with face-rig animation on both characters.',ar:'مشهد أنيميشن ثنائي الأبعاد لسلسلة إعلامية إسلامية: رجلان يلتقيان على مقعد في حديقة ليلية، بريج وجوه على الشخصيتين.'},
+  s:{en:"The scene is quiet, so the acting has to carry it. I built the park at night, rigged both faces so the expressions move with the voice, and kept the camera and the timing simple so the two characters read clearly.",ar:"المشهد هادئ، فالتمثيل هو ما يحمله. بنيت الحديقة الليلية، وجهّزت ريغ للوجهين حتى تتحرك التعابير مع الصوت، وأبقيت الكاميرا والتوقيت بسيطين ليُقرأ المشهد بوضوح."}},
  {id:'kids-interactive', videos:['1252968291:1bec047fe0'], country:null, tag:'kids',
   t:{en:'Kids: Interactive Lesson Demos',ar:'أطفال: نماذج دروس تفاعلية'},
   a:{en:'Recorded demos of interactive lessons for children: a balloon quiz, an Arabic letter game, a science experiment and a question game with platforms.',ar:'نماذج مسجّلة لدروس تفاعلية للأطفال: اختبار بالبالونات، لعبة ترتيب حروف عربية، تجربة علمية، وسؤال بأسلوب اللعبة.'},
