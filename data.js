@@ -6,7 +6,7 @@
    ============================================================ */
 window.PROJECTS = [
  {id:'fruit-benefits', s:{en:"Kids learn best when they take part. I turned the benefits of fruit into a cast of superhero fruit characters and an interactive activity with a lively Arabic audio track, built it from short AI-assisted clips into one continuous story, and tuned the pacing and music so children stay with it to the end.",ar:"الأطفال يتعلمون أفضل عندما يشاركون. حوّلت فوائد الفواكه إلى شخصيات فواكه خارقة ونشاط تفاعلي بصوت عربي مبهج، وبنيته من مقاطع قصيرة بمساعدة الذكاء الاصطناعي في قصة واحدة متصلة، وضبطت الإيقاع والموسيقى حتى يبقى الأطفال معه حتى النهاية."},  videos:['1252975758:8b3448666e'], country:['eg','sy','ae'], tag:'kids',
-  t:{en:'The Benefits of Fruits: An Interactive Kids' Activity',ar:'فوائد الفواكه: نشاط تفاعلي للأطفال'},
+  t:{en:'The Benefits of Fruits: An Interactive Activity for Kids',ar:'فوائد الفواكه: نشاط تفاعلي للأطفال'},
   a:{en:'A cheerful interactive activity for kids where superhero fruit characters teach healthy eating.',ar:'نشاط تفاعلي مبهج للأطفال تعلّم فيه شخصيات فواكه خارقة عادات الأكل الصحي.'}},
  {id:'judicial-training', videos:['1252969187:7460a19478'], country:'ae', tag:'elearning',
   t:{en:'Judicial Training Center: Trainee Training',ar:'مركز التدريب العدلي: تدريب المتدربين'},
