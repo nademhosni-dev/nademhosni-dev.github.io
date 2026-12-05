@@ -116,7 +116,7 @@ function renderPlace(){
  $$('#placeCard .pl button').forEach(b=>b.onclick=()=>openProject(b.dataset.id));
 }
 function selectPlace(k){selPlace=selPlace===k?null:k;renderChips();renderPlace();$$('.pin').forEach(p=>p.classList.toggle('on',p.dataset.k===selPlace))}
-const LAB={eg:'l',sa:'l',qa:'b',ae:'r',jo:'l',sy:'t',az:'r',am:'l',kz:'t',us:'r'};
+const LAB={eg:'l',sa:'l',qa:'b',ae:'r',jo:'r',sy:'l',az:'r',am:'t',kz:'t',us:'r'};
 function buildPins(){
  $('#pins').innerHTML=Object.keys(PL).map(k=>`<button class="pin" data-k="${k}" aria-label="${PL[k].n.en}"><span class="dot"></span><span class="lb ${LAB[k]}"></span></button>`).join('');
  $$('.pin').forEach(p=>p.onclick=()=>selectPlace(p.dataset.k));
@@ -148,7 +148,13 @@ let GC=null,GX=null,GI=null,TEX=null,TD=null;
 function ensureTex(){if(TEX)return;TEX=document.createElement('canvas');TEX.width=2048;TEX.height=1024;const c=TEX.getContext('2d');
  c.fillStyle='#e8e5d8';c.strokeStyle='#9aa89a';c.lineWidth=1;c.lineJoin='round';
  const X=lon=>(lon+180)/360*2048,Y=lat=>(90-lat)/180*1024;
- window.POLY.forEach(r=>{c.beginPath();r.forEach((p,j)=>{j?c.lineTo(X(p[0]),Y(p[1])):c.moveTo(X(p[0]),Y(p[1]))});c.closePath();c.fill();c.stroke()});
+ window.POLY.forEach(r=>{
+  const pts=[];let prev=null;
+  r.forEach(p=>{let lo=p[0];if(prev!==null){while(lo-prev>180)lo-=360;while(prev-lo>180)lo+=360}pts.push([lo,p[1]]);prev=lo});
+  const d=pts[pts.length-1][0]-pts[0][0];
+  if(Math.abs(d)>180){const pl=(pts.reduce((a,p)=>a+p[1],0)/pts.length)>0?90:-90;pts.push([pts[pts.length-1][0],pl],[pts[0][0],pl])}
+  [-360,0,360].forEach(off=>{c.beginPath();pts.forEach((p,j)=>{j?c.lineTo(X(p[0]+off),Y(p[1])):c.moveTo(X(p[0]+off),Y(p[1]))});c.closePath();c.fill();c.stroke()});
+ });
  TD=c.getImageData(0,0,2048,1024).data}
 function frame(now){
  requestAnimationFrame(frame);
