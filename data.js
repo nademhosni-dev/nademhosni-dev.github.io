@@ -68,7 +68,7 @@ window.PROJECTS = [
   t:{en:"IPA: Social Media Management",ar:"معهد الإدارة العامة: إدارة وسائل التواصل الاجتماعي"},
   a:{en:"Four training videos on social media management, with an animated presenter, a robot guide and floating platform scenes.",ar:"أربعة فيديوهات تدريبية عن إدارة وسائل التواصل الاجتماعي، بمقدم متحرك ودليل روبوت ومشاهد منصات عائمة."},
   s:{en:"Social media is colorful and fast, so the training had to match it. I built a bright world with floating platforms, social icons and a friendly robot guide to keep each lesson light.",ar:"السوشيال ميديا ملونة وسريعة، فلازم يشبهها التدريب. بنيت عالمًا مبهجًا بمنصات عائمة وأيقونات تواصل ودليل روبوت ودود ليبقى كل درس خفيفًا."}},
- {id:'scfba', videos:['1252983860:c83a289ec9','1252983882:29f38a1fb0'], country:'eg', tag:'elearning',
+ {id:'scfba', videos:['1252983860:c83a289ec9','1252983882:29f38a1fb0'], country:'sa', tag:'elearning',
   t:{en:"SCFBA: Business Analysis",ar:"SCFBA: تحليل الأعمال"},
   a:{en:"Two e-learning videos on business analysis: an introduction and a summary of a three-topic learning journey.",ar:"فيديوهان تعليميان عن تحليل الأعمال: مقدمة وملخص لرحلة تعلم من ثلاثة محاور."},
   s:{en:"A business analysis course has to stay clear. I used a clean white layout, simple icons and a winding road with three numbered stops, so the learner sees the whole journey and where each topic sits.",ar:"دورة تحليل الأعمال لازم تبقى واضحة. استخدمت تصميمًا أبيض نظيفًا وأيقونات بسيطة وطريقًا متعرجًا بثلاث محطات مرقمة، فيرى المتعلم الرحلة كاملة ومكان كل محور."}},
