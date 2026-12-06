@@ -216,10 +216,10 @@ html[dir=rtl] .bubble{border-radius:16px 16px 16px 4px;transform-origin:10% 100%
 @media(max-width:860px){.sticker,.spark{display:none}.bubble{inset-inline-end:2%;bottom:-6%}}
 
 /* profile */
-.prof-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+.prof-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px;align-items:start}
 .prof .card h4{font:600 1.02rem var(--fd);color:#fff;margin-bottom:14px}
 .prof .card h4.sub{margin-top:22px}
-.tl{list-style:none;display:grid;gap:14px}
+.tl{list-style:none;display:grid;gap:14px;max-width:920px}
 .tl li{display:grid;grid-template-columns:132px 1fr;gap:16px;align-items:start;background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:16px 22px;transition:transform .35s var(--ease),border-color .3s}
 .tl li:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.3)}
 .tl .y{font:700 .92rem var(--fd);color:var(--cy);padding-top:2px;direction:ltr;unicode-bidi:isolate;text-align:right}
