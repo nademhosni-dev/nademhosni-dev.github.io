@@ -222,7 +222,8 @@ html[dir=rtl] .bubble{border-radius:16px 16px 16px 4px;transform-origin:10% 100%
 .tl{list-style:none;display:grid;gap:14px}
 .tl li{display:grid;grid-template-columns:132px 1fr;gap:16px;align-items:start;background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:16px 22px;transition:transform .35s var(--ease),border-color .3s}
 .tl li:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.3)}
-.tl .y{font:700 .92rem var(--fd);color:var(--cy);padding-top:2px}
+.tl .y{font:700 .92rem var(--fd);color:var(--cy);padding-top:2px;direction:ltr;unicode-bidi:isolate;text-align:right}
+html[dir=ltr] .tl .y{text-align:left}
 .tl b{display:block;font:600 1.02rem var(--fd)}
 .tl em{font-style:normal;font-size:.9rem;color:var(--mut)}
 .plist{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
