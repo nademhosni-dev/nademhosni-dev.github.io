@@ -26,7 +26,7 @@ const I={
   skills:['After Effects','Cinema 4D','Premiere Pro','Illustrator','Photoshop','Audition','Camtasia','Microsoft Office','Character rigging','Motion typography','Compositing','Colour correction','Audio sync','Storyboards','Style frames','2D animation pipelines','Team supervision'],
   dev:['Mentoring junior animators and reviewing their storyboards and reels.','Hands-on workshops in After Effects, Cinema 4D, character rigging, timing and appeal.','Keeping the pipeline current with AI tools: Google Flow, Higgsfield, Gemini, ChatGPT and Claude.'],
   course:['Maharat Tech: UI and UX Design','Maharat Tech: Instructional Design','Maharat Tech: Freelancing and Digital Marketplace Skills','Microsoft: AI content creation course, covering storyboards, image generation, video animation, graphic design, realistic video and voice recording'],
-  edu:'Bachelor of Computers and Information, Information Systems, 2012–2016.',
+  edu:'Bachelor of Computers and Information, Information Systems, <bdi dir="ltr">2012–2016</bdi>.',
   early:'Before motion design: marketing, sales, tourism and domestic travel.',
   ribbon:['Art Direction','Brand Films','E-learning','Campaigns','Interactive','Branding & Social','AI-assisted','Arabic + English']},
  ar:{skip:'تخطَّ إلى الأعمال',logoName:'نديم حسني',nWork:'الأعمال',nWorld:'العالم',nAbout:'نبذة',nTools:'الأدوات',nAi:'الذكاء الاصطناعي',nHire:'ابدأ مشروع',langBtn:'EN',
@@ -53,7 +53,7 @@ const I={
   skills:['أفتر إفكتس','سينما 4D','بريمير برو','إليستريتور','فوتوشوب','أوديشن','كامتازيا','مايكروسوفت أوفيس','تحريك الشخصيات','التايبوغرافي المتحرك','الكومبوزيتنج','تصحيح الألوان','مزامنة الصوت','ستوري بورد','ستايل فريمز','خطوط إنتاج الأنيميشن ثنائي الأبعاد','إدارة الفريق'],
   dev:['تدريب الأنيميتورز الجدد ومراجعة الستوري بورد والأعمال.','ورش عملية في أفتر إفكتس وسينما 4D وتحريك الشخصيات والتوقيت والجاذبية.','تحديث خط الإنتاج بأدوات الذكاء الاصطناعي: Google Flow وHiggsfield وGemini وChatGPT وClaude.'],
   course:['مهارات تك: تصميم واجهات وتجربة المستخدم','مهارات تك: التصميم التعليمي','مهارات تك: العمل الحر ومهارات السوق الرقمي','مايكروسوفت: دورة إنشاء المحتوى بالذكاء الاصطناعي، وتشمل الستوري بورد وتوليد الصور وتحريك الفيديو وتصميم الجرافيك والفيديو الواقعي وتسجيل الصوت'],
-  edu:'بكالوريوس الحاسبات والمعلومات، نظم المعلومات، 2012–2016.',
+  edu:'بكالوريوس الحاسبات والمعلومات، نظم المعلومات، <bdi dir="ltr">2012–2016</bdi>.',
   early:'قبل الموشن جرافيك: تسويق ومبيعات وسياحة وسفر داخلي.',
   ribbon:['إدارة فنية','أفلام براند','محتوى تعليمي','حملات','أعمال تفاعلية','هوية وسوشيال','بمساعدة الذكاء الاصطناعي','عربي + إنجليزي']}
 };
@@ -84,7 +84,7 @@ function renderProfile(){
  $('#skillList').innerHTML=t.skills.map(li).join('');
  $('#devList').innerHTML=t.dev.map(li).join('');
  $('#courseList').innerHTML=t.course.map(li).join('');
- $('#eduT').textContent=t.edu;
+ $('#eduT').innerHTML=t.edu;
  $('#earlyT').textContent=t.early;
 }
 function renderFilters(){
