@@ -78,7 +78,7 @@ function applyLang(){
 function renderProfile(){
  const t=I[lang];
  const li=x=>`<li>${x}</li>`;
- $('#timeline').innerHTML=t.tl.map(x=>`<li><span class="y">${x[0]}</span><span class="r">${x[1]?`<b>${x[1]}</b>`:''}${x[2]?`<em>${x[2]}</em>`:''}</span></li>`).join('');
+ $('#timeline').innerHTML=t.tl.map(x=>`<li><span class="y"><bdi>${x[0]}</bdi></span><span class="r">${x[1]?`<b>${x[1]}</b>`:''}${x[2]?`<em>${x[2]}</em>`:''}</span></li>`).join('');
  $('#compList').innerHTML=t.comp.map(li).join('');
  $('#clientList').innerHTML=t.client.map(li).join('');
  $('#skillList').innerHTML=t.skills.map(li).join('');
