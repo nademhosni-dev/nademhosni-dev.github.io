@@ -235,3 +235,7 @@ html[dir=ltr] .tl .y{text-align:left}
 .prof .early{margin-top:22px}
 .prof .early p{font-size:.95rem;color:var(--mut)}
 @media(max-width:860px){.prof-grid{grid-template-columns:1fr}.tl li{grid-template-columns:1fr;gap:2px}}
+
+/* gaming GIF cards: show the square poster whole, letterbox the gif in the modal */
+.pc .th img.g{object-fit:contain;background:#0b0f1c}
+.player img{width:100%;height:100%;object-fit:contain;display:block;background:#000}
