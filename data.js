@@ -5,7 +5,7 @@
    featured: true = shows big in the top grid
    ============================================================ */
 window.PROJECTS = [
-{featured:true, id:'character-collage', s:{en:"An experiment I am proud of: an antique treasure map brought to life in After Effects. The map, compass and ships began as an idea, then I designed, animated and assembled them into one moving scene.",ar:"تجربة أفتخر بها: خريطة كنز قديمة تدب فيها الحياة في أفتر إيفكتس. بدأت الخريطة والبوصلة والسفن كفكرة، ثم صمّمتها وحرّكتها وجمعتها في مشهد متحرك واحد."},  videos:['1252935501'], country:'eg', tag:'motion',
+{featured:true, id:'character-collage', s:{en:"A piece I am proud of: an antique treasure map brought to life in After Effects. The map, compass and ships began as an idea, then I designed, animated and assembled them into one moving scene.",ar:"عمل أفتخر به: خريطة كنز قديمة تدب فيها الحياة في أفتر إيفكتس. بدأت الخريطة والبوصلة والسفن كفكرة، ثم صمّمتها وحرّكتها وجمعتها في مشهد متحرك واحد."},  videos:['1252935501'], country:'eg', tag:'motion',
   t:{en:'Character Collage: After Effects Animation',ar:'كولاج الشخصيات: أنيميشن أفتر إيفكتس'},
   a:{en:'Animation built on an illustrated antique treasure map, with a compass and sailing ships, made in After Effects.',ar:'أنيميشن على خريطة كنز قديمة مرسومة، مع بوصلة وسفن شراعية، تم في أفتر إيفكتس.'}},
 {featured:true, id:'lamah', s:{en:"A brand film for a clinic group, from the first idea to the final export. I built the look around the Lamah mark, animated every scene and polished it until the brand felt calm, clean and trustworthy.",ar:"فيلم براند لمجموعة عيادات، من الفكرة الأولى حتى التصدير النهائي. بنيت الشكل حول علامة لمعة، وحرّكت كل مشهد، وصقلته حتى أصبحت العلامة تبدو هادئة ونظيفة وموثوقة."},  videos:['1252913045'], country:'eg', tag:'brand',
@@ -122,7 +122,7 @@ window.PROJECTS = [
 {id:'paper-texture', videos:['1252937543:b01fc8621f'], country:'eg', tag:'motion',
   t:{en:'Paper Texture: Free Animation Study',ar:'ملمس الورق: دراسة أنيميشن حرة'},
   a:{en:'A free animation study with a handmade paper texture look.',ar:'دراسة أنيميشن حرة بمظهر ملمس الورق اليدوي.'},
-  s:{en:'A free personal animation piece, made to explore a paper texture look in motion.',ar:'عمل أنيميشن حر شخصي، لتجربة مظهر ملمس الورق في الحركة.'}},
+  s:{en:'A free personal animation piece, made to explore a paper texture look in motion.',ar:'عمل أنيميشن حر شخصي، لاستكشاف مظهر ملمس الورق في الحركة.'}},
 {id:'english-learning', videos:['1252976903:9a3d814c87','1252976932:c98e30bac1','1252981801:017ba1f213'], country:['eg','us'], tag:'elearning',
   t:{en:'Love Matters: Social Skills Videos',ar:'Love Matters: فيديوهات مهارات اجتماعية'},
   a:{en:'Three animated learning videos on resolving conflict, understanding social anxiety and active listening, shown with Arabic subtitles and a sign-language interpreter on screen.',ar:'ثلاثة فيديوهات تعليمية متحركة عن حل الخلافات وفهم القلق الاجتماعي والاستماع الفعّال، تُعرض بترجمة عربية ومترجم لغة إشارة على الشاشة.'},
