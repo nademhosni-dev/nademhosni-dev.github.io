@@ -2,7 +2,7 @@
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const WA='https://wa.me/201110245336';
 const I={
- en:{skip:'Skip to work',logoName:'Nadeem Hosni',nWork:'Work',nWorld:'World',nAbout:'About',nTools:'Tools',nAi:'AI',nHire:'Start a project',langBtn:'عربي',
+ en:{trust:'Trusted work for SAMA, Etimad, STC, the Financial Academy and IPA',skip:'Skip to work',logoName:'Nadeem Hosni',nWork:'Work',nWorld:'World',nAbout:'About',nTools:'Tools',nAi:'AI',nHire:'Start a project',langBtn:'عربي',
   bub:'Coffee ☕ → frames → repeat',kicker:'Every frame tells a story',h1a:'I make ideas',h1b:'move.',
   lead:'8+ years taking projects from the first idea to the final cut: concept, script, design, animation and delivery. E-learning, brand films, campaigns and interactive work for clients across the Gulf, with AI in the pipeline and a human hand on every frame.',
   seeWork:'Watch the work ▶',wa:'Say hi on WhatsApp',s1:'years directing',s2:'films online',s3:'countries worked in',st1:'Art direction',st2:'Motion & interactive',st3:'Built for the Gulf',
@@ -29,7 +29,7 @@ const I={
   edu:'Bachelor of Computers and Information, Information Systems, <bdi dir="ltr">2012–2016</bdi>.',
   early:'Before motion design: marketing, sales, tourism and domestic travel.',
   ribbon:['Art Direction','Brand Films','E-learning','Campaigns','Interactive','Branding & Social','AI-assisted','Arabic + English']},
- ar:{skip:'تخطَّ إلى الأعمال',logoName:'نديم حسني',nWork:'الأعمال',nWorld:'العالم',nAbout:'نبذة',nTools:'الأدوات',nAi:'الذكاء الاصطناعي',nHire:'ابدأ مشروع',langBtn:'EN',
+ ar:{trust:'أعمال منفذة لـ ساما واعتماد وSTC والأكاديمية المالية ومعهد الإدارة العامة',skip:'تخطَّ إلى الأعمال',logoName:'نديم حسني',nWork:'الأعمال',nWorld:'العالم',nAbout:'نبذة',nTools:'الأدوات',nAi:'الذكاء الاصطناعي',nHire:'ابدأ مشروع',langBtn:'EN',
   bub:'قهوة ☕ ← فريمات ← تكرار',kicker:'كل فريم بيحكي',h1a:'أخلّي الأفكار',h1b:'تتحرك.',
   lead:'أكثر من 8 سنوات آخذ المشروع من الفكرة الأولى حتى النسخة النهائية: الفكرة والسكربت والتصميم والأنيميشن والتسليم. محتوى تعليمي وأفلام براند وحملات وأعمال تفاعلية لعملاء في الخليج، بالذكاء الاصطناعي في خط الإنتاج ويد بشرية على كل لقطة.',
   seeWork:'شاهد الأعمال ▶',wa:'كلّمني واتساب',s1:'سنوات إدارة فنية',s2:'فيلم منشور',s3:'دول اشتغلت فيها',st1:'إدارة فنية',st2:'موشن وتفاعلي',st3:'مصنوع للخليج',

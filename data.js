@@ -17,7 +17,7 @@ window.PROJECTS = [
   s:{en:"The idea was a trip that feels like turning the pages of an atlas. The ship crosses open space, the robot greets us from the cockpit, and every planet we reach carries its own landmarks. I kept the camera moving so each world flows into the next, and let the Arabic voiceover and the music carry the journey.",ar:"الفكرة رحلة تحس فيها إنك بتقلّب صفحات أطلس. المركبة بتعدّي في الفضاء المفتوح، والروبوت بيرحب بينا من كابينة القيادة، وكل كوكب نوصله بيحمل معالمه. خليت الكاميرا ماشية عشان كل عالم يسلّمنا للي بعده، وسبت التعليق الصوتي بالعربي والموسيقى يشيلوا الرحلة."}},
 {featured:true, id:'ivory', videos:['1252967780:cc33171e76'], country:'eg', tag:'celebration', t:{en:'Ivory: Ramadan Greeting Film',ar:'ايفوري: فيلم تهنئة رمضان'},
   a:{en:'A Ramadan greeting film for Ivory: an illustrated city at night, lanterns, fireworks and a cast of characters celebrating together.',ar:'فيلم تهنئة برمضان لشركة ايفوري: مدينة ليلية مرسومة بالفوانيس والألعاب النارية ومجموعة شخصيات تحتفل معًا.'},
-  s:{en:"A greeting film has to feel warm in the first few seconds. I built the night city and its skyline, designed the characters in their Ramadan clothes, and lit the scene with lanterns and fireworks. The film opens on a crescent and closes on a lantern, so the whole piece plays as one night.",ar:"فيلم التهنئة يجب أن يبعث الدفء من الثواني الأولى. بنيت المدينة الليلية وأفقها، وصممت الشخصيات بملابس رمضان، وأضأت المشهد بالفوانيس والألعاب النارية. يبدأ الفيلم بالهلال وينتهي بالفانوس، فيُقرأ العمل كله كلية واحدة."}},
+  s:{en:"A greeting film has to feel warm in the first few seconds. I built the night city and its skyline, designed the characters in their Ramadan clothes, and lit the scene with lanterns and fireworks. The film opens on a crescent and closes on a lantern, so the whole piece plays as one night.",ar:"فيلم التهنئة يجب أن يبعث الدفء من الثواني الأولى. بنيت المدينة الليلية وأفقها، وصممت الشخصيات بملابس رمضان، وأضأت المشهد بالفوانيس والألعاب النارية. يبدأ الفيلم بالهلال وينتهي بالفانوس، فيُقرأ العمل كله كليلة واحدة."}},
 {featured:true, id:'map3d', videos:['1252908580'], country:'eg', tag:'motion',
   t:{en:'3D Map Animation',ar:'أنيميشن خريطة ثلاثية الأبعاد'},
   a:{en:'A 3D map, built and animated: the camera moves between the marked places so the geography stays easy to read.',ar:'خريطة ثلاثية الأبعاد مبنية ومتحركة: الكاميرا بتتنقل بين الأماكن المعلّمة عشان الجغرافيا تفضل سهلة القراءة.'},
@@ -191,3 +191,6 @@ window.TAGS = {
  all:{en:'All',ar:'الكل'}, elearning:{en:'E-learning',ar:'تعليمي'}, promo:{en:'Promo',ar:'ترويجي'},
  brand:{en:'Brand',ar:'براند'}, celebration:{en:'Celebration',ar:'مناسبات'}, gov:{en:'Government',ar:'جهات حكومية'}, ai:{en:'AI-assisted',ar:'بالذكاء الاصطناعي'}, motion:{en:'Motion',ar:'موشن'}, kids:{en:'Kids & interactive',ar:'أطفال وتفاعلي'}, gaming:{en:'Gaming',ar:'ألعاب'}
 };
+
+/* strongest client work first */
+{const F=['etimad','sama','financial-academy','ivory','lamah'];const r=p=>F.indexOf(p.id)<0?99:F.indexOf(p.id);window.PROJECTS.sort((a,b)=>r(a)-r(b));}
