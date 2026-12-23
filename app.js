@@ -101,6 +101,7 @@ function card(p,i){
 }
 function renderGrid(){
  let list=P.filter(p=>tag==='all'||p.tag===tag);
+ list=[...list.filter(p=>p.concept),...list.filter(p=>!p.concept)];
  if(tag==='all'&&!expanded)list=list.filter(p=>p.featured);
  $('#grid').innerHTML=list.map(card).join('');
  $$('#grid .pc').forEach(c=>c.onclick=()=>openProject(c.dataset.id));

@@ -165,7 +165,6 @@ window.PROJECTS = [
   t:{en:'National Guard (KKMA): Military Media Explainer',ar:'الحرس الوطني (KKMA): شرح الإعلام العسكري'},
   a:{en:'An e-learning explainer on military information and the media.',ar:'فيلم تعليمي عن المعلومات العسكرية ووسائل الإعلام.'},
   s:{en:"Military information and the media is a serious subject that still needs to hold attention. I kept the look disciplined and clean, and used motion to separate each idea so the lesson stays easy to follow.",ar:"موضوع المعلومات العسكرية والإعلام جاد ويحتاج مع ذلك أن يشدّ الانتباه. حافظت على شكل منضبط ونظيف، واستخدمت الحركة للفصل بين كل فكرة وأخرى ليبقى الدرس سهل المتابعة."}}
-
 ];
 
 /* Places on the globe. pending:true = confirmed place, project details to come. */
@@ -197,60 +196,60 @@ window.TAGS = {
 
 /* Restaurant branding — six fictional brands, one card each (23 Dec 2026) */
 window.PROJECTS.push({featured:true,id:'brand-qamar',tag:'brand',
-  thumb:"branding-qamar-thumb.png?v=20261223d",
-  imgs:["branding-qamar-thumb.png?v=20261223d", "branding-qamar-sys-01.png?v=20261223d", "branding-qamar-sys-02.png?v=20261223d", "branding-qamar-sys-03.png?v=20261223d", "branding-qamar-sys-04.png?v=20261223d", "branding-qamar-sys-05.png?v=20261223d", "branding-qamar-sys-06.png?v=20261223d", "branding-qamar-sys-07.png?v=20261223d", "branding-qamar-sys-08.png?v=20261223d", "branding-qamar-sys-09.png?v=20261223d", "branding-qamar-sys-10.png?v=20261223d", "branding-qamar-sys-11.png?v=20261223d", "branding-qamar-sys-12.png?v=20261223d", "branding-qamar-fb-cover.png?v=20261223d", "branding-qamar-post-square.png?v=20261223d", "branding-qamar-post-4x5.png?v=20261223d", "branding-qamar-story.png?v=20261223d", "branding-qamar-card.png?v=20261223d"],
+  thumb:"branding-qamar-thumb.png?v=20261223e",
+  imgs:["branding-qamar-thumb.png?v=20261223e", "branding-qamar-sys-01.png?v=20261223e", "branding-qamar-sys-02.png?v=20261223e", "branding-qamar-sys-03.png?v=20261223e", "branding-qamar-sys-04.png?v=20261223e", "branding-qamar-sys-05.png?v=20261223e", "branding-qamar-sys-06.png?v=20261223e", "branding-qamar-sys-07.png?v=20261223e", "branding-qamar-sys-08.png?v=20261223e", "branding-qamar-sys-09.png?v=20261223e", "branding-qamar-sys-10.png?v=20261223e", "branding-qamar-sys-11.png?v=20261223e", "branding-qamar-sys-12.png?v=20261223e", "branding-qamar-fb-cover.png?v=20261223e", "branding-qamar-post-square.png?v=20261223e", "branding-qamar-post-4x5.png?v=20261223e", "branding-qamar-story.png?v=20261223e", "branding-qamar-card.png?v=20261223e"],
   caps:["Card cover", "Cover", "Logo suite", "Colour & type", "Menu", "Packaging", "Signage", "Interior", "Uniform", "Stationery", "Guidelines", "Voice & tone", "System at a glance", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
-  concept:true,
+  featured:true, concept:true,
   t:{en:"Qamar \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0642\u0645\u0631"},
   a:{en:"A full identity for a fictional bakery and coffee shop: crescent mark and logo lockups, colour and type system, menu, packaging, shopfront signage, interior, uniform, stationery, a short do/don't sheet and the brand voice.",ar:"هوية بصرية كاملة لمخبز وقهوة خيالي: رمز الهلال واللوجو بتنويعاته، نظام ألوان وخطوط، منيو (غلاف وصفحة)، تغليف (شنطة، كوب، سليف، استيكر)، لافتة المحل، الواجهة الداخلية، اليونيفورم، الستايشنري، صفحة إرشادات، ونبذة صوت البراند."},
   s:{en:"Concept work, not a client project. QAMAR is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. قمر براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-fryday',tag:'brand',
-  thumb:"branding-fryday-thumb.png?v=20261223d",
-  imgs:["branding-fryday-thumb.png?v=20261223d", "branding-fryday-01-style.png?v=20261223d", "branding-fryday-02-menu.png?v=20261223d", "branding-fryday-03-pack.png?v=20261223d", "branding-fryday-04-sign.png?v=20261223d", "branding-fryday-fb-cover.png?v=20261223d", "branding-fryday-post-square.png?v=20261223d", "branding-fryday-post-4x5.png?v=20261223d", "branding-fryday-story.png?v=20261223d", "branding-fryday-card.png?v=20261223d"],
+  thumb:"branding-fryday-thumb.png?v=20261223e",
+  imgs:["branding-fryday-thumb.png?v=20261223e", "branding-fryday-01-style.png?v=20261223e", "branding-fryday-02-menu.png?v=20261223e", "branding-fryday-03-pack.png?v=20261223e", "branding-fryday-04-sign.png?v=20261223e", "branding-fryday-fb-cover.png?v=20261223e", "branding-fryday-post-square.png?v=20261223e", "branding-fryday-post-4x5.png?v=20261223e", "branding-fryday-story.png?v=20261223e", "branding-fryday-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
-  concept:true,
+  featured:true, concept:true,
   t:{en:"Fryday \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0641\u0631\u0627\u064a\u062f\u064a"},
   a:{en:"A fried-chicken brand: style board, menu, packaging, shopfront, and the social kit at real export sizes (cover, square, 4:5, story, business card).",ar:"هوية مطعم فراخ مقرمشة: بورد ستايل (لوجو وألوان وخطوط)، منيو، تغليف، واجهة المحل، وتطبيقات سوشيال بمقاساتها (غلاف، مربع، ٤:٥، ستوري، كارت)."},
   s:{en:"Concept work, not a client project. FRYDAY is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. فرايدي براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-sokkar',tag:'brand',
-  thumb:"branding-sokkar-thumb.png?v=20261223d",
-  imgs:["branding-sokkar-thumb.png?v=20261223d", "branding-sokkar-01-style.png?v=20261223d", "branding-sokkar-02-menu.png?v=20261223d", "branding-sokkar-03-pack.png?v=20261223d", "branding-sokkar-04-sign.png?v=20261223d", "branding-sokkar-fb-cover.png?v=20261223d", "branding-sokkar-post-square.png?v=20261223d", "branding-sokkar-post-4x5.png?v=20261223d", "branding-sokkar-story.png?v=20261223d", "branding-sokkar-card.png?v=20261223d"],
+  thumb:"branding-sokkar-thumb.png?v=20261223e",
+  imgs:["branding-sokkar-thumb.png?v=20261223e", "branding-sokkar-01-style.png?v=20261223e", "branding-sokkar-02-menu.png?v=20261223e", "branding-sokkar-03-pack.png?v=20261223e", "branding-sokkar-04-sign.png?v=20261223e", "branding-sokkar-fb-cover.png?v=20261223e", "branding-sokkar-post-square.png?v=20261223e", "branding-sokkar-post-4x5.png?v=20261223e", "branding-sokkar-story.png?v=20261223e", "branding-sokkar-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
-  concept:true,
+  featured:true, concept:true,
   t:{en:"Sokkar \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0633\u0643\u0651\u0631"},
   a:{en:"A dessert bar identity: lime and violet, heavy display type, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية محل حلويات: ليموني وموف، خط عريض، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
   s:{en:"Concept work, not a client project. SOKKAR is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. سكّر براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-tabla',tag:'brand',
-  thumb:"branding-tabla-thumb.png?v=20261223d",
-  imgs:["branding-tabla-thumb.png?v=20261223d", "branding-tabla-01-style.png?v=20261223d", "branding-tabla-02-menu.png?v=20261223d", "branding-tabla-03-pack.png?v=20261223d", "branding-tabla-04-sign.png?v=20261223d", "branding-tabla-fb-cover.png?v=20261223d", "branding-tabla-post-square.png?v=20261223d", "branding-tabla-post-4x5.png?v=20261223d", "branding-tabla-story.png?v=20261223d", "branding-tabla-card.png?v=20261223d"],
+  thumb:"branding-tabla-thumb.png?v=20261223e",
+  imgs:["branding-tabla-thumb.png?v=20261223e", "branding-tabla-01-style.png?v=20261223e", "branding-tabla-02-menu.png?v=20261223e", "branding-tabla-03-pack.png?v=20261223e", "branding-tabla-04-sign.png?v=20261223e", "branding-tabla-fb-cover.png?v=20261223e", "branding-tabla-post-square.png?v=20261223e", "branding-tabla-post-4x5.png?v=20261223e", "branding-tabla-story.png?v=20261223e", "branding-tabla-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
-  concept:true,
+  featured:true, concept:true,
   t:{en:"Tabla \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0637\u0628\u0644\u0629"},
   a:{en:"An Egyptian street-food identity: tomato red and cream, slab type, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية أكل شارع مصري: أحمر طماطم وكريمي، خطوط سميكة، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
   s:{en:"Concept work, not a client project. TABLA is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. طبلة براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-citrus',tag:'brand',
-  thumb:"branding-citrus-thumb.png?v=20261223d",
-  imgs:["branding-citrus-thumb.png?v=20261223d", "branding-citrus-01-style.png?v=20261223d", "branding-citrus-02-menu.png?v=20261223d", "branding-citrus-03-pack.png?v=20261223d", "branding-citrus-04-sign.png?v=20261223d", "branding-citrus-fb-cover.png?v=20261223d", "branding-citrus-post-square.png?v=20261223d", "branding-citrus-post-4x5.png?v=20261223d", "branding-citrus-story.png?v=20261223d", "branding-citrus-card.png?v=20261223d"],
+  thumb:"branding-citrus-thumb.png?v=20261223e",
+  imgs:["branding-citrus-thumb.png?v=20261223e", "branding-citrus-01-style.png?v=20261223e", "branding-citrus-02-menu.png?v=20261223e", "branding-citrus-03-pack.png?v=20261223e", "branding-citrus-04-sign.png?v=20261223e", "branding-citrus-fb-cover.png?v=20261223e", "branding-citrus-post-square.png?v=20261223e", "branding-citrus-post-4x5.png?v=20261223e", "branding-citrus-story.png?v=20261223e", "branding-citrus-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
-  concept:true,
+  featured:true, concept:true,
   t:{en:"Citrus Club \u2014 Restaurant Branding",ar:"براندنج مطاعم — CITRUS CLUB"},
   a:{en:"A cold-pressed juice identity: forest green, lime and pink, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية عصير مضغوط: أخضر غامق وليموني ووردي، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
   s:{en:"Concept work, not a client project. CITRUS CLUB is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. CITRUS CLUB براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-naar',tag:'brand',
-  thumb:"branding-naar-thumb.png?v=20261223d",
-  imgs:["branding-naar-thumb.png?v=20261223d", "branding-naar-01-style.png?v=20261223d", "branding-naar-02-menu.png?v=20261223d", "branding-naar-03-pack.png?v=20261223d", "branding-naar-04-sign.png?v=20261223d", "branding-naar-fb-cover.png?v=20261223d", "branding-naar-post-square.png?v=20261223d", "branding-naar-post-4x5.png?v=20261223d", "branding-naar-story.png?v=20261223d", "branding-naar-card.png?v=20261223d"],
+  thumb:"branding-naar-thumb.png?v=20261223e",
+  imgs:["branding-naar-thumb.png?v=20261223e", "branding-naar-01-style.png?v=20261223e", "branding-naar-02-menu.png?v=20261223e", "branding-naar-03-pack.png?v=20261223e", "branding-naar-04-sign.png?v=20261223e", "branding-naar-fb-cover.png?v=20261223e", "branding-naar-post-square.png?v=20261223e", "branding-naar-post-4x5.png?v=20261223e", "branding-naar-story.png?v=20261223e", "branding-naar-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
-  concept:true,
+  featured:true, concept:true,
   t:{en:"Naar \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0646\u0627\u0631"},
   a:{en:"A charcoal grill identity: black and copper, classical Arabic type, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية مشاوي فحم: أسود ونحاسي، خط عربي كلاسيكي، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
   s:{en:"Concept work, not a client project. NAAR is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. نار براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
