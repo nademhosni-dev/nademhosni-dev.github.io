@@ -197,8 +197,8 @@ window.TAGS = {
 
 /* Restaurant branding — six fictional brands, one card each (23 Dec 2026) */
 window.PROJECTS.push({featured:true,id:'brand-qamar',tag:'brand',
-  thumb:"branding-qamar-thumb.png",
-  imgs:["branding-qamar-thumb.png", "branding-qamar-sys-01.png", "branding-qamar-sys-02.png", "branding-qamar-sys-03.png", "branding-qamar-sys-04.png", "branding-qamar-sys-05.png", "branding-qamar-sys-06.png", "branding-qamar-sys-07.png", "branding-qamar-sys-08.png", "branding-qamar-sys-09.png", "branding-qamar-sys-10.png", "branding-qamar-sys-11.png", "branding-qamar-sys-12.png", "branding-qamar-fb-cover.png", "branding-qamar-post-square.png", "branding-qamar-post-4x5.png", "branding-qamar-story.png", "branding-qamar-card.png"],
+  thumb:"branding-qamar-thumb.png?v=20261223d",
+  imgs:["branding-qamar-thumb.png?v=20261223d", "branding-qamar-sys-01.png?v=20261223d", "branding-qamar-sys-02.png?v=20261223d", "branding-qamar-sys-03.png?v=20261223d", "branding-qamar-sys-04.png?v=20261223d", "branding-qamar-sys-05.png?v=20261223d", "branding-qamar-sys-06.png?v=20261223d", "branding-qamar-sys-07.png?v=20261223d", "branding-qamar-sys-08.png?v=20261223d", "branding-qamar-sys-09.png?v=20261223d", "branding-qamar-sys-10.png?v=20261223d", "branding-qamar-sys-11.png?v=20261223d", "branding-qamar-sys-12.png?v=20261223d", "branding-qamar-fb-cover.png?v=20261223d", "branding-qamar-post-square.png?v=20261223d", "branding-qamar-post-4x5.png?v=20261223d", "branding-qamar-story.png?v=20261223d", "branding-qamar-card.png?v=20261223d"],
   caps:["Card cover", "Cover", "Logo suite", "Colour & type", "Menu", "Packaging", "Signage", "Interior", "Uniform", "Stationery", "Guidelines", "Voice & tone", "System at a glance", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   concept:true,
   t:{en:"Qamar \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0642\u0645\u0631"},
@@ -207,8 +207,8 @@ window.PROJECTS.push({featured:true,id:'brand-qamar',tag:'brand',
 });
 
 window.PROJECTS.push({featured:true,id:'brand-fryday',tag:'brand',
-  thumb:"branding-fryday-thumb.png",
-  imgs:["branding-fryday-thumb.png", "branding-fryday-01-style.png", "branding-fryday-02-menu.png", "branding-fryday-03-pack.png", "branding-fryday-04-sign.png", "branding-fryday-fb-cover.png", "branding-fryday-post-square.png", "branding-fryday-post-4x5.png", "branding-fryday-story.png", "branding-fryday-card.png"],
+  thumb:"branding-fryday-thumb.png?v=20261223d",
+  imgs:["branding-fryday-thumb.png?v=20261223d", "branding-fryday-01-style.png?v=20261223d", "branding-fryday-02-menu.png?v=20261223d", "branding-fryday-03-pack.png?v=20261223d", "branding-fryday-04-sign.png?v=20261223d", "branding-fryday-fb-cover.png?v=20261223d", "branding-fryday-post-square.png?v=20261223d", "branding-fryday-post-4x5.png?v=20261223d", "branding-fryday-story.png?v=20261223d", "branding-fryday-card.png?v=20261223d"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   concept:true,
   t:{en:"Fryday \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0641\u0631\u0627\u064a\u062f\u064a"},
@@ -217,8 +217,8 @@ window.PROJECTS.push({featured:true,id:'brand-fryday',tag:'brand',
 });
 
 window.PROJECTS.push({featured:true,id:'brand-sokkar',tag:'brand',
-  thumb:"branding-sokkar-thumb.png",
-  imgs:["branding-sokkar-thumb.png", "branding-sokkar-01-style.png", "branding-sokkar-02-menu.png", "branding-sokkar-03-pack.png", "branding-sokkar-04-sign.png", "branding-sokkar-fb-cover.png", "branding-sokkar-post-square.png", "branding-sokkar-post-4x5.png", "branding-sokkar-story.png", "branding-sokkar-card.png"],
+  thumb:"branding-sokkar-thumb.png?v=20261223d",
+  imgs:["branding-sokkar-thumb.png?v=20261223d", "branding-sokkar-01-style.png?v=20261223d", "branding-sokkar-02-menu.png?v=20261223d", "branding-sokkar-03-pack.png?v=20261223d", "branding-sokkar-04-sign.png?v=20261223d", "branding-sokkar-fb-cover.png?v=20261223d", "branding-sokkar-post-square.png?v=20261223d", "branding-sokkar-post-4x5.png?v=20261223d", "branding-sokkar-story.png?v=20261223d", "branding-sokkar-card.png?v=20261223d"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   concept:true,
   t:{en:"Sokkar \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0633\u0643\u0651\u0631"},
@@ -227,8 +227,8 @@ window.PROJECTS.push({featured:true,id:'brand-sokkar',tag:'brand',
 });
 
 window.PROJECTS.push({featured:true,id:'brand-tabla',tag:'brand',
-  thumb:"branding-tabla-thumb.png",
-  imgs:["branding-tabla-thumb.png", "branding-tabla-01-style.png", "branding-tabla-02-menu.png", "branding-tabla-03-pack.png", "branding-tabla-04-sign.png", "branding-tabla-fb-cover.png", "branding-tabla-post-square.png", "branding-tabla-post-4x5.png", "branding-tabla-story.png", "branding-tabla-card.png"],
+  thumb:"branding-tabla-thumb.png?v=20261223d",
+  imgs:["branding-tabla-thumb.png?v=20261223d", "branding-tabla-01-style.png?v=20261223d", "branding-tabla-02-menu.png?v=20261223d", "branding-tabla-03-pack.png?v=20261223d", "branding-tabla-04-sign.png?v=20261223d", "branding-tabla-fb-cover.png?v=20261223d", "branding-tabla-post-square.png?v=20261223d", "branding-tabla-post-4x5.png?v=20261223d", "branding-tabla-story.png?v=20261223d", "branding-tabla-card.png?v=20261223d"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   concept:true,
   t:{en:"Tabla \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0637\u0628\u0644\u0629"},
@@ -237,18 +237,18 @@ window.PROJECTS.push({featured:true,id:'brand-tabla',tag:'brand',
 });
 
 window.PROJECTS.push({featured:true,id:'brand-citrus',tag:'brand',
-  thumb:"branding-citrus-thumb.png",
-  imgs:["branding-citrus-thumb.png", "branding-citrus-01-style.png", "branding-citrus-02-menu.png", "branding-citrus-03-pack.png", "branding-citrus-04-sign.png", "branding-citrus-fb-cover.png", "branding-citrus-post-square.png", "branding-citrus-post-4x5.png", "branding-citrus-story.png", "branding-citrus-card.png"],
+  thumb:"branding-citrus-thumb.png?v=20261223d",
+  imgs:["branding-citrus-thumb.png?v=20261223d", "branding-citrus-01-style.png?v=20261223d", "branding-citrus-02-menu.png?v=20261223d", "branding-citrus-03-pack.png?v=20261223d", "branding-citrus-04-sign.png?v=20261223d", "branding-citrus-fb-cover.png?v=20261223d", "branding-citrus-post-square.png?v=20261223d", "branding-citrus-post-4x5.png?v=20261223d", "branding-citrus-story.png?v=20261223d", "branding-citrus-card.png?v=20261223d"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   concept:true,
-  t:{en:"Citrus Club \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0633\u064a\u062a\u0633 \u0643\u0644\u064e\u0628"},
+  t:{en:"Citrus Club \u2014 Restaurant Branding",ar:"براندنج مطاعم — CITRUS CLUB"},
   a:{en:"A cold-pressed juice identity: forest green, lime and pink, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية عصير مضغوط: أخضر غامق وليموني ووردي، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
-  s:{en:"Concept work, not a client project. CITRUS CLUB is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. سيتس كلَب براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
+  s:{en:"Concept work, not a client project. CITRUS CLUB is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. CITRUS CLUB براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-naar',tag:'brand',
-  thumb:"branding-naar-thumb.png",
-  imgs:["branding-naar-thumb.png", "branding-naar-01-style.png", "branding-naar-02-menu.png", "branding-naar-03-pack.png", "branding-naar-04-sign.png", "branding-naar-fb-cover.png", "branding-naar-post-square.png", "branding-naar-post-4x5.png", "branding-naar-story.png", "branding-naar-card.png"],
+  thumb:"branding-naar-thumb.png?v=20261223d",
+  imgs:["branding-naar-thumb.png?v=20261223d", "branding-naar-01-style.png?v=20261223d", "branding-naar-02-menu.png?v=20261223d", "branding-naar-03-pack.png?v=20261223d", "branding-naar-04-sign.png?v=20261223d", "branding-naar-fb-cover.png?v=20261223d", "branding-naar-post-square.png?v=20261223d", "branding-naar-post-4x5.png?v=20261223d", "branding-naar-story.png?v=20261223d", "branding-naar-card.png?v=20261223d"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   concept:true,
   t:{en:"Naar \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0646\u0627\u0631"},
