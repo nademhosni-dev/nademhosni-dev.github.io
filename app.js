@@ -136,7 +136,8 @@ function openProject(id){
  $('#journey').innerHTML=T('journeyN').map(x=>`<li>${x}</li>`).join('');$('#journey').classList.toggle('hidden',!st);
  $('#mWa').href=WA+'?text='+encodeURIComponent(T('waMsgP').replace('%s',curP.t[lang]));
  const isImg=!!(curP.imgs&&curP.imgs.length),isGif=!!(curP.gifs&&curP.gifs.length),media=isImg?curP.imgs:isGif?curP.gifs:curP.videos;
- $('#vtabs').innerHTML=media.length>1?media.map((v,i)=>isImg?`<button data-v="${i}" class="${i===0?'on':''}" title="${(curP.caps&&curP.caps[i])||''}"><img src="${v}" alt=""></button>`:`<button data-v="${i}">${i+1}</button>`).join(''):'';
+ $('#vtabs').innerHTML=media.length>1?media.map((v,i)=>isImg?`<button data-v="${i}" class="${i===0?'on':''}" title="${(curP.caps&&curP.caps[i])||''}"><img src="${v}" alt="" loading="eager" decoding="sync"></button>`:`<button data-v="${i}">${i+1}</button>`).join(''):'';
+ const _vc=$('#vcount'); if(_vc) _vc.textContent = media.length>1 ? (lang==='ar'? media.length+' صور' : media.length+' images') : '';
  $$('#vtabs button').forEach((b,i)=>b.onclick=()=>isImg?setImg(media[i],i):isGif?setGif(media[i],i):setVideo(media[i],i));
  $('#modal').hidden=false;document.body.style.overflow='hidden';isImg?setImg(media[0],0):isGif?setGif(media[0],0):setVideo(curP.videos[0],0);
  $('#modal .x').focus();
