@@ -216,8 +216,8 @@ window.PROJECTS.push({featured:true,id:'brand-fryday',tag:'brand',
 });
 
 window.PROJECTS.push({featured:true,id:'brand-sokkar',tag:'brand',
-  thumb:"branding-sokkar-thumb.png?v=20261223e",
-  imgs:["branding-sokkar-thumb.png?v=20261223e", "branding-sokkar-01-style.png?v=20261223e", "branding-sokkar-02-menu.png?v=20261223e", "branding-sokkar-03-pack.png?v=20261223e", "branding-sokkar-04-sign.png?v=20261223e", "branding-sokkar-fb-cover.png?v=20261223e", "branding-sokkar-post-square.png?v=20261223e", "branding-sokkar-post-4x5.png?v=20261223e", "branding-sokkar-story.png?v=20261223e", "branding-sokkar-card.png?v=20261223e"],
+  thumb:"branding-sokkar-thumb.png?v=20261223f",
+  imgs:["branding-sokkar-thumb.png?v=20261223f", "branding-sokkar-01-style.png?v=20261223e", "branding-sokkar-02-menu.png?v=20261223e", "branding-sokkar-03-pack.png?v=20261223e", "branding-sokkar-04-sign.png?v=20261223e", "branding-sokkar-fb-cover.png?v=20261223e", "branding-sokkar-post-square.png?v=20261223e", "branding-sokkar-post-4x5.png?v=20261223e", "branding-sokkar-story.png?v=20261223e", "branding-sokkar-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
   t:{en:"Sokkar \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0633\u0643\u0651\u0631"},
@@ -226,8 +226,8 @@ window.PROJECTS.push({featured:true,id:'brand-sokkar',tag:'brand',
 });
 
 window.PROJECTS.push({featured:true,id:'brand-tabla',tag:'brand',
-  thumb:"branding-tabla-thumb.png?v=20261223e",
-  imgs:["branding-tabla-thumb.png?v=20261223e", "branding-tabla-01-style.png?v=20261223e", "branding-tabla-02-menu.png?v=20261223e", "branding-tabla-03-pack.png?v=20261223e", "branding-tabla-04-sign.png?v=20261223e", "branding-tabla-fb-cover.png?v=20261223e", "branding-tabla-post-square.png?v=20261223e", "branding-tabla-post-4x5.png?v=20261223e", "branding-tabla-story.png?v=20261223e", "branding-tabla-card.png?v=20261223e"],
+  thumb:"branding-tabla-thumb.png?v=20261223f",
+  imgs:["branding-tabla-thumb.png?v=20261223f", "branding-tabla-01-style.png?v=20261223e", "branding-tabla-02-menu.png?v=20261223e", "branding-tabla-03-pack.png?v=20261223e", "branding-tabla-04-sign.png?v=20261223e", "branding-tabla-fb-cover.png?v=20261223e", "branding-tabla-post-square.png?v=20261223e", "branding-tabla-post-4x5.png?v=20261223e", "branding-tabla-story.png?v=20261223e", "branding-tabla-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
   t:{en:"Tabla \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0637\u0628\u0644\u0629"},
@@ -246,8 +246,8 @@ window.PROJECTS.push({featured:true,id:'brand-citrus',tag:'brand',
 });
 
 window.PROJECTS.push({featured:true,id:'brand-naar',tag:'brand',
-  thumb:"branding-naar-thumb.png?v=20261223e",
-  imgs:["branding-naar-thumb.png?v=20261223e", "branding-naar-01-style.png?v=20261223e", "branding-naar-02-menu.png?v=20261223e", "branding-naar-03-pack.png?v=20261223e", "branding-naar-04-sign.png?v=20261223e", "branding-naar-fb-cover.png?v=20261223e", "branding-naar-post-square.png?v=20261223e", "branding-naar-post-4x5.png?v=20261223e", "branding-naar-story.png?v=20261223e", "branding-naar-card.png?v=20261223e"],
+  thumb:"branding-naar-thumb.png?v=20261223f",
+  imgs:["branding-naar-thumb.png?v=20261223f", "branding-naar-01-style.png?v=20261223e", "branding-naar-02-menu.png?v=20261223e", "branding-naar-03-pack.png?v=20261223e", "branding-naar-04-sign.png?v=20261223e", "branding-naar-fb-cover.png?v=20261223e", "branding-naar-post-square.png?v=20261223e", "branding-naar-post-4x5.png?v=20261223e", "branding-naar-story.png?v=20261223e", "branding-naar-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
   t:{en:"Naar \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0646\u0627\u0631"},
