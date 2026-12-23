@@ -189,8 +189,69 @@ window.PLACES = {
 
 window.TAGS = {
  all:{en:'All',ar:'الكل'}, elearning:{en:'E-learning',ar:'تعليمي'}, promo:{en:'Promo',ar:'ترويجي'},
- brand:{en:'Brand',ar:'براند'}, celebration:{en:'Celebration',ar:'مناسبات'}, gov:{en:'Government',ar:'جهات حكومية'}, ai:{en:'AI-assisted',ar:'بالذكاء الاصطناعي'}, motion:{en:'Motion',ar:'موشن'}, kids:{en:'Kids & interactive',ar:'أطفال وتفاعلي'}, gaming:{en:'Gaming',ar:'ألعاب'}
+ brand:{en:'Branding',ar:'براندنج'}, celebration:{en:'Celebration',ar:'مناسبات'}, gov:{en:'Government',ar:'جهات حكومية'}, ai:{en:'AI-assisted',ar:'بالذكاء الاصطناعي'}, motion:{en:'Motion',ar:'موشن'}, kids:{en:'Kids & interactive',ar:'أطفال وتفاعلي'}, gaming:{en:'Gaming',ar:'ألعاب'}
 };
 
 /* strongest client work first */
 {const F=['etimad','sama','financial-academy','ivory','lamah'];const r=p=>F.indexOf(p.id)<0?99:F.indexOf(p.id);window.PROJECTS.sort((a,b)=>r(a)-r(b));}
+
+/* Restaurant branding — six fictional brands, one card each (23 Dec 2026) */
+window.PROJECTS.push({featured:true,id:'brand-qamar',tag:'brand',
+  thumb:"branding-qamar-thumb.png",
+  imgs:["branding-qamar-thumb.png", "branding-qamar-sys-01.png", "branding-qamar-sys-02.png", "branding-qamar-sys-03.png", "branding-qamar-sys-04.png", "branding-qamar-sys-05.png", "branding-qamar-sys-06.png", "branding-qamar-sys-07.png", "branding-qamar-sys-08.png", "branding-qamar-sys-09.png", "branding-qamar-sys-10.png", "branding-qamar-sys-11.png", "branding-qamar-sys-12.png", "branding-qamar-fb-cover.png", "branding-qamar-post-square.png", "branding-qamar-post-4x5.png", "branding-qamar-story.png", "branding-qamar-card.png"],
+  caps:["Card cover", "Cover", "Logo suite", "Colour & type", "Menu", "Packaging", "Signage", "Interior", "Uniform", "Stationery", "Guidelines", "Voice & tone", "System at a glance", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
+  concept:true,
+  t:{en:"Qamar \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0642\u0645\u0631"},
+  a:{en:"A full identity for a fictional bakery and coffee shop: crescent mark and logo lockups, colour and type system, menu, packaging, shopfront signage, interior, uniform, stationery, a short do/don't sheet and the brand voice.",ar:"هوية بصرية كاملة لمخبز وقهوة خيالي: رمز الهلال واللوجو بتنويعاته، نظام ألوان وخطوط، منيو (غلاف وصفحة)، تغليف (شنطة، كوب، سليف، استيكر)، لافتة المحل، الواجهة الداخلية، اليونيفورم، الستايشنري، صفحة إرشادات، ونبذة صوت البراند."},
+  s:{en:"Concept work, not a client project. QAMAR is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. قمر براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
+});
+
+window.PROJECTS.push({featured:true,id:'brand-fryday',tag:'brand',
+  thumb:"branding-fryday-thumb.png",
+  imgs:["branding-fryday-thumb.png", "branding-fryday-01-style.png", "branding-fryday-02-menu.png", "branding-fryday-03-pack.png", "branding-fryday-04-sign.png", "branding-fryday-fb-cover.png", "branding-fryday-post-square.png", "branding-fryday-post-4x5.png", "branding-fryday-story.png", "branding-fryday-card.png"],
+  caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
+  concept:true,
+  t:{en:"Fryday \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0641\u0631\u0627\u064a\u062f\u064a"},
+  a:{en:"A fried-chicken brand: style board, menu, packaging, shopfront, and the social kit at real export sizes (cover, square, 4:5, story, business card).",ar:"هوية مطعم فراخ مقرمشة: بورد ستايل (لوجو وألوان وخطوط)، منيو، تغليف، واجهة المحل، وتطبيقات سوشيال بمقاساتها (غلاف، مربع، ٤:٥، ستوري، كارت)."},
+  s:{en:"Concept work, not a client project. FRYDAY is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. فرايدي براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
+});
+
+window.PROJECTS.push({featured:true,id:'brand-sokkar',tag:'brand',
+  thumb:"branding-sokkar-thumb.png",
+  imgs:["branding-sokkar-thumb.png", "branding-sokkar-01-style.png", "branding-sokkar-02-menu.png", "branding-sokkar-03-pack.png", "branding-sokkar-04-sign.png", "branding-sokkar-fb-cover.png", "branding-sokkar-post-square.png", "branding-sokkar-post-4x5.png", "branding-sokkar-story.png", "branding-sokkar-card.png"],
+  caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
+  concept:true,
+  t:{en:"Sokkar \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0633\u0643\u0651\u0631"},
+  a:{en:"A dessert bar identity: lime and violet, heavy display type, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية محل حلويات: ليموني وموف، خط عريض، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
+  s:{en:"Concept work, not a client project. SOKKAR is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. سكّر براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
+});
+
+window.PROJECTS.push({featured:true,id:'brand-tabla',tag:'brand',
+  thumb:"branding-tabla-thumb.png",
+  imgs:["branding-tabla-thumb.png", "branding-tabla-01-style.png", "branding-tabla-02-menu.png", "branding-tabla-03-pack.png", "branding-tabla-04-sign.png", "branding-tabla-fb-cover.png", "branding-tabla-post-square.png", "branding-tabla-post-4x5.png", "branding-tabla-story.png", "branding-tabla-card.png"],
+  caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
+  concept:true,
+  t:{en:"Tabla \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0637\u0628\u0644\u0629"},
+  a:{en:"An Egyptian street-food identity: tomato red and cream, slab type, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية أكل شارع مصري: أحمر طماطم وكريمي، خطوط سميكة، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
+  s:{en:"Concept work, not a client project. TABLA is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. طبلة براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
+});
+
+window.PROJECTS.push({featured:true,id:'brand-citrus',tag:'brand',
+  thumb:"branding-citrus-thumb.png",
+  imgs:["branding-citrus-thumb.png", "branding-citrus-01-style.png", "branding-citrus-02-menu.png", "branding-citrus-03-pack.png", "branding-citrus-04-sign.png", "branding-citrus-fb-cover.png", "branding-citrus-post-square.png", "branding-citrus-post-4x5.png", "branding-citrus-story.png", "branding-citrus-card.png"],
+  caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
+  concept:true,
+  t:{en:"Citrus Club \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0633\u064a\u062a\u0633 \u0643\u0644\u064e\u0628"},
+  a:{en:"A cold-pressed juice identity: forest green, lime and pink, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية عصير مضغوط: أخضر غامق وليموني ووردي، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
+  s:{en:"Concept work, not a client project. CITRUS CLUB is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. سيتس كلَب براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
+});
+
+window.PROJECTS.push({featured:true,id:'brand-naar',tag:'brand',
+  thumb:"branding-naar-thumb.png",
+  imgs:["branding-naar-thumb.png", "branding-naar-01-style.png", "branding-naar-02-menu.png", "branding-naar-03-pack.png", "branding-naar-04-sign.png", "branding-naar-fb-cover.png", "branding-naar-post-square.png", "branding-naar-post-4x5.png", "branding-naar-story.png", "branding-naar-card.png"],
+  caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
+  concept:true,
+  t:{en:"Naar \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0646\u0627\u0631"},
+  a:{en:"A charcoal grill identity: black and copper, classical Arabic type, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية مشاوي فحم: أسود ونحاسي، خط عربي كلاسيكي، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
+  s:{en:"Concept work, not a client project. NAAR is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. نار براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
+});

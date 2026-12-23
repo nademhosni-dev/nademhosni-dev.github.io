@@ -239,3 +239,13 @@ html[dir=ltr] .tl .y{text-align:left}
 /* gaming GIF cards: show the square poster whole, letterbox the gif in the modal */
 .pc .th img.g{object-fit:contain;background:#0b0f1c}
 .player img{width:100%;height:100%;object-fit:contain;display:block;background:#000}
+
+/* image galleries (branding concept work) */
+.player.port{aspect-ratio:4/5;height:auto;max-height:72vh;width:min(100%,560px)}
+.pc .cw{position:absolute;z-index:3;bottom:12px;inset-inline-start:12px;background:#F3F0E9;color:#0b0f1c;border-radius:99px;padding:3px 11px;font-size:.7rem;font-weight:800;letter-spacing:.02em;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+
+/* restaurant branding galleries */
+.vtabs{flex-wrap:wrap}
+.vtabs button:has(img){padding:3px;border-radius:9px;line-height:0}
+.vtabs button img{width:56px;height:56px;object-fit:cover;display:block;border-radius:6px}
+.pcap{font:500 .8rem var(--fb);color:var(--mut);text-align:center;margin-top:12px;min-height:1.1em;letter-spacing:.02em}

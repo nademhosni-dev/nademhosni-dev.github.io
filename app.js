@@ -62,7 +62,7 @@ let lang=(new URLSearchParams(location.search).get('lang')||localStorage.getItem
 let tag='all',expanded=false,selPlace=null;
 const T=k=>I[lang][k];
 const P=window.PROJECTS,PL=window.PLACES;
-{const e=document.querySelector('[data-count="24"]');if(e){const n=P.reduce((a,p)=>a+p.videos.length,0);e.dataset.count=n;e.textContent=n}}
+{const e=document.querySelector('[data-count="24"]');if(e){const n=P.reduce((a,p)=>a+(p.videos||[]).length,0);e.dataset.count=n;e.textContent=n}}
 {const e=document.querySelector('[data-i="s3"]');const b=e&&e.previousElementSibling;if(b){const n=new Set(P.flatMap(p=>[].concat(p.country||[]))).size;b.dataset.count=n;b.textContent=n}}
 
 function applyLang(){
@@ -93,10 +93,10 @@ function renderFilters(){
  $$('#filters button').forEach(b=>b.onclick=()=>{tag=b.dataset.t;if(tag!=='all')expanded=true;renderFilters();renderGrid()});
 }
 function card(p,i){
- const tl=p.t[lang],n=(p.videos||[]).length+(p.gifs||[]).length;
- const thumb=(p.gifs&&p.gifs.length)?`<img class="g" loading="lazy" src="${(p.posters&&p.posters[0])||p.gifs[0]}" alt="${tl}">`:`<img loading="lazy" src="t_${String(p.videos[0]).split(':')[0]}.jpg" alt="${tl}">`;
+ const tl=p.t[lang],n=(p.videos||[]).length+(p.gifs||[]).length+(p.imgs||[]).length;
+ const thumb=p.thumb?`<img loading="lazy" src="${p.thumb}" alt="${tl}">`:(p.gifs&&p.gifs.length)?`<img class="g" loading="lazy" src="${(p.posters&&p.posters[0])||p.gifs[0]}" alt="${tl}">`:(p.imgs&&p.imgs.length)?`<img class="g" loading="lazy" src="${p.imgs[0]}" alt="${tl}">`:`<img loading="lazy" src="t_${String(p.videos[0]).split(':')[0]}.jpg" alt="${tl}">`;
  return `<button class="pc" style="animation-delay:${Math.min(i,12)*50}ms" data-id="${p.id}" aria-label="${tl}">
-  <div class="th">${thumb}<span class="tg">${window.TAGS[p.tag][lang]}</span>${n>1?`<span class="nv">${n} ▶</span>`:''}<span class="play">▶</span></div>
+  <div class="th">${thumb}<span class="tg">${window.TAGS[p.tag][lang]}</span>${n>1?`<span class="nv">${n}${p.imgs?'':' ▶'}</span>`:''}${p.concept?`<span class="cw">${lang==='ar'?'نماذج تصورية':'CONCEPT WORK'}</span>`:''}${p.imgs?'':'<span class="play">▶</span>'}</div>
   <div class="tx"><h3>${tl}</h3><p>${p.a[lang]}</p></div></button>`;
 }
 function renderGrid(){
@@ -123,16 +123,22 @@ function setGif(src,v){
  el.innerHTML=`<img src="${src}" alt="${curP.t[lang]}">`;
  $$('#vtabs button').forEach((b,i)=>b.classList.toggle('on',i===v));
 }
+function setImg(src,v){
+ const el=$('#player');el.className='player port';
+ el.innerHTML=`<img src="${src}" alt="${curP.t[lang]}">`;
+ const cp=$('#pcap');if(cp)cp.textContent=(curP.caps&&curP.caps[v])||'';
+ $$('#vtabs button').forEach((b,i)=>b.classList.toggle('on',i===v));
+}
 function openProject(id){
  curP=P.find(p=>p.id===id);if(!curP)return;
  $('#mTitle').textContent=curP.t[lang];$('#mAbout').textContent=curP.a[lang];
  const st=curP.s?curP.s[lang]:'';$('#mStory').classList.toggle('hidden',!st);$('#mStoryT').textContent=st;
  $('#journey').innerHTML=T('journeyN').map(x=>`<li>${x}</li>`).join('');$('#journey').classList.toggle('hidden',!st);
  $('#mWa').href=WA+'?text='+encodeURIComponent(T('waMsgP').replace('%s',curP.t[lang]));
- const isGif=!!(curP.gifs&&curP.gifs.length),media=isGif?curP.gifs:curP.videos;
- $('#vtabs').innerHTML=media.length>1?media.map((v,i)=>`<button data-v="${i}">${i+1}</button>`).join(''):'';
- $$('#vtabs button').forEach((b,i)=>b.onclick=()=>isGif?setGif(media[i],i):setVideo(media[i],i));
- $('#modal').hidden=false;document.body.style.overflow='hidden';isGif?setGif(media[0],0):setVideo(curP.videos[0],0);
+ const isImg=!!(curP.imgs&&curP.imgs.length),isGif=!!(curP.gifs&&curP.gifs.length),media=isImg?curP.imgs:isGif?curP.gifs:curP.videos;
+ $('#vtabs').innerHTML=media.length>1?media.map((v,i)=>isImg?`<button data-v="${i}" class="${i===0?'on':''}" title="${(curP.caps&&curP.caps[i])||''}"><img src="${v}" alt=""></button>`:`<button data-v="${i}">${i+1}</button>`).join(''):'';
+ $$('#vtabs button').forEach((b,i)=>b.onclick=()=>isImg?setImg(media[i],i):isGif?setGif(media[i],i):setVideo(media[i],i));
+ $('#modal').hidden=false;document.body.style.overflow='hidden';isImg?setImg(media[0],0):isGif?setGif(media[0],0):setVideo(curP.videos[0],0);
  $('#modal .x').focus();
 }
 function closeModal(){$('#modal').hidden=true;$('#player').innerHTML='';document.body.style.overflow=''}
