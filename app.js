@@ -96,7 +96,7 @@ function card(p,i){
  const tl=p.t[lang],n=(p.videos||[]).length+(p.gifs||[]).length+(p.imgs||[]).length;
  const thumb=p.thumb?`<img loading="lazy" src="${p.thumb}" alt="${tl}">`:(p.gifs&&p.gifs.length)?`<img class="g" loading="lazy" src="${(p.posters&&p.posters[0])||p.gifs[0]}" alt="${tl}">`:(p.imgs&&p.imgs.length)?`<img class="g" loading="lazy" src="${p.imgs[0]}" alt="${tl}">`:`<img loading="lazy" src="t_${String(p.videos[0]).split(':')[0]}.jpg" alt="${tl}">`;
  return `<button class="pc" style="animation-delay:${Math.min(i,12)*50}ms" data-id="${p.id}" aria-label="${tl}">
-  <div class="th">${thumb}<span class="tg">${window.TAGS[p.tag][lang]}</span>${n>1?`<span class="nv">${n}${p.imgs?'':' ▶'}</span>`:''}${p.concept&&!p.nobadge?`<span class="cw">${lang==='ar'?'نماذج تصورية':'CONCEPT WORK'}</span>`:''}${p.imgs?'':'<span class="play">▶</span>'}</div>
+  <div class="th">${thumb}<span class="tg">${window.TAGS[p.tag][lang]}</span>${n>1?`<span class="nv">${n}${p.imgs?'':' ▶'}</span>`:''}${p.imgs?'':'<span class="play">▶</span>'}</div>
   <div class="tx"><h3>${tl}</h3><p>${p.a[lang]}</p></div></button>`;
 }
 function renderGrid(){
