@@ -62,7 +62,7 @@ window.PROJECTS = [
   t:{en:'Turathy: Qatar Heritage App',ar:'تراثي: تطبيق عن تراث قطر'},
   a:{en:'A piece for the Turathy app: Qatari heritage, Qatari restaurants and places to visit in Qatar.',ar:'عمل لتطبيق تراثي: التراث القطري والمطاعم القطرية والأماكن التي يمكن زيارتها في قطر.'}},
 {id:'ipa-discover', videos:['1252982656:ff9894b3ac','1252982686:da31e7c450','1252982710:5940c3d80a','1252982584:78483bc8c0','1252982615:bd48127e44','1252982627:fc91c1e658'], country:'sa', tag:'elearning',
-  t:{en:"IPA: Discover and Lead Yourself",ar:"معهد الإدارة العامة: اكتشاف وقيادة الذات"},
+  t:{en:"IBA: Discover and Lead Yourself",ar:"معهد IBA للتعليم والتطوير: اكتشاف وقيادة الذات"},
   a:{en:"Six training videos: three island-adventure game videos (self-discovery, building strategy, final mission) and three daily introductions.",ar:"ستة فيديوهات تدريبية: ثلاثة فيديوهات لعبة جزيرة المغامرة (اكتشاف الذات وبناء الاستراتيجية والمهمة الختامية) وثلاث مقدمات يومية."},
   s:{en:"A self-leadership program needs to feel like a journey. I turned it into an island adventure with an explorer team, a compass and a treasure map, and gave each day its own short introduction.",ar:"برنامج قيادة الذات لازم يكون إحساسه رحلة. حولته إلى مغامرة جزيرة بفريق مستكشفين وبوصلة وخريطة كنز، وأعطيت كل يوم مقدمة قصيرة خاصة به."}},
 {id:'scfba', videos:['1252983860:c83a289ec9','1252983882:29f38a1fb0'], country:'sa', tag:'elearning',
