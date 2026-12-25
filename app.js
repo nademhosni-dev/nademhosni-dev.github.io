@@ -141,9 +141,11 @@ function openProject(id){
  const _vc=$('#vcount'); if(_vc) _vc.textContent = media.length>1 ? (lang==='ar'? media.length+' صور' : media.length+' images') : '';
  $$('#vtabs button').forEach((b,i)=>b.onclick=()=>isImg?setImg(media[i],i):isGif?setGif(media[i],i):setVideo(media[i],i));
  $('#modal').hidden=false;document.body.style.overflow='hidden';isImg?setImg(media[0],0):isGif?setGif(media[0],0):setVideo(curP.videos[0],0);
+ if(location.hash!=='#p='+curP.id)history.replaceState(null,'','#p='+curP.id);
  $('#modal .x').focus();
 }
-function closeModal(){$('#modal').hidden=true;$('#player').innerHTML='';document.body.style.overflow=''}
+function closeModal(){$('#modal').hidden=true;$('#player').innerHTML='';document.body.style.overflow='';
+ if(/^#p=/.test(location.hash))history.replaceState(null,'',location.pathname+location.search)}
 $$('[data-close]').forEach(e=>e.onclick=closeModal);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#modal').hidden)closeModal()});
 
@@ -266,6 +268,12 @@ $('#yr').textContent=new Date().getFullYear();
 (function(){const els=$$('[data-count]');els.forEach(el=>{const to=+el.dataset.count;let s=null;el.textContent='0';const run=t=>{s=s||t;const k=clamp((t-s)/1400);el.textContent=Math.round(easeOut(k)*to)+(el.dataset.count==='8'&&el.nextElementSibling&&el.nextElementSibling.dataset.i==='s1'?'+':'');if(k<1)requestAnimationFrame(run)};setTimeout(()=>requestAnimationFrame(run),700)})})();
 requestAnimationFrame(frame);
 if(WP!==null)setTimeout(()=>{document.documentElement.style.scrollBehavior='auto';$('#world').scrollIntoView()},100);
+
+/* deep links: /#p=<project-id> opens that project */
+function openFromHash(){const m=location.hash.match(/^#p=(.+)$/);if(!m)return;const id=decodeURIComponent(m[1]);if(P.some(p=>p.id===id))openProject(id)}
+addEventListener('hashchange',openFromHash);
+openFromHash();
 })();
+
 
 document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.pc');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}});

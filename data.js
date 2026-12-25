@@ -254,3 +254,45 @@ window.PROJECTS.push({featured:true,id:'brand-naar',tag:'brand',
   a:{en:"A charcoal grill identity: black and copper, classical Arabic type, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية مشاوي فحم: أسود ونحاسي، خط عربي كلاسيكي، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
   s:{en:"Concept work, not a client project. NAAR is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. نار براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
 });
+
+
+/* Product branding — four fictional brands, one card each (25 Dec 2026) */
+window.PROJECTS.push({featured:true,id:'brand-sirma',tag:'brand',
+  thumb:"branding-sirma-cover.jpg?v=20261225a",
+  imgs:["branding-sirma-01.jpg?v=20261225a","branding-sirma-02.jpg?v=20261225a","branding-sirma-03.jpg?v=20261225a","branding-sirma-04.jpg?v=20261225a","branding-sirma-05.jpg?v=20261225a","branding-sirma-06.jpg?v=20261225a","branding-sirma-07.jpg?v=20261225a"],
+  caps:["Identity sheet","Bottle on set","The three scents","Portrait","Composition","Launch announcement","Print macro"],
+  featured:true, concept:true,
+  t:{en:"SIRMA \u2014 Perfume House",ar:"سِرما — دار عطور"},
+  a:{en:"A Cairo perfume house with three scents and one promise: the trail outlasts the room. Identity, bottles, carton and the launch campaign.",ar:"دار عطور في القاهرة، تلات ريحات ووعد واحد: الريحة بتفضل بعد ما تمشي. الهوية والعبوات والعلبة وحملة الإطلاق."},
+  s:{en:"The brief was to sell a smell on a screen, so the identity carries the idea instead: three scents for three times of day, a mark cut into three strata (ember, brass, ink), and a bottle that takes one colour each so the shelf reads as a set. Type is Amiri with Cormorant Garamond, and the copy stays short enough to sit on a carton. Concept work: SIRMA is a fictional brand I designed from the name up, not a client project.",ar:"البريف كان يبيع ريحة على شاشة، فالهوية شايلة الفكرة بدل الصورة: تلات ريحات لتلات أوقات في اليوم، ورمز متقطّع تلات طبقات (جمر، نحاس، حبر)، وعبوة بتاخد لون واحد كل واحدة عشان الرف يتقري كمجموعة. الخط أميري مع Cormorant Garamond، والكوبي قصير على قد العلبة. نماذج تصورية: سِرما براند خيالي صممته من الصفر، مش مشروع عميل."}
+});
+
+window.PROJECTS.push({featured:true,id:'brand-room9',tag:'brand',
+  thumb:"branding-room9-cover.jpg?v=20261225a",
+  imgs:["branding-room9-01.jpg?v=20261225a","branding-room9-02.jpg?v=20261225a","branding-room9-03.jpg?v=20261225a","branding-room9-04.jpg?v=20261225a","branding-room9-05.jpg?v=20261225a","branding-room9-06.jpg?v=20261225a","branding-room9-07.jpg?v=20261225a"],
+  caps:["Identity sheet","Jar on set","The nine","Lit","In the room","Nine rooms","Label detail"],
+  featured:true, concept:true,
+  t:{en:"ROOM 9 \u2014 Scented Candles",ar:"أوضة ٩ — شمع معطّر"},
+  a:{en:"Nine rooms, nine scents, one jar. A Cairo candle brand where the room number is the name and the scent is the only decoration.",ar:"تسع أوض، تسع ريحات، برطمان واحد. براند شمع في القاهرة، رقم الأوضة هو الاسم وريحتها هي الزينة الوحيدة."},
+  s:{en:"The product is a place, so the system is built on numbers: every jar carries one room number and the scent that belongs to it, nothing else. Uncoated 220 gsm paper, one print, one colour block for the number; the packaging stays quiet so the shelf reads as a hotel corridor of rooms rather than a row of candles. Concept work: ROOM 9 is a fictional brand, not a client project.",ar:"المنتج مكان، فالنظام مبني على الأرقام: كل برطمان شايل رقم أوضة وريحتها، ومفيش حاجة تانية. ورق غير مطلي ٢٢٠ جرام، طبعة واحدة، وبلوك لون واحد للرقم؛ والتغليف هادي عشان الرف يتقري ككوريدور أوض في فندق مش صف شمع. نماذج تصورية: أوضة ٩ براند خيالي، مش مشروع عميل."}
+});
+
+window.PROJECTS.push({featured:true,id:'brand-thinlayer',tag:'brand',
+  thumb:"branding-thinlayer-cover.jpg?v=20261225a",
+  imgs:["branding-thinlayer-01.jpg?v=20261225a","branding-thinlayer-02.jpg?v=20261225a","branding-thinlayer-03.jpg?v=20261225a","branding-thinlayer-04.jpg?v=20261225a","branding-thinlayer-05.jpg?v=20261225a","branding-thinlayer-06.jpg?v=20261225a","branding-thinlayer-07.jpg?v=20261225a"],
+  caps:["Identity sheet","Tube on set","The instruction","Cross-section","28-day course","Flat lay","In use"],
+  featured:true, concept:true,
+  t:{en:"THIN LAYER \u2014 Barrier Cream",ar:"طبقة رقيقة — كريم حاجز"},
+  a:{en:"A barrier cream built on the sentence every tube already carries: apply a thin layer. The brand turns the instruction into the product story.",ar:"كريم حاجز مبني على الجملة اللي كل أنبوبة شايلاها: يُدهن بطبقة رقيقة. البراند حوّل التعليمة لقصة المنتج."},
+  s:{en:"The protection sits on top of the skin, so the cream is applied thin, not thick, and that one fact became the whole identity: a single carmine rule across white, the instruction set large on the pack, and a 28-day course (day on, day off) instead of an open-ended tube. Type does the work, photography only confirms it. Concept work: THIN LAYER is a fictional brand, not a client project.",ar:"الحماية قاعدة فوق الجلد، فالكريم بيتدهن رقيق مش كتير، والحقيقة دي بقت الهوية كلها: خط قرمزي واحد على أبيض، والتعليمة بحجم كبير على العبوة، وكورس ٢٨ يوم (يوم ويوم) بدل أنبوبة مفتوحة. الخط هو اللي شايل الشغل، والصور بتأكد بس. نماذج تصورية: طبقة رقيقة براند خيالي، مش مشروع عميل."}
+});
+
+window.PROJECTS.push({featured:true,id:'brand-hibr',tag:'brand',
+  thumb:"branding-hibr-cover.jpg?v=20261225a",
+  imgs:["branding-hibr-01.jpg?v=20261225a","branding-hibr-02.jpg?v=20261225a","branding-hibr-03.jpg?v=20261225a","branding-hibr-04.jpg?v=20261225a","branding-hibr-05.jpg?v=20261225a","branding-hibr-06.jpg?v=20261225a","branding-hibr-07.jpg?v=20261225a"],
+  caps:["Identity sheet","Pouch on set","The range","On the counter","Pack faces","Print detail","The mark"],
+  featured:true, concept:true,
+  t:{en:"HIBR \u2014 Coffee in a Pouch",ar:"حبر — قهوة في باكيت"},
+  a:{en:"A coffee brand where the pack is one ink on one ground, and the ground is the roast. Three SKUs read as a ladder from across the shelf.",ar:"براند قهوة، العبوة حبر واحد على أرضية واحدة، والأرضية هي التحميصة. تلات منتجات بتتقري كتدرّج من بعيد على الرف."},
+  s:{en:"Coffee pouches live or die on the front-of-pack read, so the shelf was the design problem, not the photography: the name and the ring sit large enough to read at distance, and the band carries the roast in Latin and Arabic. The ink never changes; the ground darkens with the roast, so the roast itself is the information. Concept work: HIBR is a fictional brand, not a client project.",ar:"الباكيت بيتقري من بعيد أو مبيتقريش، فالرف كان مشكلة التصميم مش الفوتوغرافيا: الاسم والحلقة بحجم يتقروا من مسافة، والشريط شايل التحميصة بالعربي واللاتيني. الحبر ما بيتغيرش؛ الأرضية هي اللي بتغمق مع التحميصة، فالتحميصة نفسها هي المعلومة. نماذج تصورية: حبر براند خيالي، مش مشروع عميل."}
+});
