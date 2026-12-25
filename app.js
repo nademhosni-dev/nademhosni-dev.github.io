@@ -108,7 +108,6 @@ function card(p,i){
 }
 function renderGrid(){
  let list=P.filter(p=>tag==='all'||p.tag===tag);
- list=[...list.filter(p=>p.concept),...list.filter(p=>!p.concept)];
  if(tag==='all'&&!expanded)list=list.filter(p=>p.featured);
  $('#grid').innerHTML=list.map(card).join('');
  $$('#grid .pc').forEach(c=>c.onclick=()=>openProject(c.dataset.id));
@@ -288,7 +287,7 @@ function frame(now){
  if(p>=1&&e>=.99)settled=true;
 }
 window.addEventListener('load',()=>{size()});
-window.VMETA={};
+window.VMETA=window.VMETA||{};
 buildPins();applyLang();
 $('#langBtn').onclick=()=>{lang=lang==='ar'?'en':'ar';applyLang()};
 const _mb=$('#menuBtn');if(_mb){const _nv=$('#nav');_mb.onclick=()=>{const o=_nv.classList.toggle('open');_mb.setAttribute('aria-expanded',o?'true':'false')};$$('#nav .links a').forEach(x=>x.onclick=()=>{_nv.classList.remove('open');_mb.setAttribute('aria-expanded','false')});}

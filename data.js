@@ -188,11 +188,9 @@ window.PLACES = {
 
 window.TAGS = {
  all:{en:'All',ar:'الكل'}, elearning:{en:'E-learning',ar:'تعليمي'}, promo:{en:'Promo',ar:'ترويجي'},
- brand:{en:'Branding',ar:'براندنج'}, celebration:{en:'Celebration',ar:'مناسبات'}, gov:{en:'Government',ar:'جهات حكومية'}, ai:{en:'AI-assisted',ar:'بالذكاء الاصطناعي'}, motion:{en:'Motion',ar:'موشن'}, kids:{en:'Kids & interactive',ar:'أطفال وتفاعلي'}, gaming:{en:'Gaming',ar:'ألعاب'}
+ brand:{en:'Branding',ar:'براندنج'}, celebration:{en:'Celebration',ar:'مناسبات'}, gov:{en:'Government',ar:'جهات حكومية'}, ai:{en:'AI-assisted',ar:'بالذكاء الاصطناعي'}, motion:{en:'Motion',ar:'موشن'}, kids:{en:'Kids & interactive',ar:'أطفال وتفاعلي'}, gaming:{en:'Gaming',ar:'ألعاب'}, series:{en:'Series',ar:'مسلسل'}
 };
 
-/* strongest client work first */
-{const F=['etimad','sama','financial-academy','ivory','lamah'];const r=p=>F.indexOf(p.id)<0?99:F.indexOf(p.id);window.PROJECTS.sort((a,b)=>r(a)-r(b));}
 
 /* Restaurant branding — six fictional brands, one card each (23 Dec 2026) */
 window.PROJECTS.push({featured:true,id:'brand-qamar',tag:'brand',
@@ -305,3 +303,20 @@ window.PROJECTS.push({featured:true,id:'content-development',tag:'elearning',
   t:{en:'Content Development',ar:'تطوير المحتوى'},
   a:{en:'A film and presentation showing how we turn expert-approved material into interactive learning content, ready to upload to a learning management system.',ar:'فيلم وعرض تقديمي يوضحان إزاي بنحوّل محتوى معتمد من خبير المادة إلى تجربة تعلّم تفاعلية جاهزة للرفع على منصة التعلّم.'}
 });
+
+/* Marei — the animated series (one card, every episode goes here) */
+window.PROJECTS.push({featured:true,id:'marei',tag:'series',
+  thumb:'marei-cover.jpg', videos:['1257971493','1257971526'], country:'eg',
+  t:{en:'Marei: An Animated Series',ar:'مرعي: مسلسل رسوم متحركة'},
+  a:{en:'A short animated series: a small robot called Marei takes us through Cairo, from the ticket machines and the metro gates to the ride itself and the streets after it. Each episode is its own scene; the robot is the thread.',
+     ar:'سلسلة رسوم متحركة قصيرة: روبوت صغير اسمه مرعي بياخدنا في جولة في القاهرة، من شبابيك التذاكر وبوابات المترو للرحلة نفسها والشوارع بعدها. كل حلقة مشهد قائم بذاته، والروبوت هو الخيط اللي بيجمعهم.'},
+  s:{en:"One character, one world, one scene per episode. The first episode is Marei working out the metro gate; the second is the ride itself and the people on it. Same look, same city, and every new episode joins this card rather than starting a new one.",
+     ar:"شخصية واحدة وعالم واحد ومشهد واحد في كل حلقة. الحلقة الأولى مرعي وهو بيحاول يعدّي من بوابة المترو، والتانية الرحلة نفسها والناس اللي فيها. نفس الشكل ونفس المدينة، وكل حلقة جديدة بتنضم للكارت ده مش بتعمل كارت جديد."},
+});
+
+/* vertical films play tall in the modal */
+window.VMETA = Object.assign(window.VMETA||{}, {'1257971493':{w:720,h:1280},'1257971526':{w:720,h:1280}});
+
+/* display order: top of the grid first (strongest work first, types mixed, branding never leads) */
+window.DISPLAY_ORDER = ["marei", "etimad", "sama", "financial-academy", "ivory", "founding-day", "lamah", "holiday-best", "toon", "shorts-2d", "map3d", "character-collage", "e-and", "stc", "content-development", "tvtc", "afaq", "ipa-discover", "kku", "brand-qamar", "ai-id", "child-protection", "brand-fryday", "qatar-heritage", "scfba", "gaming-idents", "brand-sirma", "ipa-change", "cenomi", "brand-sokkar", "english-learning", "islam-web", "brand-room9", "ipa-social", "fruit-benefits", "brand-hibr", "socpa", "paper-texture", "brand-tabla", "moe", "labor-culture", "brand-thinlayer", "seu", "atom", "brand-citrus", "taqeem", "kids-interactive", "brand-naar", "judicial-training", "fozan", "ipa", "salam", "know-ademy", "avatar", "knowledgecity"];
+window.PROJECTS.sort((a,b)=>{const O=window.DISPLAY_ORDER;const i=O.indexOf(a.id),j=O.indexOf(b.id);return (i<0?1e9:i)-(j<0?1e9:j)});
