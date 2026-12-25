@@ -196,103 +196,103 @@ window.TAGS = {
 
 /* Restaurant branding — six fictional brands, one card each (23 Dec 2026) */
 window.PROJECTS.push({featured:true,id:'brand-qamar',tag:'brand',
-  thumb:"branding-qamar-thumb.png?v=20261225b",
-  imgs:["branding-qamar-thumb.png?v=20261225b", "branding-qamar-sys-01.png?v=20261225b", "branding-qamar-sys-02.png?v=20261225b", "branding-qamar-sys-03.png?v=20261225b", "branding-qamar-sys-04.png?v=20261225b", "branding-qamar-sys-05.png?v=20261225b", "branding-qamar-sys-06.png?v=20261225b", "branding-qamar-sys-07.png?v=20261225b", "branding-qamar-sys-08.png?v=20261225b", "branding-qamar-sys-09.png?v=20261225b", "branding-qamar-sys-10.png?v=20261225b", "branding-qamar-sys-11.png?v=20261225b", "branding-qamar-sys-12.png?v=20261225b", "branding-qamar-fb-cover.png?v=20261225b", "branding-qamar-post-square.png?v=20261225b", "branding-qamar-post-4x5.png?v=20261225b", "branding-qamar-story.png?v=20261225b", "branding-qamar-card.png?v=20261225b"],
+  thumb:"branding-qamar-thumb.png?v=20261223e",
+  imgs:["branding-qamar-thumb.png?v=20261223e", "branding-qamar-sys-01.png?v=20261223e", "branding-qamar-sys-02.png?v=20261223e", "branding-qamar-sys-03.png?v=20261223e", "branding-qamar-sys-04.png?v=20261223e", "branding-qamar-sys-05.png?v=20261223e", "branding-qamar-sys-06.png?v=20261223e", "branding-qamar-sys-07.png?v=20261223e", "branding-qamar-sys-08.png?v=20261223e", "branding-qamar-sys-09.png?v=20261223e", "branding-qamar-sys-10.png?v=20261223e", "branding-qamar-sys-11.png?v=20261223e", "branding-qamar-sys-12.png?v=20261223e", "branding-qamar-fb-cover.png?v=20261223e", "branding-qamar-post-square.png?v=20261223e", "branding-qamar-post-4x5.png?v=20261223e", "branding-qamar-story.png?v=20261223e", "branding-qamar-card.png?v=20261223e"],
   caps:["Card cover", "Cover", "Logo suite", "Colour & type", "Menu", "Packaging", "Signage", "Interior", "Uniform", "Stationery", "Guidelines", "Voice & tone", "System at a glance", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
-  t:{en:"Qamar \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0642\u0645\u0631"},
-  a:{en:"A full identity for a fictional bakery and coffee shop: crescent mark and logo lockups, colour and type system, menu, packaging, shopfront signage, interior, uniform, stationery, a short do/don't sheet and the brand voice.",ar:"هوية بصرية كاملة لمخبز وقهوة خيالي: رمز الهلال واللوجو بتنويعاته، نظام ألوان وخطوط، منيو (غلاف وصفحة)، تغليف (شنطة، كوب، سليف، استيكر)، لافتة المحل، الواجهة الداخلية، اليونيفورم، الستايشنري، صفحة إرشادات، ونبذة صوت البراند."},
-  s:{en:"Concept work, not a client project. QAMAR is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. قمر براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
+  t:{en:"Qamar \u2014 Restaurant Branding",ar:"قمر — براندنج مطاعم"},
+  a:{en:"A full identity for a bakery and coffee shop: crescent mark and logo lockups, colour and type system, menu, packaging, shopfront signage, interior, uniform, stationery, a short do/don't sheet and the brand voice.",ar:"هوية بصرية كاملة لمخبز وقهوة: رمز الهلال واللوجو بتنويعاته، نظام ألوان وخطوط، منيو (غلاف وصفحة)، تغليف (شنطة، كوب، سليف، استيكر)، لافتة المحل، الواجهة الداخلية، اليونيفورم، الستايشنري، صفحة إرشادات، ونبذة صوت البراند."},
+  s:{en:"A bakery and coffee shop built on one mark: a crescent cut clean enough to sit on a cup, with a menu and a shopfront that carry no decoration at all. The ground is a dark roast brown with a single gold accent, so the sign reads from across the street while the packaging stays quiet on the shelf. Arabic and Latin are set to the same optical weight so the two languages speak in one voice.",ar:"مخبز وقهوة مبنيين على رمز واحد: هلال نضيف يقعد على الكوب، ومنيو وواجهة من غير زخرفة خالص. الأرضية بني غامق مع أكسنت دهبي واحد، فاللافتة تتقري من آخر الشارع والتغليف يفضل هادي على الرف. العربي واللاتيني متظبطين على نفس الوزن البصري عشان اللغة تبقى صوت واحد."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-fryday',tag:'brand',
   thumb:"branding-fryday-thumb.png?v=20261223e",
-  imgs:["branding-fryday-thumb.png?v=20261223e", "branding-fryday-01-style.png?v=20261225b", "branding-fryday-02-menu.png?v=20261225b", "branding-fryday-03-pack.png?v=20261225b", "branding-fryday-04-sign.png?v=20261225b", "branding-fryday-fb-cover.png?v=20261223e", "branding-fryday-post-square.png?v=20261223e", "branding-fryday-post-4x5.png?v=20261223e", "branding-fryday-story.png?v=20261223e", "branding-fryday-card.png?v=20261223e"],
+  imgs:["branding-fryday-thumb.png?v=20261223e", "branding-fryday-01-style.png?v=20261223e", "branding-fryday-02-menu.png?v=20261223e", "branding-fryday-03-pack.png?v=20261223e", "branding-fryday-04-sign.png?v=20261223e", "branding-fryday-fb-cover.png?v=20261223e", "branding-fryday-post-square.png?v=20261223e", "branding-fryday-post-4x5.png?v=20261223e", "branding-fryday-story.png?v=20261223e", "branding-fryday-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
-  t:{en:"Fryday \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0641\u0631\u0627\u064a\u062f\u064a"},
-  a:{en:"A fried-chicken brand: style board, menu, packaging, shopfront, and the social kit at real export sizes (cover, square, 4:5, story, business card).",ar:"هوية مطعم فراخ مقرمشة: بورد ستايل (لوجو وألوان وخطوط)، منيو، تغليف، واجهة المحل، وتطبيقات سوشيال بمقاساتها (غلاف، مربع، ٤:٥، ستوري، كارت)."},
-  s:{en:"Concept work, not a client project. FRYDAY is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. فرايدي براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
+  t:{en:"Fryday \u2014 Restaurant Branding",ar:"فرايدي — براندنج مطاعم"},
+  a:{en:"A fried-chicken brand: style board, menu, packaging, shopfront, and the social kit at real export sizes (cover, square, 4:5, story, business card).",ar:"هوية مطعم فراخ مقرمشة: ستايل بورد (لوجو وألوان وخطوط)، منيو، تغليف، واجهة المحل، وتطبيقات سوشيال بمقاساتها (غلاف، مربع، ٤:٥، ستوري، كارت)."},
+  s:{en:"Fried chicken, so the identity shouts the way the food does: heavy condensed display type, a hot-honey pink line cutting the frame, and a menu that photographs well on a phone. Everything is built for the delivery app first and the shopfront second, which is why the type is huge and the colour is loud even at thumbnail size.",ar:"فراخ مقرمشة، فالهوية بتزعّق زي الأكل: خط عريض مضغوط، وخط وردي بلون العسل الحار بيقطع الكادر، ومنيو بيتصور حلو على الموبايل. كل حاجة مبنية للتطبيق الأول والواجهة التانية، عشان كده الخط كبير واللون عالي وهو صغير."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-sokkar',tag:'brand',
   thumb:"branding-sokkar-thumb.png?v=20261223f",
-  imgs:["branding-sokkar-thumb.png?v=20261223f", "branding-sokkar-01-style.png?v=20261225b", "branding-sokkar-02-menu.png?v=20261225b", "branding-sokkar-03-pack.png?v=20261225b", "branding-sokkar-04-sign.png?v=20261225b", "branding-sokkar-fb-cover.png?v=20261223e", "branding-sokkar-post-square.png?v=20261223e", "branding-sokkar-post-4x5.png?v=20261225b", "branding-sokkar-story.png?v=20261223e", "branding-sokkar-card.png?v=20261223e"],
+  imgs:["branding-sokkar-thumb.png?v=20261223f", "branding-sokkar-01-style.png?v=20261223e", "branding-sokkar-02-menu.png?v=20261223e", "branding-sokkar-03-pack.png?v=20261223e", "branding-sokkar-04-sign.png?v=20261223e", "branding-sokkar-fb-cover.png?v=20261223e", "branding-sokkar-post-square.png?v=20261223e", "branding-sokkar-post-4x5.png?v=20261223e", "branding-sokkar-story.png?v=20261223e", "branding-sokkar-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
-  t:{en:"Sokkar \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0633\u0643\u0651\u0631"},
-  a:{en:"A dessert bar identity: lime and violet, heavy display type, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية محل حلويات: ليموني وموف، خط عريض، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
-  s:{en:"Concept work, not a client project. SOKKAR is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. سكّر براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
+  t:{en:"Sokkar \u2014 Restaurant Branding",ar:"سكّر — براندنج مطاعم"},
+  a:{en:"A dessert bar identity: amber and brown on a near-black ground, heavy display type, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية محل حلويات: أمبر وبني على أرضية شبه سودة، خط عريض، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
+  s:{en:"A dessert bar where the sweets are the only bright thing in the frame: an amber accent and a brown support on a near-black ground, so a plate of baklava does the colour work by itself. The display type is heavy and set tight, the menu stays black, and the shopfront repeats the same two colours so the sign and the plate agree.",ar:"محل حلويات الحلو فيه هو الحاجة اللامعة الوحيدة في الكادر: أكسنت أمبر وبني مساند على أرضية شبه سودة، فطبق البقلاوة بيعمل اللون لوحده. الخط عريض ومقفول، والمنيو أسود، والواجهة بتكرر نفس اللونين عشان اللافتة والطبق يتفقوا."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-tabla',tag:'brand',
   thumb:"branding-tabla-thumb.png?v=20261223f",
-  imgs:["branding-tabla-thumb.png?v=20261223f", "branding-tabla-01-style.png?v=20261225b", "branding-tabla-02-menu.png?v=20261225b", "branding-tabla-03-pack.png?v=20261225b", "branding-tabla-04-sign.png?v=20261225b", "branding-tabla-fb-cover.png?v=20261223e", "branding-tabla-post-square.png?v=20261223e", "branding-tabla-post-4x5.png?v=20261223e", "branding-tabla-story.png?v=20261223e", "branding-tabla-card.png?v=20261225b"],
+  imgs:["branding-tabla-thumb.png?v=20261223f", "branding-tabla-01-style.png?v=20261223e", "branding-tabla-02-menu.png?v=20261223e", "branding-tabla-03-pack.png?v=20261223e", "branding-tabla-04-sign.png?v=20261223e", "branding-tabla-fb-cover.png?v=20261223e", "branding-tabla-post-square.png?v=20261223e", "branding-tabla-post-4x5.png?v=20261223e", "branding-tabla-story.png?v=20261223e", "branding-tabla-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
-  t:{en:"Tabla \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0637\u0628\u0644\u0629"},
+  t:{en:"Tabla \u2014 Restaurant Branding",ar:"طبلة — براندنج مطاعم"},
   a:{en:"An Egyptian street-food identity: tomato red and cream, slab type, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية أكل شارع مصري: أحمر طماطم وكريمي، خطوط سميكة، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
-  s:{en:"Concept work, not a client project. TABLA is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. طبلة براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
+  s:{en:"Egyptian street food, so the identity borrows from the cart it came from: tomato red and cream, an Arabic face with a kufi flavour, and a menu that can be read standing up in a queue. The packaging keeps one flat red and one cream so the paper looks cheap on purpose, and the type is the only decoration.",ar:"أكل شارع مصري، فالهوية واخدة من العربية اللي جاي منها: أحمر طماطم وكريمي، وخط عربي بروح الكوفي، ومنيو يتقري وانت واقف في الطابور. التغليف فيه أحمر فلات وكريمي واحد عشان الورق يبان رخيص بالسؤال، والخط هو الزينة الوحيدة."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-citrus',tag:'brand',
-  thumb:"branding-citrus-thumb.png?v=20261225b",
-  imgs:["branding-citrus-thumb.png?v=20261225b", "branding-citrus-01-style.png?v=20261225b", "branding-citrus-02-menu.png?v=20261225b", "branding-citrus-03-pack.png?v=20261225b", "branding-citrus-04-sign.png?v=20261225b", "branding-citrus-fb-cover.png?v=20261225b", "branding-citrus-post-square.png?v=20261225b", "branding-citrus-post-4x5.png?v=20261225b", "branding-citrus-story.png?v=20261225b", "branding-citrus-card.png?v=20261225b"],
+  thumb:"branding-citrus-thumb.png?v=20261223e",
+  imgs:["branding-citrus-thumb.png?v=20261223e", "branding-citrus-01-style.png?v=20261223e", "branding-citrus-02-menu.png?v=20261223e", "branding-citrus-03-pack.png?v=20261223e", "branding-citrus-04-sign.png?v=20261223e", "branding-citrus-fb-cover.png?v=20261223e", "branding-citrus-post-square.png?v=20261223e", "branding-citrus-post-4x5.png?v=20261223e", "branding-citrus-story.png?v=20261223e", "branding-citrus-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
-  t:{en:"Citrus Club \u2014 Restaurant Branding",ar:"براندنج مطاعم — CITRUS CLUB"},
-  a:{en:"A cold-pressed juice identity: forest green, lime and pink, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية عصير مضغوط: أخضر غامق وليموني ووردي، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
-  s:{en:"Concept work, not a client project. CITRUS CLUB is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. CITRUS CLUB براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
+  t:{en:"Citrus Club \u2014 Restaurant Branding",ar:"سيترس كلوب — براندنج مطاعم"},
+  a:{en:"A cold-pressed juice identity: forest green, lime and pink, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية عصير معصور على البارد: أخضر غامق وليموني ووردي، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
+  s:{en:"Cold-pressed juice, so the palette has to feel colder than the fruit: forest green as the ground, lime for the product, and a pink that exists only on the price tags and the cups. The type is compact and the layout is a grid, so a menu of twelve drinks still reads in one glance at the counter.",ar:"عصير معصور على البارد، فالباليت لازم يبان أبرد من الفاكهة: أخضر غامق أرضية، ليموني للمنتج، ووردي موجود بس على الأسعار والكوبايات. الخط مضغوط والتقسيم جريد، فمنيو فيه اتناشر مشروب بيتقري في نظرة واحدة على الكاونتر."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-naar',tag:'brand',
-  thumb:"branding-naar-thumb.png?v=20261225b",
-  imgs:["branding-naar-thumb.png?v=20261225b", "branding-naar-01-style.png?v=20261225b", "branding-naar-02-menu.png?v=20261225b", "branding-naar-03-pack.png?v=20261225b", "branding-naar-04-sign.png?v=20261225b", "branding-naar-fb-cover.png?v=20261225b", "branding-naar-post-square.png?v=20261225b", "branding-naar-post-4x5.png?v=20261225b", "branding-naar-story.png?v=20261223e", "branding-naar-card.png?v=20261223e"],
+  thumb:"branding-naar-thumb.png?v=20261223f",
+  imgs:["branding-naar-thumb.png?v=20261223f", "branding-naar-01-style.png?v=20261223e", "branding-naar-02-menu.png?v=20261223e", "branding-naar-03-pack.png?v=20261223e", "branding-naar-04-sign.png?v=20261223e", "branding-naar-fb-cover.png?v=20261223e", "branding-naar-post-square.png?v=20261223e", "branding-naar-post-4x5.png?v=20261223e", "branding-naar-story.png?v=20261223e", "branding-naar-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
-  t:{en:"Naar \u2014 Restaurant Branding",ar:"\u0628\u0631\u0627\u0646\u062f\u0646\u062c \u0645\u0637\u0627\u0639\u0645 \u2014 \u0646\u0627\u0631"},
+  t:{en:"Naar \u2014 Restaurant Branding",ar:"نار — براندنج مطاعم"},
   a:{en:"A charcoal grill identity: black and copper, classical Arabic type, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية مشاوي فحم: أسود ونحاسي، خط عربي كلاسيكي، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
-  s:{en:"Concept work, not a client project. NAAR is a fictional brand I designed from the name up: mark, palette, type, menu, packaging and the social kit. Nothing here was commissioned by a real restaurant.",ar:"نماذج تصورية، مش مشروع عميل. نار براند خيالي صممته من الصفر: الرمز، الألوان، الخط، المنيو، التغليف، وتطبيقات السوشيال. مفيش مطعم حقيقي طلب الشغل ده."}
+  s:{en:"A grill house, so the identity is made of what the fire leaves behind: charcoal black, copper for the flame, and a kufi Arabic that holds its shape in white on black. The menu, the packaging and the sign all sit on the same charcoal, which leaves the copper as the only warm thing a customer sees at night.",ar:"مشويات، فالهوية مبنية من اللي النار بتسيبه: أسود فحم، نحاسي للهب، وخط كوفي بيحافظ على شكله أبيض على أسود. المنيو والتغليف واللافتة كلهم على نفس الفحم، فالنحاسي هو الحاجة الدافية الوحيدة اللي الزبون بيشوفها بالليل."}
 });
 
 
 /* Product branding — four fictional brands, one card each (25 Dec 2026) */
 window.PROJECTS.push({featured:true,id:'brand-sirma',tag:'brand',
-  thumb:"branding-sirma-cover.jpg?v=20261225a",
+  thumb:"branding-sirma-cover.jpg?v=20261225g",
   imgs:["branding-sirma-01.jpg?v=20261225a","branding-sirma-02.jpg?v=20261225a","branding-sirma-03.jpg?v=20261225a","branding-sirma-04.jpg?v=20261225a","branding-sirma-05.jpg?v=20261225a","branding-sirma-06.jpg?v=20261225a","branding-sirma-07.jpg?v=20261225a"],
   caps:["Identity sheet","Bottle on set","The three scents","Portrait","Composition","Launch announcement","Print macro"],
   featured:true, concept:true,
-  t:{en:"SIRMA \u2014 Perfume House",ar:"سِرما — دار عطور"},
+  t:{en:"Sirma \u2014 Perfume House",ar:"سِرما — دار عطور"},
   a:{en:"A Cairo perfume house with three scents and one promise: the trail outlasts the room. Identity, bottles, carton and the launch campaign.",ar:"دار عطور في القاهرة، تلات ريحات ووعد واحد: الريحة بتفضل بعد ما تمشي. الهوية والعبوات والعلبة وحملة الإطلاق."},
-  s:{en:"The brief was to sell a smell on a screen, so the identity carries the idea instead: three scents for three times of day, a mark cut into three strata (ember, brass, ink), and a bottle that takes one colour each so the shelf reads as a set. Type is Amiri with Cormorant Garamond, and the copy stays short enough to sit on a carton. Concept work: SIRMA is a fictional brand I designed from the name up, not a client project.",ar:"البريف كان يبيع ريحة على شاشة، فالهوية شايلة الفكرة بدل الصورة: تلات ريحات لتلات أوقات في اليوم، ورمز متقطّع تلات طبقات (جمر، نحاس، حبر)، وعبوة بتاخد لون واحد كل واحدة عشان الرف يتقري كمجموعة. الخط أميري مع Cormorant Garamond، والكوبي قصير على قد العلبة. نماذج تصورية: سِرما براند خيالي صممته من الصفر، مش مشروع عميل."}
+  s:{en:"The brief was to sell a smell on a screen, so the identity carries the idea instead: three scents for three times of day, a mark cut into three strata (ember, brass, ink), and a bottle that takes one colour each so the shelf reads as a set. Type is Amiri with Cormorant Garamond, and the copy stays short enough to sit on a carton.",ar:"البريف كان إننا نبيع ريحة على شاشة، فالهوية شايلة الفكرة بدل الصورة: تلات ريحات لتلات أوقات في اليوم، ورمز متقطّع تلات طبقات (جمر، نحاس، حبر)، وكل عبوة بتاخد لون واحد عشان الرف يتقري كمجموعة. الخط أميري مع Cormorant Garamond، والكوبي قصير على قد العلبة."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-room9',tag:'brand',
-  thumb:"branding-room9-cover.jpg?v=20261225a",
+  thumb:"branding-room9-cover.jpg?v=20261225g",
   imgs:["branding-room9-01.jpg?v=20261225a","branding-room9-02.jpg?v=20261225a","branding-room9-03.jpg?v=20261225a","branding-room9-04.jpg?v=20261225a","branding-room9-05.jpg?v=20261225a","branding-room9-06.jpg?v=20261225a","branding-room9-07.jpg?v=20261225a"],
   caps:["Identity sheet","Jar on set","The nine","Lit","In the room","Nine rooms","Label detail"],
   featured:true, concept:true,
-  t:{en:"ROOM 9 \u2014 Scented Candles",ar:"أوضة ٩ — شمع معطّر"},
+  t:{en:"Room 9 \u2014 Scented Candles",ar:"أوضة ٩ — شمع معطّر"},
   a:{en:"Nine rooms, nine scents, one jar. A Cairo candle brand where the room number is the name and the scent is the only decoration.",ar:"تسع أوض، تسع ريحات، برطمان واحد. براند شمع في القاهرة، رقم الأوضة هو الاسم وريحتها هي الزينة الوحيدة."},
-  s:{en:"The product is a place, so the system is built on numbers: every jar carries one room number and the scent that belongs to it, nothing else. Uncoated 220 gsm paper, one print, one colour block for the number; the packaging stays quiet so the shelf reads as a hotel corridor of rooms rather than a row of candles. Concept work: ROOM 9 is a fictional brand, not a client project.",ar:"المنتج مكان، فالنظام مبني على الأرقام: كل برطمان شايل رقم أوضة وريحتها، ومفيش حاجة تانية. ورق غير مطلي ٢٢٠ جرام، طبعة واحدة، وبلوك لون واحد للرقم؛ والتغليف هادي عشان الرف يتقري ككوريدور أوض في فندق مش صف شمع. نماذج تصورية: أوضة ٩ براند خيالي، مش مشروع عميل."}
+  s:{en:"The product is a place, so the system is built on numbers: every jar carries one room number and the scent that belongs to it, nothing else. Uncoated 220 gsm paper, one print, one colour block for the number; the packaging stays quiet so the shelf reads as a hotel corridor of rooms rather than a row of candles.",ar:"المنتج مكان، فالنظام مبني على الأرقام: كل برطمان شايل رقم أوضة وريحتها، ومفيش حاجة تانية. ورق غير مطلي ٢٢٠ جرام، طبعة واحدة، وبلوك لون واحد للرقم؛ والتغليف هادي عشان الرف يتقري ككوريدور أوض في فندق مش صف شمع."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-thinlayer',tag:'brand',
-  thumb:"branding-thinlayer-cover.jpg?v=20261225a",
+  thumb:"branding-thinlayer-cover.jpg?v=20261225g",
   imgs:["branding-thinlayer-01.jpg?v=20261225a","branding-thinlayer-02.jpg?v=20261225a","branding-thinlayer-03.jpg?v=20261225a","branding-thinlayer-04.jpg?v=20261225a","branding-thinlayer-05.jpg?v=20261225a","branding-thinlayer-06.jpg?v=20261225a","branding-thinlayer-07.jpg?v=20261225a"],
   caps:["Identity sheet","Tube on set","The instruction","Cross-section","28-day course","Flat lay","In use"],
   featured:true, concept:true,
-  t:{en:"THIN LAYER \u2014 Barrier Cream",ar:"طبقة رقيقة — كريم حاجز"},
+  t:{en:"Thin Layer \u2014 Barrier Cream",ar:"طبقة رقيقة — كريم حاجز"},
   a:{en:"A barrier cream built on the sentence every tube already carries: apply a thin layer. The brand turns the instruction into the product story.",ar:"كريم حاجز مبني على الجملة اللي كل أنبوبة شايلاها: يُدهن بطبقة رقيقة. البراند حوّل التعليمة لقصة المنتج."},
-  s:{en:"The protection sits on top of the skin, so the cream is applied thin, not thick, and that one fact became the whole identity: a single carmine rule across white, the instruction set large on the pack, and a 28-day course (day on, day off) instead of an open-ended tube. Type does the work, photography only confirms it. Concept work: THIN LAYER is a fictional brand, not a client project.",ar:"الحماية قاعدة فوق الجلد، فالكريم بيتدهن رقيق مش كتير، والحقيقة دي بقت الهوية كلها: خط قرمزي واحد على أبيض، والتعليمة بحجم كبير على العبوة، وكورس ٢٨ يوم (يوم ويوم) بدل أنبوبة مفتوحة. الخط هو اللي شايل الشغل، والصور بتأكد بس. نماذج تصورية: طبقة رقيقة براند خيالي، مش مشروع عميل."}
+  s:{en:"The protection sits on top of the skin, so the cream is applied thin, not thick, and that one fact became the whole identity: a single carmine rule across white, the instruction set large on the pack, and a 28-day course (day on, day off) instead of an open-ended tube. Type does the work, photography only confirms it.",ar:"الحماية قاعدة فوق الجلد، فالكريم بيتدهن رقيق مش كتير، والحقيقة دي بقت الهوية كلها: خط قرمزي واحد على أبيض، والتعليمة بحجم كبير على العبوة، وكورس ٢٨ يوم (يوم آه ويوم لأ) بدل أنبوبة مفتوحة. الخط هو اللي شايل الشغل، والصور بتأكد بس."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-hibr',tag:'brand',
-  thumb:"branding-hibr-cover.jpg?v=20261225a",
+  thumb:"branding-hibr-cover.jpg?v=20261225g",
   imgs:["branding-hibr-01.jpg?v=20261225a","branding-hibr-02.jpg?v=20261225a","branding-hibr-03.jpg?v=20261225a","branding-hibr-04.jpg?v=20261225a","branding-hibr-05.jpg?v=20261225a","branding-hibr-06.jpg?v=20261225a","branding-hibr-07.jpg?v=20261225a"],
   caps:["Identity sheet","Pouch on set","The range","On the counter","Pack faces","Print detail","The mark"],
   featured:true, concept:true,
-  t:{en:"HIBR \u2014 Coffee in a Pouch",ar:"حبر — قهوة في باكيت"},
+  t:{en:"Hibr \u2014 Coffee in a Pouch",ar:"حبر — قهوة في باكيت"},
   a:{en:"A coffee brand where the pack is one ink on one ground, and the ground is the roast. Three SKUs read as a ladder from across the shelf.",ar:"براند قهوة، العبوة حبر واحد على أرضية واحدة، والأرضية هي التحميصة. تلات منتجات بتتقري كتدرّج من بعيد على الرف."},
-  s:{en:"Coffee pouches live or die on the front-of-pack read, so the shelf was the design problem, not the photography: the name and the ring sit large enough to read at distance, and the band carries the roast in Latin and Arabic. The ink never changes; the ground darkens with the roast, so the roast itself is the information. Concept work: HIBR is a fictional brand, not a client project.",ar:"الباكيت بيتقري من بعيد أو مبيتقريش، فالرف كان مشكلة التصميم مش الفوتوغرافيا: الاسم والحلقة بحجم يتقروا من مسافة، والشريط شايل التحميصة بالعربي واللاتيني. الحبر ما بيتغيرش؛ الأرضية هي اللي بتغمق مع التحميصة، فالتحميصة نفسها هي المعلومة. نماذج تصورية: حبر براند خيالي، مش مشروع عميل."}
+  s:{en:"Coffee pouches live or die on the front-of-pack read, so the shelf was the design problem, not the photography: the name and the ring sit large enough to read at distance, and the band carries the roast in Latin and Arabic. The ink never changes; the ground darkens with the roast, so the roast itself is the information.",ar:"الباكيت بيتقري من بعيد أو مبيتقريش، فالرف كان مشكلة التصميم مش الفوتوغرافيا: الاسم والحلقة بحجم يتقروا من مسافة، والشريط شايل التحميصة بالعربي واللاتيني. الحبر ما بيتغيرش؛ الأرضية هي اللي بتغمق مع التحميصة، فالتحميصة نفسها هي المعلومة."}
 });
