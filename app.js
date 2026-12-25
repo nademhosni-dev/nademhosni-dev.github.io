@@ -4,13 +4,13 @@ const WA='https://wa.me/201110245336';
 const I={
  en:{trust:'Trusted work for SAMA, Etimad, STC, the Financial Academy and IPA',skip:'Skip to work',logoName:'Nadeem Hosni',nWork:'Work',nWorld:'World',nAbout:'About',nTools:'Tools',nAi:'AI',nHire:'Start a project',langBtn:'عربي',
   bub:'Coffee ☕ → frames → repeat',kicker:'Every frame tells a story',h1a:'I make ideas',h1b:'move.',
-  lead:'8+ years taking projects from the first idea to the final cut: concept, script, design, animation and delivery. E-learning, brand films, campaigns and interactive work for clients across the Gulf, with AI in the pipeline and a human hand on every frame.',
+  lead:'9+ years taking projects from the first idea to the final cut: concept, script, design, animation and delivery. E-learning, brand films, campaigns and interactive work for clients across the Gulf, with AI in the pipeline and a human hand on every frame.',
   seeWork:'Watch the work ▶',wa:'Say hi on WhatsApp',s1:'years directing',s2:'films online',s3:'countries worked in',st1:'Art direction',st2:'Motion & interactive',st3:'Built for the Gulf',
   workH:'The work',workP:'Tap any film to play it. Every project here is real, made for real clients.',more:'Show all films',less:'Show fewer',
   worldH:'Made here, watched there',worldP:'Tap a pin to see the work from that country.',
   aboutH:"Hi, I'm Nadeem",
   about1:"I'm an art director. I take a project from the first idea to the final file: the concept, the script, the look, the animation and the cut.",
-  about2:'Most of my work is Arabic e-learning, brand films, campaigns and explainers for government bodies, universities, banks and brands in Saudi Arabia, Qatar, the UAE and beyond. I have 5+ years in project management, running projects end to end on my own, and 8+ years in animation. I also do branding and social content.',
+  about2:'Most of my work is Arabic e-learning, brand films, campaigns and explainers for government bodies, universities, banks and brands in Saudi Arabia, Qatar, the UAE and beyond. I have 5+ years in project management, running projects end to end on my own, and 9+ years in animation. I also do branding and social content.',
   about3:'I direct the look and the story myself, and I use AI where it makes the work better: graphics, 3D and transitions. The craft stays in my hands, so it never looks generic.',
   x1t:'Direction and concept',x1d:'The idea, the script and the look of the piece.',x2t:'Design and storyboards',x2d:'Style frames, characters and the visual system.',
   x3t:'Animation and build',x3d:'2D, motion and interactive builds, timed to the voice.',x4t:'Final cut and delivery',x4d:'Edit, sound and versions for every platform, in Arabic and English.',
@@ -31,13 +31,13 @@ const I={
   ribbon:['Art Direction','Brand Films','E-learning','Campaigns','Interactive','Branding & Social','AI-assisted','Arabic + English']},
  ar:{trust:'أعمال منفذة لـ ساما واعتماد وSTC والأكاديمية المالية ومعهد الإدارة العامة',skip:'تخطَّ إلى الأعمال',logoName:'نديم حسني',nWork:'الأعمال',nWorld:'العالم',nAbout:'نبذة',nTools:'الأدوات',nAi:'الذكاء الاصطناعي',nHire:'ابدأ مشروع',langBtn:'EN',
   bub:'قهوة ☕ ← فريمات ← تكرار',kicker:'كل فريم بيحكي',h1a:'أخلّي الأفكار',h1b:'تتحرك.',
-  lead:'أكثر من 8 سنوات آخذ المشروع من الفكرة الأولى حتى النسخة النهائية: الفكرة والسكربت والتصميم والأنيميشن والتسليم. محتوى تعليمي وأفلام براند وحملات وأعمال تفاعلية لعملاء في الخليج، بالذكاء الاصطناعي في خط الإنتاج ويد بشرية على كل لقطة.',
+  lead:'أكثر من 9 سنوات آخذ المشروع من الفكرة الأولى حتى النسخة النهائية: الفكرة والسكربت والتصميم والأنيميشن والتسليم. محتوى تعليمي وأفلام براند وحملات وأعمال تفاعلية لعملاء في الخليج، بالذكاء الاصطناعي في خط الإنتاج ويد بشرية على كل لقطة.',
   seeWork:'شاهد الأعمال ▶',wa:'كلّمني واتساب',s1:'سنوات إدارة فنية',s2:'فيلم منشور',s3:'دول اشتغلت فيها',st1:'إدارة فنية',st2:'موشن وتفاعلي',st3:'مصنوع للخليج',
   workH:'الأعمال',workP:'اضغط على أي فيلم لتشاهده. كل مشروع هنا حقيقي ومنفّذ لعملاء حقيقيين.',more:'عرض كل الأفلام',less:'عرض أقل',
   worldH:'صُنع هنا، يُشاهد هناك',worldP:'اضغط على أي دبوس لترى أعمال تلك الدولة.',
   aboutH:'أهلًا، أنا نديم',
   about1:'أنا مدير فني، وآخذ المشروع من أول فكرة حتى الملف النهائي: الفكرة والسكربت والشكل والأنيميشن والمونتاج.',
-  about2:'أغلب أعمالي محتوى تعليمي بالعربية وأفلام براند وحملات وشروحات لجهات حكومية وجامعات وبنوك وعلامات تجارية في السعودية وقطر والإمارات وغيرها. لدي أكثر من 5 سنوات خبرة في إدارة المشاريع، أديرها من الألف إلى الياء بنفسي، وأكثر من 8 سنوات في الأنيميشن. وأعمل أيضًا في الهوية والسوشيال ميديا.',
+  about2:'أغلب أعمالي محتوى تعليمي بالعربية وأفلام براند وحملات وشروحات لجهات حكومية وجامعات وبنوك وعلامات تجارية في السعودية وقطر والإمارات وغيرها. لدي أكثر من 5 سنوات خبرة في إدارة المشاريع، أديرها من الألف إلى الياء بنفسي، وأكثر من 9 سنوات في الأنيميشن. وأعمل أيضًا في الهوية والسوشيال ميديا.',
   about3:'أدير الشكل والقصة بنفسي، وأستخدم الذكاء الاصطناعي حيث يحسّن العمل: الرسومات والثلاثي الأبعاد والانتقالات. الحرفة تبقى في يدي، فلا يبدو العمل نمطيًا.',
   x1t:'الإدارة والفكرة',x1d:'الفكرة والسكربت وشكل العمل.',x2t:'التصميم والستوري بورد',x2d:'ستايل فريمز وشخصيات ونظام بصري.',
   x3t:'الأنيميشن والتنفيذ',x3d:'ثنائي الأبعاد وموشن وتفاعلي متزامن مع الصوت.',x4t:'المونتاج النهائي والتسليم',x4d:'مونتاج وصوت ونسخ لكل منصة، بالعربية والإنجليزية.',
@@ -293,7 +293,7 @@ $('#langBtn').onclick=()=>{lang=lang==='ar'?'en':'ar';applyLang()};
 const _mb=$('#menuBtn');if(_mb){const _nv=$('#nav');_mb.onclick=()=>{const o=_nv.classList.toggle('open');_mb.setAttribute('aria-expanded',o?'true':'false')};$$('#nav .links a').forEach(x=>x.onclick=()=>{_nv.classList.remove('open');_mb.setAttribute('aria-expanded','false')});}
 $('#yr').textContent=new Date().getFullYear();
 // counters
-(function(){const els=$$('[data-count]');els.forEach(el=>{const to=+el.dataset.count;let s=null;el.textContent='0';const run=t=>{s=s||t;const k=clamp((t-s)/1400);el.textContent=Math.round(easeOut(k)*to)+(el.dataset.count==='8'&&el.nextElementSibling&&el.nextElementSibling.dataset.i==='s1'?'+':'');if(k<1)requestAnimationFrame(run)};setTimeout(()=>requestAnimationFrame(run),700)})})();
+(function(){const els=$$('[data-count]');els.forEach(el=>{const to=+el.dataset.count;let s=null;el.textContent='0';const run=t=>{s=s||t;const k=clamp((t-s)/1400);el.textContent=Math.round(easeOut(k)*to)+(el.dataset.plus?'+':'');if(k<1)requestAnimationFrame(run)};setTimeout(()=>requestAnimationFrame(run),700)})})();
 requestAnimationFrame(frame);
 if(WP!==null)setTimeout(()=>{document.documentElement.style.scrollBehavior='auto';$('#world').scrollIntoView()},100);
 
