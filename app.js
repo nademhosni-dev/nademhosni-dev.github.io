@@ -64,6 +64,10 @@ const T=k=>I[lang][k];
 const CAPS_AR={"28-day course": "كورس ٢٨ يوم","Bottle on set": "العبوة في المشهد","Brand style board": "لوحة ستايل البراند","Business card — 90 × 55 mm": "كارت فيزيت — 90 × 55 مم","Card cover": "غلاف الكارت","Colour & type": "الألوان والخطوط","Composition": "تركيب","Cover": "الغلاف","Cross-section": "مقطع عرضي","Facebook cover — 1640 × 624": "غلاف فيسبوك — 1640 × 624","Flat lay": "فلات لاي","Guidelines": "دليل الهوية","Identity sheet": "شيت الهوية","In the room": "جوه الأوضة","In use": "وقت الاستخدام","Interior": "الإنترفير","Jar on set": "البرطمان في المشهد","Label detail": "تفصيلة اللابل","Launch announcement": "إعلان الإطلاق","Lit": "مولّع","Logo suite": "مجموعة اللوجو","Menu": "المنيو","Menu — cover and interior": "المنيو — الغلاف والداخل","Nine rooms": "تسع أوض","On the counter": "على الكاونتر","Pack faces": "أوجه الباكيت","Packaging": "التغليف","Portrait": "بورتريه","Post — 1080 × 1080": "بوست — 1080 × 1080","Post — 1080 × 1350": "بوست — 1080 × 1350","Pouch on set": "الباكيت في المشهد","Print detail": "تفصيلة مطبوعة","Print macro": "ماكرو المطبوعة","Shopfront signage": "لافتة الواجهة","Signage": "اللافتات","Stationery": "المطبوعات","Story — 1080 × 1920": "ستوري — 1080 × 1920","System at a glance": "النظام في نظرة","The instruction": "التعليمة","The mark": "الرمز","The nine": "التسعة","The range": "المجموعة","The three scents": "التلات ريحات","Tube on set": "الأنبوبة في المشهد","Uniform": "اليونيفورم","Voice & tone": "نبرة الصوت"};
 const capText=s=>s?(lang==='ar'&&CAPS_AR[s]?CAPS_AR[s]:s):'';
 const arNum=n=>String(n).replace(/[0-9]/g,d=>'٠١٢٣٤٥٦٧٨٩'[+d]);
+const capFor=(s,img)=>{let t=capText(s);if(!t)return t;
+  if(img&&img.naturalWidth&&img.naturalHeight&&/×/.test(t)&&!/mm/.test(t))
+    t=t.replace(/(\d+)\s*×\s*(\d+)/,()=>img.naturalWidth+' × '+img.naturalHeight);
+  return t.replace(/(\d+\s*×\s*\d+(\s*mm)?)/g,'\u2066$1\u2069');};
 const P=window.PROJECTS,PL=window.PLACES;
 {const e=document.querySelector('[data-count="24"]');if(e){const n=P.reduce((a,p)=>a+(p.videos||[]).length,0);e.dataset.count=n;e.textContent=n}}
 {const e=document.querySelector('[data-i="s3"]');const b=e&&e.previousElementSibling;if(b){const n=new Set(P.flatMap(p=>[].concat(p.country||[]))).size;b.dataset.count=n;b.textContent=n}}
@@ -141,7 +145,7 @@ function setImg(src,v){
    el.style.aspectRatio='auto';el.style.width=Math.round(W)+'px';el.style.height=Math.round(H)+'px';};
  if(im.complete)fit();else im.onload=fit;
  window.__fitImg=fit;
- const cp=$('#pcap');if(cp)cp.textContent=capText((curP.caps&&curP.caps[v])||'');
+ const cp=$('#pcap');if(cp)cp.textContent=capFor((curP.caps&&curP.caps[v])||'',im);
  $$('#vtabs button').forEach((b,i)=>b.classList.toggle('on',i===v));
 }
 function openProject(id){
@@ -152,7 +156,7 @@ function openProject(id){
  $('#journey').innerHTML=T(curP.tag==='brand'?'journeyB':'journeyN').map(x=>`<li>${x}</li>`).join('');$('#journey').classList.toggle('hidden',!st);
  $('#mWa').href=WA+'?text='+encodeURIComponent(T('waMsgP').replace('%s',curP.t[lang]));
  const isImg=!!(curP.imgs&&curP.imgs.length),isGif=!!(curP.gifs&&curP.gifs.length),media=isImg?curP.imgs:isGif?curP.gifs:curP.videos;
- $('#vtabs').innerHTML=media.length>1?media.map((v,i)=>isImg?`<button data-v="${i}" class="${i===0?'on':''}" title="${capText((curP.caps&&curP.caps[i])||'')}"><img src="${v}" alt="" loading="eager" decoding="sync"></button>`:`<button data-v="${i}">${i+1}</button>`).join(''):'';
+ $('#vtabs').innerHTML=media.length>1?media.map((v,i)=>isImg?`<button data-v="${i}" class="${i===0?'on':''}" title="${capFor((curP.caps&&curP.caps[i])||'')}"><img src="${v}" alt="" loading="eager" decoding="sync"></button>`:`<button data-v="${i}">${i+1}</button>`).join(''):'';
  const _vc=$('#vcount'); if(_vc){const _n=media.length;let _s='';if(_n>1){if(lang==='ar'){const _w=isImg?(_n===2?'صورتين':_n<=10?'صور':'صورة'):(_n===2?'فيلمين':_n<=10?'أفلام':'فيلم');_s=_n===2?_w:arNum(_n)+' '+_w;}else{_s=_n+' '+(isImg?'images':'films');}}_vc.textContent=_s;}
  $$('#vtabs button').forEach((b,i)=>b.onclick=()=>isImg?setImg(media[i],i):isGif?setGif(media[i],i):setVideo(media[i],i));
  $('#modal').hidden=false;document.body.style.overflow='hidden';isImg?setImg(media[0],0):isGif?setGif(media[0],0):setVideo(curP.videos[0],0);
