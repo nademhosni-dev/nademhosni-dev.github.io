@@ -132,9 +132,15 @@ function setImg(src,v){
  el.style.aspectRatio='';el.style.height='';el.style.width='';
  el.innerHTML=`<img src="${src}" alt="${curP.t[lang]}">`;
  const im=el.querySelector('img');
+ el.style.background='transparent';
  const fit=()=>{const w=im.naturalWidth,h=im.naturalHeight;if(!w||!h)return;
-   el.style.aspectRatio=w+'/'+h;el.style.height='auto';el.style.width='min(100%,'+(h>w?640:1120)+'px)';};
+   const host=el.parentElement?el.parentElement.getBoundingClientRect().width:1120;
+   const maxW=Math.min(host,1120), maxH=Math.max(240,window.innerHeight*0.62);
+   let W=maxW,H=W*h/w;
+   if(H>maxH){H=maxH;W=H*w/h;}
+   el.style.aspectRatio='auto';el.style.width=Math.round(W)+'px';el.style.height=Math.round(H)+'px';};
  if(im.complete)fit();else im.onload=fit;
+ window.__fitImg=fit;
  const cp=$('#pcap');if(cp)cp.textContent=capText((curP.caps&&curP.caps[v])||'');
  $$('#vtabs button').forEach((b,i)=>b.classList.toggle('on',i===v));
 }
@@ -157,6 +163,7 @@ function closeModal(){$('#modal').hidden=true;$('#player').innerHTML='';document
  if(/^#p=/.test(location.hash))history.replaceState(null,'',location.pathname+location.search)}
 $$('[data-close]').forEach(e=>e.onclick=closeModal);
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#modal').hidden)closeModal()});
+addEventListener('resize',()=>{if(!$('#modal').hidden&&window.__fitImg)window.__fitImg()});
 
 /* tools */
 $('#toolsList').innerHTML=TOOLS.map(t=>`<div class="tool"><i style="background:${t[2]}">${t[0]}</i>${t[1]}</div>`).join('');
