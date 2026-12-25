@@ -196,8 +196,8 @@ window.TAGS = {
 
 /* Restaurant branding — six fictional brands, one card each (23 Dec 2026) */
 window.PROJECTS.push({featured:true,id:'brand-qamar',tag:'brand',
-  thumb:"branding-qamar-thumb.png?v=20261225b",
-  imgs:["branding-qamar-thumb.png?v=20261225b", "branding-qamar-sys-01.png?v=20261225b", "branding-qamar-sys-02.png?v=20261225b", "branding-qamar-sys-03.png?v=20261225b", "branding-qamar-sys-04.png?v=20261225b", "branding-qamar-sys-05.png?v=20261225b", "branding-qamar-sys-06.png?v=20261225b", "branding-qamar-sys-07.png?v=20261225b", "branding-qamar-sys-08.png?v=20261225b", "branding-qamar-sys-09.png?v=20261225b", "branding-qamar-sys-10.png?v=20261225b", "branding-qamar-sys-11.png?v=20261225b", "branding-qamar-sys-12.png?v=20261225b", "branding-qamar-fb-cover.png?v=20261225b", "branding-qamar-post-square.png?v=20261225b", "branding-qamar-post-4x5.png?v=20261225b", "branding-qamar-story.png?v=20261225b", "branding-qamar-card.png?v=20261225b"],
+  thumb:"branding-qamar-thumb.png?v=20261223e",
+  imgs:["branding-qamar-thumb.png?v=20261223e", "branding-qamar-sys-01.png?v=20261223e", "branding-qamar-sys-02.png?v=20261223e", "branding-qamar-sys-03.png?v=20261223e", "branding-qamar-sys-04.png?v=20261223e", "branding-qamar-sys-05.png?v=20261223e", "branding-qamar-sys-06.png?v=20261223e", "branding-qamar-sys-07.png?v=20261223e", "branding-qamar-sys-08.png?v=20261223e", "branding-qamar-sys-09.png?v=20261223e", "branding-qamar-sys-10.png?v=20261223e", "branding-qamar-sys-11.png?v=20261223e", "branding-qamar-sys-12.png?v=20261223e", "branding-qamar-fb-cover.png?v=20261223e", "branding-qamar-post-square.png?v=20261223e", "branding-qamar-post-4x5.png?v=20261223e", "branding-qamar-story.png?v=20261223e", "branding-qamar-card.png?v=20261223e"],
   caps:["Card cover", "Cover", "Logo suite", "Colour & type", "Menu", "Packaging", "Signage", "Interior", "Uniform", "Stationery", "Guidelines", "Voice & tone", "System at a glance", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
   t:{en:"Qamar \u2014 Restaurant Branding",ar:"قمر — براندنج مطاعم"},
@@ -207,7 +207,7 @@ window.PROJECTS.push({featured:true,id:'brand-qamar',tag:'brand',
 
 window.PROJECTS.push({featured:true,id:'brand-fryday',tag:'brand',
   thumb:"branding-fryday-thumb.png?v=20261223e",
-  imgs:["branding-fryday-thumb.png?v=20261223e", "branding-fryday-01-style.png?v=20261225b", "branding-fryday-02-menu.png?v=20261225b", "branding-fryday-03-pack.png?v=20261225b", "branding-fryday-04-sign.png?v=20261225b", "branding-fryday-fb-cover.png?v=20261223e", "branding-fryday-post-square.png?v=20261223e", "branding-fryday-post-4x5.png?v=20261223e", "branding-fryday-story.png?v=20261223e", "branding-fryday-card.png?v=20261223e"],
+  imgs:["branding-fryday-thumb.png?v=20261223e", "branding-fryday-01-style.png?v=20261223e", "branding-fryday-02-menu.png?v=20261223e", "branding-fryday-03-pack.png?v=20261223e", "branding-fryday-04-sign.png?v=20261223e", "branding-fryday-fb-cover.png?v=20261223e", "branding-fryday-post-square.png?v=20261223e", "branding-fryday-post-4x5.png?v=20261223e", "branding-fryday-story.png?v=20261223e", "branding-fryday-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
   t:{en:"Fryday \u2014 Restaurant Branding",ar:"فرايدي — براندنج مطاعم"},
@@ -217,7 +217,7 @@ window.PROJECTS.push({featured:true,id:'brand-fryday',tag:'brand',
 
 window.PROJECTS.push({featured:true,id:'brand-sokkar',tag:'brand',
   thumb:"branding-sokkar-thumb.png?v=20261223f",
-  imgs:["branding-sokkar-thumb.png?v=20261223f", "branding-sokkar-01-style.png?v=20261225b", "branding-sokkar-02-menu.png?v=20261225b", "branding-sokkar-03-pack.png?v=20261225b", "branding-sokkar-04-sign.png?v=20261225b", "branding-sokkar-fb-cover.png?v=20261223e", "branding-sokkar-post-square.png?v=20261223e", "branding-sokkar-post-4x5.png?v=20261225b", "branding-sokkar-story.png?v=20261223e", "branding-sokkar-card.png?v=20261223e"],
+  imgs:["branding-sokkar-thumb.png?v=20261223f", "branding-sokkar-01-style.png?v=20261223e", "branding-sokkar-02-menu.png?v=20261223e", "branding-sokkar-03-pack.png?v=20261223e", "branding-sokkar-04-sign.png?v=20261223e", "branding-sokkar-fb-cover.png?v=20261223e", "branding-sokkar-post-square.png?v=20261223e", "branding-sokkar-post-4x5.png?v=20261223e", "branding-sokkar-story.png?v=20261223e", "branding-sokkar-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
   t:{en:"Sokkar \u2014 Restaurant Branding",ar:"سكّر — براندنج مطاعم"},
@@ -227,7 +227,7 @@ window.PROJECTS.push({featured:true,id:'brand-sokkar',tag:'brand',
 
 window.PROJECTS.push({featured:true,id:'brand-tabla',tag:'brand',
   thumb:"branding-tabla-thumb.png?v=20261223f",
-  imgs:["branding-tabla-thumb.png?v=20261223f", "branding-tabla-01-style.png?v=20261225b", "branding-tabla-02-menu.png?v=20261225b", "branding-tabla-03-pack.png?v=20261225b", "branding-tabla-04-sign.png?v=20261225b", "branding-tabla-fb-cover.png?v=20261223e", "branding-tabla-post-square.png?v=20261223e", "branding-tabla-post-4x5.png?v=20261223e", "branding-tabla-story.png?v=20261223e", "branding-tabla-card.png?v=20261225b"],
+  imgs:["branding-tabla-thumb.png?v=20261223f", "branding-tabla-01-style.png?v=20261223e", "branding-tabla-02-menu.png?v=20261223e", "branding-tabla-03-pack.png?v=20261223e", "branding-tabla-04-sign.png?v=20261223e", "branding-tabla-fb-cover.png?v=20261223e", "branding-tabla-post-square.png?v=20261223e", "branding-tabla-post-4x5.png?v=20261223e", "branding-tabla-story.png?v=20261223e", "branding-tabla-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
   t:{en:"Tabla \u2014 Restaurant Branding",ar:"طبلة — براندنج مطاعم"},
@@ -236,8 +236,8 @@ window.PROJECTS.push({featured:true,id:'brand-tabla',tag:'brand',
 });
 
 window.PROJECTS.push({featured:true,id:'brand-citrus',tag:'brand',
-  thumb:"branding-citrus-thumb.png?v=20261225b",
-  imgs:["branding-citrus-thumb.png?v=20261225b", "branding-citrus-01-style.png?v=20261225b", "branding-citrus-02-menu.png?v=20261225b", "branding-citrus-03-pack.png?v=20261225b", "branding-citrus-04-sign.png?v=20261225b", "branding-citrus-fb-cover.png?v=20261225b", "branding-citrus-post-square.png?v=20261225b", "branding-citrus-post-4x5.png?v=20261225b", "branding-citrus-story.png?v=20261225b", "branding-citrus-card.png?v=20261225b"],
+  thumb:"branding-citrus-thumb.png?v=20261223e",
+  imgs:["branding-citrus-thumb.png?v=20261223e", "branding-citrus-01-style.png?v=20261223e", "branding-citrus-02-menu.png?v=20261223e", "branding-citrus-03-pack.png?v=20261223e", "branding-citrus-04-sign.png?v=20261223e", "branding-citrus-fb-cover.png?v=20261223e", "branding-citrus-post-square.png?v=20261223e", "branding-citrus-post-4x5.png?v=20261223e", "branding-citrus-story.png?v=20261223e", "branding-citrus-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
   t:{en:"Citrus Club \u2014 Restaurant Branding",ar:"سيترس كلوب — براندنج مطاعم"},
@@ -246,8 +246,8 @@ window.PROJECTS.push({featured:true,id:'brand-citrus',tag:'brand',
 });
 
 window.PROJECTS.push({featured:true,id:'brand-naar',tag:'brand',
-  thumb:"branding-naar-thumb.png?v=20261225b",
-  imgs:["branding-naar-thumb.png?v=20261225b", "branding-naar-01-style.png?v=20261225b", "branding-naar-02-menu.png?v=20261225b", "branding-naar-03-pack.png?v=20261225b", "branding-naar-04-sign.png?v=20261225b", "branding-naar-fb-cover.png?v=20261225b", "branding-naar-post-square.png?v=20261225b", "branding-naar-post-4x5.png?v=20261225b", "branding-naar-story.png?v=20261223e", "branding-naar-card.png?v=20261223e"],
+  thumb:"branding-naar-thumb.png?v=20261223f",
+  imgs:["branding-naar-thumb.png?v=20261223f", "branding-naar-01-style.png?v=20261223e", "branding-naar-02-menu.png?v=20261223e", "branding-naar-03-pack.png?v=20261223e", "branding-naar-04-sign.png?v=20261223e", "branding-naar-fb-cover.png?v=20261223e", "branding-naar-post-square.png?v=20261223e", "branding-naar-post-4x5.png?v=20261223e", "branding-naar-story.png?v=20261223e", "branding-naar-card.png?v=20261223e"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
   t:{en:"Naar \u2014 Restaurant Branding",ar:"نار — براندنج مطاعم"},
@@ -263,7 +263,7 @@ window.PROJECTS.push({featured:true,id:'brand-sirma',tag:'brand',
   caps:["Identity sheet","Bottle on set","The three scents","Portrait","Composition","Launch announcement","Print macro"],
   featured:true, concept:true,
   t:{en:"Sirma \u2014 Perfume House",ar:"سِرما — دار عطور"},
-  a:{en:"A Cairo perfume house with three scents and one promise: the trail outlasts the room. Identity, bottles, carton and the launch campaign.",ar:"دار عطور في القاهرة، تلات ريحات ووعد واحد: الريحة بتفضل بعد ما تمشي. الهوية والعبوات والعلبة وحملة الإطلاق."},
+  a:{en:"A Cairo perfume house with three scents and one promise: the trail outlasts the room. Identity, bottles, carton and the launch campaign.",ar:"دار عطور في القاهرة، تلات ريحات ووعد واحد: الريحة بتفضل بعد ما تمشي. الهوية والعبوات والكرتونة وحملة الإطلاق."},
   s:{en:"The brief was to sell a smell on a screen, so the identity carries the idea instead: three scents for three times of day, a mark cut into three strata (ember, brass, ink), and a bottle that takes one colour each so the shelf reads as a set. Type is Amiri with Cormorant Garamond, and the copy stays short enough to sit on a carton.",ar:"البريف كان إننا نبيع ريحة على شاشة، فالهوية شايلة الفكرة بدل الصورة: تلات ريحات لتلات أوقات في اليوم، ورمز متقطّع تلات طبقات (جمر، نحاس، حبر)، وكل عبوة بتاخد لون واحد عشان الرف يتقري كمجموعة. الخط أميري مع Cormorant Garamond، والكوبي قصير على قد العلبة."}
 });
 
@@ -274,7 +274,7 @@ window.PROJECTS.push({featured:true,id:'brand-room9',tag:'brand',
   featured:true, concept:true,
   t:{en:"Room 9 \u2014 Scented Candles",ar:"أوضة ٩ — شمع معطّر"},
   a:{en:"Nine rooms, nine scents, one jar. A Cairo candle brand where the room number is the name and the scent is the only decoration.",ar:"تسع أوض، تسع ريحات، برطمان واحد. براند شمع في القاهرة، رقم الأوضة هو الاسم وريحتها هي الزينة الوحيدة."},
-  s:{en:"The product is a place, so the system is built on numbers: every jar carries one room number and the scent that belongs to it, nothing else. Uncoated 220 gsm paper, one print, one colour block for the number; the packaging stays quiet so the shelf reads as a hotel corridor of rooms rather than a row of candles.",ar:"المنتج مكان، فالنظام مبني على الأرقام: كل برطمان شايل رقم أوضة وريحتها، ومفيش حاجة تانية. ورق غير مطلي ٢٢٠ جرام، طبعة واحدة، وبلوك لون واحد للرقم؛ والتغليف هادي عشان الرف يتقري ككوريدور أوض في فندق مش صف شمع."}
+  s:{en:"The product is a place, so the system is built on numbers: every jar carries one room number and the scent that belongs to it, nothing else. Uncoated 220 gsm paper, one print, one colour block for the number; the packaging stays quiet so the shelf reads as a hotel corridor of rooms rather than a row of candles.",ar:"المنتج مكان، فالنظام مبني على الأرقام: كل برطمان شايل رقم أوضة وريحتها، ومفيش حاجة تانية. ورق غير مطلي ٢٢٠ جرام، طبعة واحدة، وبلوك لون واحد للرقم؛ والتغليف هادي عشان الرف يتقري كممر أوض في فندق مش صف شمع."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-thinlayer',tag:'brand',
@@ -288,11 +288,11 @@ window.PROJECTS.push({featured:true,id:'brand-thinlayer',tag:'brand',
 });
 
 window.PROJECTS.push({featured:true,id:'brand-hibr',tag:'brand',
-  thumb:"branding-hibr-cover.jpg?v=20261225g",
+  thumb:"branding-hibr-cover.jpg?v=20261225h",
   imgs:["branding-hibr-01.jpg?v=20261225a","branding-hibr-02.jpg?v=20261225a","branding-hibr-03.jpg?v=20261225a","branding-hibr-04.jpg?v=20261225a","branding-hibr-05.jpg?v=20261225a","branding-hibr-06.jpg?v=20261225a","branding-hibr-07.jpg?v=20261225a"],
   caps:["Identity sheet","Pouch on set","The range","On the counter","Pack faces","Print detail","The mark"],
   featured:true, concept:true,
   t:{en:"Hibr \u2014 Coffee in a Pouch",ar:"حبر — قهوة في باكيت"},
-  a:{en:"A coffee brand where the pack is one ink on one ground, and the ground is the roast. Three SKUs read as a ladder from across the shelf.",ar:"براند قهوة، العبوة حبر واحد على أرضية واحدة، والأرضية هي التحميصة. تلات منتجات بتتقري كتدرّج من بعيد على الرف."},
-  s:{en:"Coffee pouches live or die on the front-of-pack read, so the shelf was the design problem, not the photography: the name and the ring sit large enough to read at distance, and the band carries the roast in Latin and Arabic. The ink never changes; the ground darkens with the roast, so the roast itself is the information.",ar:"الباكيت بيتقري من بعيد أو مبيتقريش، فالرف كان مشكلة التصميم مش الفوتوغرافيا: الاسم والحلقة بحجم يتقروا من مسافة، والشريط شايل التحميصة بالعربي واللاتيني. الحبر ما بيتغيرش؛ الأرضية هي اللي بتغمق مع التحميصة، فالتحميصة نفسها هي المعلومة."}
+  a:{en:"A coffee brand where the pack is one ink on one ground, and the ground is the roast. Three SKUs read as a ladder from across the shelf.",ar:"براند قهوة، العبوة حبر واحد على أرضية واحدة، والأرضية هي درجة التحميص. تلات منتجات بتتقري كتدرّج من بعيد على الرف."},
+  s:{en:"Coffee pouches live or die on the front-of-pack read, so the shelf was the design problem, not the photography: the name and the ring sit large enough to read at distance, and the band carries the roast in Latin and Arabic. The ink never changes; the ground darkens with the roast, so the roast itself is the information.",ar:"الباكيت بيتقري من بعيد أو مبيتقريش، فالرف كان مشكلة التصميم مش الفوتوغرافيا: الاسم والحلقة بحجم يتقروا من مسافة، والشريط شايل درجة التحميص بالعربي واللاتيني. الحبر ما بيتغيرش؛ الأرضية هي اللي بتغمق مع درجة التحميص، فدرجة التحميص نفسها هي المعلومة."}
 });
