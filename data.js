@@ -298,3 +298,10 @@ window.PROJECTS.push({featured:true,id:'brand-hibr',tag:'brand',
 });
 
 
+
+window.PROJECTS.push({featured:true,id:'content-development',tag:'elearning',
+  thumb:'content-development-cover.jpg', videos:['1257969291'],
+  pdf:{src:'content-development-presentation.pdf',label:{en:'View presentation (PDF)',ar:'عرض البريزنتيشن (PDF)'}},
+  t:{en:'Content Development',ar:'تطوير المحتوى'},
+  a:{en:'A film and presentation showing how we turn expert-approved material into interactive learning content, ready to upload to a learning management system.',ar:'فيلم وعرض تقديمي يوضحان إزاي بنحوّل محتوى معتمد من خبير المادة إلى تجربة تعلّم تفاعلية جاهزة للرفع على منصة التعلّم.'}
+});

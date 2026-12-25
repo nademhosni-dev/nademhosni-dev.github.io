@@ -102,7 +102,7 @@ function renderFilters(){
 function card(p,i){
  const tl=p.t[lang],n=(p.videos||[]).length+(p.gifs||[]).length+(p.imgs||[]).length;
  const thumb=p.thumb?`<img loading="lazy" src="${p.thumb}" alt="${tl}">`:(p.gifs&&p.gifs.length)?`<img class="g" loading="lazy" src="${(p.posters&&p.posters[0])||p.gifs[0]}" alt="${tl}">`:(p.imgs&&p.imgs.length)?`<img class="g" loading="lazy" src="${p.imgs[0]}" alt="${tl}">`:`<img loading="lazy" src="t_${String(p.videos[0]).split(':')[0]}.jpg" alt="${tl}">`;
- return `<button class="pc" style="animation-delay:${Math.min(i,12)*50}ms" data-id="${p.id}" aria-label="${tl}">
+ return `<button class="pc" style="animation-delay:${Math.min(i,12)*50}ms${p.pdf?';display:flex;flex-direction:column':''}" data-id="${p.id}" aria-label="${tl}">
   <div class="th">${thumb}<span class="tg">${window.TAGS[p.tag][lang]}</span>${n>1?`<span class="nv">${n}${p.imgs?'':' ▶'}</span>`:''}${p.imgs?'':'<span class="play">▶</span>'}</div>
   <div class="tx"><h3>${tl}</h3><p>${p.a[lang]}</p></div></button>`;
 }
@@ -157,6 +157,9 @@ function openProject(id){
  curP=P.find(p=>p.id===id);if(!curP)return;
  const _pc=$('#pcap');if(_pc)_pc.textContent='';
  $('#mTitle').textContent=curP.t[lang];$('#mAbout').textContent=curP.a[lang];
+ const pdfLink=$('#mPdf');pdfLink.classList.toggle('hidden',!curP.pdf);
+ if(curP.pdf){pdfLink.href=curP.pdf.src;pdfLink.textContent=curP.pdf.label[lang];}
+ else {pdfLink.removeAttribute('href');pdfLink.textContent='';}
  const st=curP.s?curP.s[lang]:'';$('#mStory').classList.toggle('hidden',!st);$('#mStoryT').textContent=st;
  $('#journey').innerHTML=T(curP.tag==='brand'?'journeyB':'journeyN').map(x=>`<li>${x}</li>`).join('');$('#journey').classList.toggle('hidden',!st);
  $('#mWa').href=WA+'?text='+encodeURIComponent(T('waMsgP').replace('%s',curP.t[lang]));
