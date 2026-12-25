@@ -232,7 +232,7 @@ window.PROJECTS.push({featured:true,id:'brand-tabla',tag:'brand',
   featured:true, concept:true,
   t:{en:"Tabla \u2014 Restaurant Branding",ar:"طبلة — براندنج مطاعم"},
   a:{en:"An Egyptian street-food identity: tomato red and cream, slab type, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية أكل شارع مصري: أحمر طماطم وكريمي، خطوط سميكة، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
-  s:{en:"Egyptian street food, so the identity borrows from the cart it came from: tomato red and cream, an Arabic face with a kufi flavour, and a menu that can be read standing up in a queue. The packaging keeps one flat red and one cream so the paper looks cheap on purpose, and the type is the only decoration.",ar:"أكل شارع مصري، فالهوية واخدة من العربية اللي جاي منها: أحمر طماطم وكريمي، وخط عربي بروح الكوفي، ومنيو يتقري وانت واقف في الطابور. التغليف فيه أحمر فلات وكريمي واحد عشان الورق يبان رخيص بالسؤال، والخط هو الزينة الوحيدة."}
+  s:{en:"Egyptian street food, so the identity borrows from the cart it came from: tomato red and cream, an Arabic face with a kufi flavour, and a menu that can be read standing up in a queue. The packaging keeps one flat red and one cream so the paper looks cheap on purpose, and the type is the only decoration.",ar:"أكل شارع مصري، فالهوية واخدة من العربية اللي جاي منها: أحمر طماطم وكريمي، وخط عربي بروح الكوفي، ومنيو يتقري وانت واقف في الطابور. التغليف فيه أحمر فلات وكريمي واحد عشان الورق يبان رخيص، والخط هو الزينة الوحيدة."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-citrus',tag:'brand',
@@ -296,4 +296,5 @@ window.PROJECTS.push({featured:true,id:'brand-hibr',tag:'brand',
   a:{en:"A coffee brand where the pack is one ink on one ground, and the ground is the roast. Three SKUs read as a ladder from across the shelf.",ar:"براند قهوة، العبوة حبر واحد على أرضية واحدة، والأرضية هي درجة التحميص. تلات منتجات بتتقري كتدرّج من بعيد على الرف."},
   s:{en:"Coffee pouches live or die on the front-of-pack read, so the shelf was the design problem, not the photography: the name and the ring sit large enough to read at distance, and the band carries the roast in Latin and Arabic. The ink never changes; the ground darkens with the roast, so the roast itself is the information.",ar:"الباكيت بيتقري من بعيد أو مبيتقريش، فالرف كان مشكلة التصميم مش الفوتوغرافيا: الاسم والحلقة بحجم يتقروا من مسافة، والشريط شايل درجة التحميص بالعربي واللاتيني. الحبر ما بيتغيرش؛ الأرضية هي اللي بتغمق مع درجة التحميص، فدرجة التحميص نفسها هي المعلومة."}
 });
+
 

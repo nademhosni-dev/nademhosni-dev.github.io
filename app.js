@@ -138,11 +138,16 @@ function setImg(src,v){
  const im=el.querySelector('img');
  el.style.background='transparent';
  const fit=()=>{const w=im.naturalWidth,h=im.naturalHeight;if(!w||!h)return;
-   const host=el.parentElement?el.parentElement.getBoundingClientRect().width:1120;
+   /* measure the parent's content box, not its border box: padding must not be overflowed
+      (in RTL an over-wide box hangs off the inline-start edge and the artwork gets clipped) */
+   let host=1120;const pa=el.parentElement;
+   if(pa){const cs=getComputedStyle(pa);host=pa.getBoundingClientRect().width
+     -parseFloat(cs.paddingLeft||0)-parseFloat(cs.paddingRight||0)
+     -parseFloat(cs.borderLeftWidth||0)-parseFloat(cs.borderRightWidth||0);}
    const maxW=Math.min(host,1120), maxH=Math.max(240,window.innerHeight*0.62);
    let W=maxW,H=W*h/w;
    if(H>maxH){H=maxH;W=H*w/h;}
-   el.style.aspectRatio='auto';el.style.width=Math.round(W)+'px';el.style.height=Math.round(H)+'px';};
+   el.style.aspectRatio='auto';el.style.width=Math.floor(W)+'px';el.style.height=Math.floor(H)+'px';};
  if(im.complete)fit();else im.onload=fit;
  window.__fitImg=fit;
  const cp=$('#pcap');if(cp)cp.textContent=capFor((curP.caps&&curP.caps[v])||'',im);
@@ -298,3 +303,4 @@ openFromHash();
 
 
 document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.pc');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}});
+
