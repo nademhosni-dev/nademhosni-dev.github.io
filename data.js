@@ -235,7 +235,7 @@ window.PROJECTS.push({featured:true,id:'brand-tabla',tag:'brand',
 
 window.PROJECTS.push({featured:true,id:'brand-citrus',tag:'brand',
   thumb:"branding-citrus-thumb.png?v=20261225b",
-  imgs:["branding-citrus-thumb.png?v=20261225b", "branding-citrus-01-style.png?v=20261226c", "branding-citrus-02-menu.png?v=20261226c", "branding-citrus-03-pack.png?v=20261226c", "branding-citrus-04-sign.png?v=20261226c", "branding-citrus-fb-cover.png?v=20261225b", "branding-citrus-post-square.png?v=20261225b", "branding-citrus-post-4x5.png?v=20261225b", "branding-citrus-story.png?v=20261225b", "branding-citrus-card.png?v=20261225b"],
+  imgs:["branding-citrus-thumb.png?v=20261225b", "branding-citrus-01-style.png?v=20261226d", "branding-citrus-02-menu.png?v=20261226c", "branding-citrus-03-pack.png?v=20261226d", "branding-citrus-04-sign.png?v=20261226d", "branding-citrus-fb-cover.png?v=20261225b", "branding-citrus-post-square.png?v=20261225b", "branding-citrus-post-4x5.png?v=20261225b", "branding-citrus-story.png?v=20261225b", "branding-citrus-card.png?v=20261225b"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
   t:{en:"Citrus Club \u2014 Restaurant Branding",ar:"CITRUS CLUB — براندنج مطاعم"},
