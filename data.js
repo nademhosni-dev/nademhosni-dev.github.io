@@ -238,9 +238,9 @@ window.PROJECTS.push({featured:true,id:'brand-citrus',tag:'brand',
   imgs:["branding-citrus-thumb.png?v=20261225b", "branding-citrus-01-style.png?v=20261225b", "branding-citrus-02-menu.png?v=20261225b", "branding-citrus-03-pack.png?v=20261225b", "branding-citrus-04-sign.png?v=20261225b", "branding-citrus-fb-cover.png?v=20261225b", "branding-citrus-post-square.png?v=20261225b", "branding-citrus-post-4x5.png?v=20261225b", "branding-citrus-story.png?v=20261225b", "branding-citrus-card.png?v=20261225b"],
   caps:["Card cover", "Brand style board", "Menu — cover and interior", "Packaging", "Shopfront signage", "Facebook cover — 1640 × 624", "Post — 1080 × 1080", "Post — 1080 × 1350", "Story — 1080 × 1920", "Business card — 90 × 55 mm"],
   featured:true, concept:true,
-  t:{en:"Citrus Club \u2014 Restaurant Branding",ar:"سيترس كلوب — براندنج مطاعم"},
-  a:{en:"A cold-pressed juice identity: forest green, lime and pink, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية عصير معصور على البارد: أخضر غامق وليموني ووردي، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
-  s:{en:"Cold-pressed juice, so the palette has to feel colder than the fruit: forest green as the ground, lime for the product, and a pink that exists only on the price tags and the cups. The type is compact and the layout is a grid, so a menu of twelve drinks still reads in one glance at the counter.",ar:"عصير معصور على البارد، فالباليت لازم يبان أبرد من الفاكهة: أخضر غامق أرضية، ليموني للمنتج، ووردي موجود بس على الأسعار والكوبايات. الخط مضغوط والتقسيم جريد، فمنيو فيه اتناشر مشروب بيتقري في نظرة واحدة على الكاونتر."}
+  t:{en:"Citrus Club \u2014 Restaurant Branding",ar:"CITRUS CLUB — براندنج مطاعم"},
+  a:{en:"A cold-pressed juice identity: forest green, lime and cream, menu, packaging, shopfront and the social kit at export sizes.",ar:"هوية عصير معصور على البارد: أخضر غامق وليموني وكريمي، منيو، تغليف، واجهة، وتطبيقات سوشيال بمقاساتها."},
+  s:{en:"Cold-pressed juice, so the palette has to feel colder than the fruit: forest green as the ground, lime for the product, and cream for the type and the paper. The type is compact and the layout is a grid, so a menu of twelve drinks still reads in one glance at the counter.",ar:"عصير معصور على البارد، فالباليت لازم يبان أبرد من الفاكهة: أخضر غامق أرضية، ليموني للمنتج، وكريمي للخط والورق. الخط مضغوط والتقسيم جريد، فمنيو فيه اتناشر مشروب بيتقري في نظرة واحدة على الكاونتر."}
 });
 
 window.PROJECTS.push({featured:true,id:'brand-naar',tag:'brand',
