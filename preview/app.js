@@ -87,8 +87,8 @@ function renderReels(){
  const badge=b=>b==='ai'?`<span class="rbadge ai">${T('aiTag')}</span>`:b==='voice'?`<span class="rbadge vo">${T('aiVoiceTag')}</span>`:'';
  const lab=k=>k==='tiktok'?'TikTok':k==='youtube'?'YouTube':T('filmLink');
  el.innerHTML=R.map((r,i)=>`<article class="reel" style="animation-delay:${i*60}ms">
-  <div class="ph"><img loading="lazy" src="${r.poster}" alt="${r.t[lang]}" width="540" height="960">${badge(r.badge)}<span class="rdur">${r.dur}</span></div>
-  <div class="tx"><h3>${r.t[lang]}</h3><p>${r.d[lang]}</p>
+  <div class="ph"><img loading="lazy" src="${r.poster}" alt="${r.t[lang]}" width="540" height="960"><span class="rdur">${r.dur}</span></div>
+  <div class="tx">${badge(r.badge)}<h3>${r.t[lang]}</h3><p>${r.d[lang]}</p>
    <div class="lk">${r.links.map(l=>`<a href="${l.u}" target="_blank" rel="noopener">${lab(l.k)}</a>`).join('')}</div>
   </div></article>`).join('');
 }

@@ -270,9 +270,9 @@ html[dir=ltr] .tl .y{text-align:left}
 .reel:hover .ph img{transform:scale(1.06)}
 .reel .ph::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(6,9,20,0) 52%,rgba(6,9,20,.8))}
 .reel .rdur{position:absolute;inset-inline-end:10px;bottom:10px;z-index:2;font:600 .76rem var(--fb);color:#fff;background:rgba(6,9,20,.74);border:1px solid var(--line);border-radius:99px;padding:3px 9px;backdrop-filter:blur(6px)}
-.reel .rbadge{position:absolute;inset-inline-start:10px;top:10px;z-index:2;font:600 .68rem var(--fb);border-radius:99px;padding:4px 10px}
-.reel .rbadge.ai{color:#050816;background:linear-gradient(120deg,var(--cy),var(--vi));box-shadow:0 6px 20px rgba(53,220,255,.3)}
-.reel .rbadge.vo{color:var(--mut);background:rgba(6,9,20,.74);border:1px solid var(--line);backdrop-filter:blur(6px)}
+.reel .rbadge{align-self:flex-start;font:600 .68rem var(--fb);border-radius:99px;padding:3px 10px;margin-bottom:2px;letter-spacing:.01em}
+.reel .rbadge.ai{color:#050816;background:linear-gradient(120deg,var(--cy),var(--vi));box-shadow:0 6px 18px rgba(53,220,255,.25)}
+.reel .rbadge.vo{color:var(--mut);background:rgba(255,255,255,.06);border:1px solid var(--line)}
 .reel .tx{display:flex;flex-direction:column;gap:8px;flex:1;padding:15px 15px 17px}
 .reel h3{font-size:1.02rem}
 .reel p{flex:1;font-size:.88rem;line-height:1.62;color:var(--mut)}
