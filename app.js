@@ -6,7 +6,7 @@ const I={
   bub:'Coffee ☕ → frames → repeat',kicker:'Every frame tells a story',h1a:'I make ideas',h1b:'move.',
   lead:'9+ years taking projects from the first idea to the final cut: concept, script, design, animation and delivery. E-learning, brand films, campaigns and interactive work for clients across the Gulf, with AI in the pipeline and a human hand on every frame.',
   seeWork:'Watch the work ▶',wa:'Say hi on WhatsApp',s1:'years directing',s2:'films online',s3:'countries worked in',st1:'Art direction',st2:'Motion & interactive',st3:'Built for the Gulf',
-  workH:'The work',workP:'Tap any film to play it. Every project here is real, made for real clients.',more:'Show all films',less:'Show fewer',
+  workH:'The work',workP:'Tap any film to play it. Every project here is real, made for real clients.',more:'Show all films',less:'Show fewer',nSocial:'Social',socH:'Social media',socP:'Short vertical films I wrote, animated and published on TikTok, YouTube, Instagram and Facebook. Each one lands an idea in about a minute, with the motion timed to the words.',aiTag:'AI-assisted',aiVoiceTag:'AI voice-over',filmLink:'Watch the film',
   worldH:'Made here, watched there',worldP:'Tap a pin to see the work from that country.',
   aboutH:"Hi, I'm Nadeem",
   about1:"I'm an art director. I take a project from the first idea to the final file: the concept, the script, the look, the animation and the cut.",
@@ -33,7 +33,7 @@ const I={
   bub:'قهوة ☕ ← فريمات ← تكرار',kicker:'كل فريم بيحكي',h1a:'أخلّي الأفكار',h1b:'تتحرك.',
   lead:'أكثر من 9 سنوات آخذ المشروع من الفكرة الأولى حتى النسخة النهائية: الفكرة والسكربت والتصميم والأنيميشن والتسليم. محتوى تعليمي وأفلام براند وحملات وأعمال تفاعلية لعملاء في الخليج، بالذكاء الاصطناعي في خط الإنتاج ويد بشرية على كل لقطة.',
   seeWork:'شاهد الأعمال ▶',wa:'كلّمني واتساب',s1:'سنوات إدارة فنية',s2:'فيلم منشور',s3:'دول اشتغلت فيها',st1:'إدارة فنية',st2:'موشن وتفاعلي',st3:'مصنوع للخليج',
-  workH:'الأعمال',workP:'اضغط على أي فيلم لتشاهده. كل مشروع هنا حقيقي ومنفّذ لعملاء حقيقيين.',more:'عرض كل الأفلام',less:'عرض أقل',
+  workH:'الأعمال',workP:'اضغط على أي فيلم لتشاهده. كل مشروع هنا حقيقي ومنفّذ لعملاء حقيقيين.',more:'عرض كل الأفلام',less:'عرض أقل',nSocial:'سوشيال',socH:'سوشيال ميديا',socP:'ريلز قصيرة كتبتها وحرّكتها ونشرتها على تيك توك ويوتيوب وإنستجرام وفيسبوك. كل واحدة فيها فكرة تخلص في دقيقة، والحركة متزامنة مع الكلام.',aiTag:'بالذكاء الاصطناعي',aiVoiceTag:'تعليق صوتي بالـAI',filmLink:'شاهد الفيلم',
   worldH:'صُنع هنا، يُشاهد هناك',worldP:'اضغط على أي دبوس لترى أعمال تلك الدولة.',
   aboutH:'أهلًا، أنا نديم',
   about1:'أنا مدير فني، وآخذ المشروع من أول فكرة حتى الملف النهائي: الفكرة والسكربت والشكل والأنيميشن والمونتاج.',
@@ -80,7 +80,17 @@ function applyLang(){
  document.title=lang==='ar'?'نديم حسني | مدير فني · إدارة فنية من الفكرة للتسليم | Nadeem Hosni':'Nadeem Hosni | Art Director · Creative Direction from Idea to Final Cut | نديم حسني';
  const r=T('ribbon').map(x=>`<span>${x}</span><i>✦</i>`).join('');$('#ribbon').innerHTML=r+r+r+r;
  $('#aiGrid').innerHTML=T('aiSteps').map((x,i)=>`<li class="ai-c a${i%4}" style="--d:${i*70}ms"><span class="em">${x[0]}</span><b>${x[1]}</b><p>${x[2]}</p></li>`).join('');
- renderProfile();renderFilters();renderGrid();renderChips();renderPlace();layoutPins();
+ renderProfile();renderFilters();renderGrid();renderReels();renderChips();renderPlace();layoutPins();
+}
+function renderReels(){
+ const el=$('#reels');if(!el)return;const R=window.REELS||[];
+ const badge=b=>b==='ai'?`<span class="rbadge ai">${T('aiTag')}</span>`:b==='voice'?`<span class="rbadge vo">${T('aiVoiceTag')}</span>`:'';
+ const lab=k=>k==='tiktok'?'TikTok':k==='youtube'?'YouTube':T('filmLink');
+ el.innerHTML=R.map((r,i)=>`<article class="reel" style="animation-delay:${i*60}ms">
+  <div class="ph"><img loading="lazy" src="${r.poster}" alt="${r.t[lang]}" width="540" height="960"><span class="rdur">${r.dur}</span></div>
+  <div class="tx">${badge(r.badge)}<h3>${r.t[lang]}</h3><p>${r.d[lang]}</p>
+   <div class="lk">${r.links.map(l=>`<a href="${l.u}" target="_blank" rel="noopener">${lab(l.k)}</a>`).join('')}</div>
+  </div></article>`).join('');
 }
 function renderProfile(){
  const t=I[lang];
@@ -305,4 +315,5 @@ openFromHash();
 
 
 document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.pc');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}});
+
 

@@ -260,3 +260,24 @@ html[dir=ltr] .tl .y{text-align:left}
   .nav.open .links a:not(.cta){display:block;padding:12px;font-size:1rem}
   .nav.open .links .cta{margin:8px 0 0;text-align:center}
 }
+
+/* ---- social reels (28 Dec 2026) ---- */
+.reels{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:20px}
+.reel{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.012));transition:transform .4s var(--ease),box-shadow .4s,border-color .3s;animation:popin .55s var(--ease) both}
+.reel:hover{transform:translateY(-5px);border-color:rgba(53,220,255,.45);box-shadow:0 18px 44px rgba(6,9,20,.55)}
+.reel .ph{position:relative;aspect-ratio:9/16;overflow:hidden;background:#0b1128}
+.reel .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s var(--ease)}
+.reel:hover .ph img{transform:scale(1.06)}
+.reel .ph::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(6,9,20,0) 52%,rgba(6,9,20,.8))}
+.reel .rdur{position:absolute;inset-inline-end:10px;bottom:10px;z-index:2;font:600 .76rem var(--fb);color:#fff;background:rgba(6,9,20,.74);border:1px solid var(--line);border-radius:99px;padding:3px 9px;backdrop-filter:blur(6px)}
+.reel .rbadge{align-self:flex-start;font:600 .68rem var(--fb);border-radius:99px;padding:3px 10px;margin-bottom:2px;letter-spacing:.01em}
+.reel .rbadge.ai{color:#050816;background:linear-gradient(120deg,var(--cy),var(--vi));box-shadow:0 6px 18px rgba(53,220,255,.25)}
+.reel .rbadge.vo{color:var(--mut);background:rgba(255,255,255,.06);border:1px solid var(--line)}
+.reel .tx{display:flex;flex-direction:column;gap:8px;flex:1;padding:15px 15px 17px}
+.reel h3{font-size:1.02rem}
+.reel p{flex:1;font-size:.88rem;line-height:1.62;color:var(--mut)}
+.reel .lk{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.reel .lk a{font:600 .8rem var(--fb);color:var(--tx);text-decoration:none;background:var(--glass);border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:6px 13px;transition:border-color .2s,box-shadow .2s,transform .2s}
+.reel .lk a:hover{border-color:var(--cy);box-shadow:0 8px 24px rgba(53,220,255,.25);transform:translateY(-1px)}
+@media(max-width:640px){.reels{grid-template-columns:repeat(2,1fr);gap:12px}.reel{border-radius:16px}.reel .tx{padding:11px 11px 13px;gap:6px}.reel h3{font-size:.92rem}.reel p{font-size:.79rem;line-height:1.55}.reel .lk a{font-size:.74rem;padding:5px 10px}}
+@media(max-width:360px){.reels{grid-template-columns:1fr}}

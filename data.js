@@ -320,3 +320,42 @@ window.VMETA = Object.assign(window.VMETA||{}, {'1257971493':{w:720,h:1280},'125
 /* display order: top of the grid first (strongest work first, types mixed, branding never leads) */
 window.DISPLAY_ORDER = ["marei", "etimad", "sama", "financial-academy", "ivory", "founding-day", "lamah", "holiday-best", "toon", "shorts-2d", "map3d", "character-collage", "e-and", "stc", "tvtc", "afaq", "ipa-discover", "kku", "brand-qamar", "ai-id", "child-protection", "brand-fryday", "qatar-heritage", "scfba", "gaming-idents", "brand-sirma", "ipa-change", "cenomi", "brand-sokkar", "english-learning", "islam-web", "brand-room9", "ipa-social", "fruit-benefits", "brand-hibr", "socpa", "paper-texture", "brand-tabla", "moe", "labor-culture", "brand-thinlayer", "seu", "atom", "brand-citrus", "taqeem", "kids-interactive", "brand-naar", "judicial-training", "fozan", "ipa", "salam", "know-ademy", "avatar", "knowledgecity", "content-development"];
 window.PROJECTS.sort((a,b)=>{const O=window.DISPLAY_ORDER;const i=O.indexOf(a.id),j=O.indexOf(b.id);return (i<0?1e9:i)-(j<0?1e9:j)});
+
+/* Social reels — short vertical films made for his own accounts (28 Dec 2026) */
+window.REELS=[
+{id:'reel-ai',poster:'reel-ai.webp?v=20261228a',dur:'1:20',badge:'ai',
+ t:{ar:'الأداة في إيد مين؟',en:'Whose hand is the tool in?'},
+ d:{ar:'شركة بتستبدل الناس بزرار بتطلع شغل يبان حلو من بعيد ووحش لما تقرّب، ونفس الأداة في إيد مصمم بتطلع شغل كويس. أنيميشن شخصيات وإخراج فني كامل في ٨٠ ثانية.',
+    en:'A company that replaces its people with a button gets work that looks fine from far away and falls apart up close; the same tool in a designer\u2019s hands delivers. Character animation and full art direction in 80 seconds.'},
+ links:[{k:'tiktok',u:'https://www.tiktok.com/@nadeem.hosni/video/7722531277773081864'}]},
+{id:'reel-cairo',poster:'reel-cairo.webp?v=20261228a',dur:'1:12',badge:'voice',
+ t:{ar:'تحت رجلك',en:'Under your feet'},
+ d:{ar:'ست مدن تحت رجلك في نفس المكان: القاهرة من حصن بابليون لحد شوارع النهارده، طبقة ورا طبقة. كولاج ورقي اتحرك بإيدي، من غير أي صورة AI.',
+    en:'Six cities under your feet in the same place: Cairo from the Babylon Fortress to today\u2019s streets, layer over layer. A paper collage animated by hand, with no AI imagery.'},
+ links:[{k:'tiktok',u:'https://www.tiktok.com/@nadeem.hosni/video/7722544437615676679'},{k:'youtube',u:'https://www.youtube.com/shorts/dXJ-9ptONWc'}]},
+{id:'reel-football',poster:'reel-football.webp?v=20261228a',dur:'1:27',badge:'ai',
+ t:{ar:'الكورة أبيض وأسود ليه؟',en:'Why is the ball black and white?'},
+ d:{ar:'حاجتين بنشوفهم كل ماتش وعمرنا ما سألنا عنهم: ليه الكورة أبيض وأسود، والفازلين اللي على حواجب حارس المرمى. معلومة عامة متحوّلة لفيلم سريع بإيقاع وأرقام على الشاشة.',
+    en:'Two things we see every match and never ask about: why the ball is black and white, and the vaseline on a goalkeeper\u2019s eyebrows. A general fact turned into a fast film with rhythm and numbers on screen.'},
+ links:[{k:'tiktok',u:'https://www.tiktok.com/@nadeem.hosni/video/7723674579750685960'},{k:'youtube',u:'https://www.youtube.com/watch?v=DJ4Eam_LWR8'}]},
+{id:'reel-coffee',poster:'reel-coffee.webp?v=20261228a',dur:'1:07',badge:'ai',
+ t:{ar:'القهوة مش طاقة',en:'Coffee is not energy'},
+ d:{ar:'القهوة بتخبّي التعب مش بتشيله، والفنجان اللي بعد الضهر سلفة من نوم الليل. مشاهد مولّدة وموشن جرافيك بيشرحوا فكرة علمية في دقيقة.',
+    en:'Coffee hides tiredness instead of removing it, and the afternoon cup is a loan from tonight\u2019s sleep. Generated shots and motion graphics explain a piece of science in one minute.'},
+ links:[{k:'tiktok',u:'https://www.tiktok.com/@nadeem.hosni/video/7722902657723043079'},{k:'youtube',u:'https://www.youtube.com/shorts/B3WUkInCujs'}]},
+{id:'reel-battery',poster:'reel-battery.webp?v=20261228a',dur:'1:18',badge:'ai',
+ t:{ar:'بطارية الموبايل',en:'Your phone battery'},
+ d:{ar:'الحرارة والوقوف على ١٠٠٪ هما اللي بيخرّبوا البطارية، مش كتر الاستخدام، و٣ حاجات تتعمل من بكرة. معلومة تقنية متحوّلة لفيلم قصير لهوك وحل.',
+    en:'Heat and sitting at 100% are what wear a phone battery out, not heavy use, plus three things to do from tomorrow. A tech fact shaped into a short film with a hook and a fix.'},
+ links:[{k:'tiktok',u:'https://www.tiktok.com/@nadeem.hosni/video/7724058255982562568'},{k:'youtube',u:'https://www.youtube.com/shorts/H6GW7lmeK28'}]},
+{id:'reel-parenting',poster:'reel-parenting.webp?v=20261228a',dur:'1:06',badge:'voice',
+ t:{ar:'التربية مش كلها من المدرسة',en:'Raising a child is not all the school\u2019s job'},
+ d:{ar:'المدرسة بتعلّم وبتربّي، بس الأساس بيتحط في البيت: متابعة وحدود من غير ما تدخل في خصوصية الطفل. ستايل فلات بخطوط، والتحريك بسيط ومتزامن مع الكلام.',
+    en:'School teaches and raises, but the foundation is laid at home: supervision and boundaries without invading a child\u2019s privacy. Flat line style, kept simple and in sync with the voice.'},
+ links:[{k:'tiktok',u:'https://www.tiktok.com/@nadeem.hosni/video/7722544825937022215'},{k:'youtube',u:'https://www.youtube.com/shorts/xMa9WEMAQSc'}]},
+{id:'reel-paper',poster:'reel-paper.webp?v=20261228a',dur:'1:48',badge:'voice',
+ t:{ar:'الورقة على الشاشة',en:'Paper on screen'},
+ d:{ar:'خمس طرق تظهر بيها ورقة على الشاشة في الموشن جرافيك: لوحدها، ورق بيتطبق في ورقة واحدة، صفحة بتظهر مرة واحدة، ومحتوى بيطبع سطر سطر. ورقة حقيقية بملمس وظل، والحركة متزامنة مع كل جملة.',
+    en:'Five ways a sheet of paper arrives on screen in motion graphics: alone, sheets merging into one, a full page appearing at once, content printing line by line. Real textured paper, motion synced to every line.'},
+ links:[{k:'file',u:'reel-paper.mp4?v=20261228a'}]}
+];
