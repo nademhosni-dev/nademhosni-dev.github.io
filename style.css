@@ -281,3 +281,6 @@ html[dir=ltr] .tl .y{text-align:left}
 .reel .lk a:hover{border-color:var(--cy);box-shadow:0 8px 24px rgba(53,220,255,.25);transform:translateY(-1px)}
 @media(max-width:640px){.reels{grid-template-columns:repeat(2,1fr);gap:12px}.reel{border-radius:16px}.reel .tx{padding:11px 11px 13px;gap:6px}.reel h3{font-size:.92rem}.reel p{font-size:.79rem;line-height:1.55}.reel .lk a{font-size:.74rem;padding:5px 10px}}
 @media(max-width:360px){.reels{grid-template-columns:1fr}}
+
+/* download button (28 Dec 2026) */
+.btn .ftag{font:700 .62rem var(--fb);letter-spacing:.06em;padding:2px 6px;border-radius:6px;background:rgba(255,255,255,.14);margin-inline-start:2px}
