@@ -315,11 +315,21 @@ window.PROJECTS.push({featured:true,id:'marei',tag:'series',
      ar:"شخصية واحدة وعالم واحد ومشهد واحد في كل حلقة. الحلقة الأولى مرعي وهو بيحاول يعدّي من بوابة المترو، والتانية الرحلة نفسها والناس اللي فيها. نفس الشكل ونفس المدينة، وكل حلقة جديدة بتنضم للكارت ده مش بتعمل كارت جديد."},
 });
 
+/* long-form true stories: one card, every long film joins it */
+window.PROJECTS.push({featured:true,id:'real-stories',tag:'series',
+  thumb:'real-stories-cover.jpg', videos:['yt:nQTt3iA0Coc'], country:'eg',
+  t:{en:'Real Stories',ar:'قصص حقيقية'},
+  a:{en:'A long-form line of true stories: each film takes a real event that sounds invented and tells it straight. It opens with U-1206, a German submarine in 1945 that sank because of its own toilet.',
+     ar:'خط محتوى طويل بيحكي قصص حقيقية: كل فيلم بياخد حادثة حصلت فعلًا وبتسمعها كأنها مألّفة، وبيحكيها بجدية. بيبدأ بـ U-1206، غواصة ألمانية سنة ١٩٤٥ غرقت بسبب حمامها.'},
+  s:{en:'Six and a half minutes, cut as suspense: it gives the ending away in the first twenty seconds, then spends the rest answering how. Script, design and animation made here, with the pacing of a short film rather than a clip. Every new long film joins this card instead of starting a new one.',
+     ar:'ست دقايق ونص، متقطّعة كفيلم تشويق: بتقول النهاية في أول عشرين ثانية، والباقي كله بيرد على «إزاي». الكتابة والتصميم والأنيميشن اتعملوا هنا، بإيقاع فيلم قصير مش مقطع. وكل فيلم طويل جديد بينضم للكارت ده بدل ما يعمل كارت لوحده.'},
+});
+
 /* vertical films play tall in the modal */
 window.VMETA = Object.assign(window.VMETA||{}, {'1257971493':{w:720,h:1280},'1257971526':{w:720,h:1280}});
 
 /* display order: top of the grid first (strongest work first, types mixed, branding never leads) */
-window.DISPLAY_ORDER = ["marei", "etimad", "sama", "financial-academy", "ivory", "founding-day", "lamah", "holiday-best", "toon", "shorts-2d", "map3d", "character-collage", "e-and", "stc", "tvtc", "afaq", "ipa-discover", "kku", "ai-id", "child-protection", "qatar-heritage", "scfba", "gaming-idents", "brand-sirma", "ipa-change", "cenomi", "english-learning", "islam-web", "brand-room9", "ipa-social", "fruit-benefits", "brand-hibr", "socpa", "paper-texture", "moe", "labor-culture", "brand-thinlayer", "seu", "atom", "taqeem", "kids-interactive", "judicial-training", "fozan", "ipa", "salam", "know-ademy", "avatar", "knowledgecity", "content-development"];
+window.DISPLAY_ORDER = ["marei", "real-stories", "etimad", "sama", "financial-academy", "ivory", "founding-day", "lamah", "holiday-best", "toon", "shorts-2d", "map3d", "character-collage", "e-and", "stc", "tvtc", "afaq", "ipa-discover", "kku", "ai-id", "child-protection", "qatar-heritage", "scfba", "gaming-idents", "brand-sirma", "ipa-change", "cenomi", "english-learning", "islam-web", "brand-room9", "ipa-social", "fruit-benefits", "brand-hibr", "socpa", "paper-texture", "moe", "labor-culture", "brand-thinlayer", "seu", "atom", "taqeem", "kids-interactive", "judicial-training", "fozan", "ipa", "salam", "know-ademy", "avatar", "knowledgecity", "content-development"];
 window.PROJECTS.sort((a,b)=>{const O=window.DISPLAY_ORDER;const i=O.indexOf(a.id),j=O.indexOf(b.id);return (i<0?1e9:i)-(j<0?1e9:j)});
 
 /* Social reels — short vertical films made for his own accounts (28 Dec 2026) */

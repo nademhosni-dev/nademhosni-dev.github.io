@@ -132,7 +132,8 @@ let curP=null;
 function setVideo(id,v){
  const meta=window.VMETA&&window.VMETA[id];
  const el=$('#player');el.className='player'+(meta&&meta.h>meta.w?' tall':'');
- el.innerHTML=`<iframe src="https://player.vimeo.com/video/${String(id).split(':')[0]}?${String(id).includes(':')?'h='+String(id).split(':')[1]+'&':''}dnt=1&autoplay=1&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${curP.t[lang]}"></iframe>`;
+ if(String(id).startsWith('yt:')){el.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${String(id).slice(3)}?rel=0&modestbranding=1&autoplay=1" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen title="${curP.t[lang]}"></iframe>`;}
+ else el.innerHTML=`<iframe src="https://player.vimeo.com/video/${String(id).split(':')[0]}?${String(id).includes(':')?'h='+String(id).split(':')[1]+'&':''}dnt=1&autoplay=1&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${curP.t[lang]}"></iframe>`;
  $$('#vtabs button').forEach((b,i)=>b.classList.toggle('on',i===v));
 }
 function setGif(src,v){
@@ -315,5 +316,6 @@ openFromHash();
 
 
 document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.pc');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}});
+
 
 
