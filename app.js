@@ -311,7 +311,7 @@ requestAnimationFrame(frame);
 if(WP!==null)setTimeout(()=>{document.documentElement.style.scrollBehavior='auto';$('#world').scrollIntoView()},100);
 
 /* deep links: /#p=<project-id> opens that project */
-function openFromHash(){const m=location.hash.match(/^#p=(.+)$/);if(!m)return;const id=decodeURIComponent(m[1]);if(P.some(p=>p.id===id))openProject(id)}
+function openFromHash(){if(location.hash==='#social'){if(P.some(p=>p.id==='social-media'))openProject('social-media');return}const m=location.hash.match(/^#p=(.+)$/);if(!m)return;const id=decodeURIComponent(m[1]);if(P.some(p=>p.id===id))openProject(id)}
 addEventListener('hashchange',openFromHash);
 openFromHash();
 })();
