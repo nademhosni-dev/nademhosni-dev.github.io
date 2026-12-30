@@ -328,18 +328,18 @@ window.PROJECTS.push({featured:true,id:'real-stories',tag:'series',
 /* social media: one card for every reel and animated story published on TikTok / YouTube */
 window.PROJECTS.push({featured:true,id:'social-media',tag:'motion',
   thumb:'social-cover.jpg',
-  videos:['yt:jS9yCsVefWo','yt:gprviSbQdGo','yt:DZGWcNCxNKk','yt:zuACpGB0r2E','yt:dXJ-9ptONWc','yt:DJ4Eam_LWR8','yt:B3WUkInCujs','yt:H6GW7lmeK28','yt:xMa9WEMAQSc','file:reel-paper.mp4?v=20261228a','tt:7722531277773081864'],
+  videos:['yt:WZG2DTQrua4','yt:jS9yCsVefWo','yt:gprviSbQdGo','yt:DZGWcNCxNKk','yt:zuACpGB0r2E','yt:dXJ-9ptONWc','yt:DJ4Eam_LWR8','yt:B3WUkInCujs','yt:H6GW7lmeK28','yt:xMa9WEMAQSc','file:reel-paper.mp4?v=20261228a','tt:7722531277773081864'],
   country:'eg',
   t:{en:'Social Media Work',ar:'شغل سوشيال ميديا'},
-  a:{en:'Reels and animated stories made for my own accounts: one idea per film, twelve to ninety seconds, published on TikTok and YouTube. Written, designed and animated here, then released.',
-     ar:'ريلز وستوريهات متحركة على حساباتي: فكرة واحدة في كل فيلم، من ١٢ لـ٩٠ ثانية، بتنزل على تيك توك ويوتيوب. مكتوبة ومصممة ومتحرّكة هنا، وبعدين بتنشر.'},
-  s:{en:'The card opens with the newest: a board dive held as one clean arc down into the water, a phone habit that eats an hour and feels like rest, one mosquito that ruins a whole night, and a microbus argument where nobody is wrong. Before them: Cairo under your feet, why the ball is black and white, coffee that hides tiredness, a phone battery, school and parenting, and a sheet of paper on screen. Every new reel or story joins this card.',
-     ar:'الكارت بيفتح بالأحدث: غطسة من فوق اللوح بقوس واحد نضيف لحد الماية، وعادة موبايل بتاخد ساعة وإنت فاكرها راحة، وناموسة واحدة بتخرّب ليلة كاملة، ومشاجرة ميكروباص محدش فيها غلطان. وقبلهم: القاهرة تحت رجلك، وليه الكورة أبيض وأسود، والقهوة اللي بتخبّي التعب، وبطارية الموبايل، والمدرسة والتربية، وورقة على الشاشة. وكل ريل أو ستوري جديد بينضم للكارت ده.'},
+  a:{en:'Reels and animated stories made for my own accounts: one idea per film, twelve seconds to three minutes, published on TikTok and YouTube. Written, designed and animated here, then released.',
+     ar:'ريلز وستوريهات متحركة على حساباتي: فكرة واحدة في كل فيلم، من ١٢ ثانية لـ٣ دقايق، بتنزل على تيك توك ويوتيوب. مكتوبة ومصممة ومتحرّكة هنا، وبعدين بتنشر.'},
+  s:{en:'The card opens with the newest: Beit El-Sett Wasila, a Cairo house more than 360 years old that history forgot, then a board dive held as one clean arc down into the water, a phone habit that eats an hour and feels like rest, one mosquito that ruins a whole night, and a microbus argument where nobody is wrong. Before them: Cairo under your feet, why the ball is black and white, coffee that hides tiredness, a phone battery, school and parenting, and a sheet of paper on screen. Every new reel or story joins this card.',
+     ar:'الكارت بيفتح بالأحدث: بيت الست وسيلة، بيت في القاهرة عمره أكتر من ٣٦٠ سنة ومفيش عنها كلمة في التاريخ، وبعده غطسة من فوق اللوح بقوس واحد نضيف لحد الماية، وعادة موبايل بتاخد ساعة وإنت فاكرها راحة، وناموسة واحدة بتخرّب ليلة كاملة، ومشاجرة ميكروباص محدش فيها غلطان. وقبلهم: القاهرة تحت رجلك، وليه الكورة أبيض وأسود، والقهوة اللي بتخبّي التعب، وبطارية الموبايل، والمدرسة والتربية، وورقة على الشاشة. وكل ريل أو ستوري جديد بينضم للكارت ده.'},
 });
 
 /* vertical films play tall in the modal */
 window.VMETA = Object.assign(window.VMETA||{}, {'1257971493':{w:720,h:1280},'1257971526':{w:720,h:1280}});
-window.VMETA = Object.assign(window.VMETA||{}, {'yt:jS9yCsVefWo':{w:720,h:1280},'yt:gprviSbQdGo':{w:720,h:1280},'yt:DZGWcNCxNKk':{w:720,h:1280},'yt:zuACpGB0r2E':{w:720,h:1280},'yt:dXJ-9ptONWc':{w:720,h:1280},'yt:DJ4Eam_LWR8':{w:720,h:1280},'yt:B3WUkInCujs':{w:720,h:1280},'yt:H6GW7lmeK28':{w:720,h:1280},'yt:xMa9WEMAQSc':{w:720,h:1280},'file:reel-paper.mp4?v=20261228a':{w:720,h:1280},'tt:7722531277773081864':{w:720,h:1280}});
+window.VMETA = Object.assign(window.VMETA||{}, {'yt:WZG2DTQrua4':{w:720,h:1280},'yt:jS9yCsVefWo':{w:720,h:1280},'yt:gprviSbQdGo':{w:720,h:1280},'yt:DZGWcNCxNKk':{w:720,h:1280},'yt:zuACpGB0r2E':{w:720,h:1280},'yt:dXJ-9ptONWc':{w:720,h:1280},'yt:DJ4Eam_LWR8':{w:720,h:1280},'yt:B3WUkInCujs':{w:720,h:1280},'yt:H6GW7lmeK28':{w:720,h:1280},'yt:xMa9WEMAQSc':{w:720,h:1280},'file:reel-paper.mp4?v=20261228a':{w:720,h:1280},'tt:7722531277773081864':{w:720,h:1280}});
 
 /* display order: top of the grid first (strongest work first, types mixed, branding never leads) */
 window.DISPLAY_ORDER = ["marei", "real-stories", "social-media", "etimad", "sama", "financial-academy", "ivory", "founding-day", "lamah", "holiday-best", "toon", "shorts-2d", "map3d", "character-collage", "e-and", "stc", "tvtc", "afaq", "ipa-discover", "kku", "ai-id", "child-protection", "qatar-heritage", "scfba", "gaming-idents", "brand-sirma", "ipa-change", "cenomi", "english-learning", "islam-web", "brand-room9", "ipa-social", "fruit-benefits", "brand-hibr", "socpa", "paper-texture", "moe", "labor-culture", "brand-thinlayer", "seu", "atom", "taqeem", "kids-interactive", "judicial-training", "fozan", "ipa", "salam", "know-ademy", "avatar", "knowledgecity", "content-development"];
@@ -347,6 +347,11 @@ window.PROJECTS.sort((a,b)=>{const O=window.DISPLAY_ORDER;const i=O.indexOf(a.id
 
 /* Social reels — short vertical films made for his own accounts (28 Dec 2026) */
 window.REELS=[
+{id:'reel-wasila',poster:'reel-wasila.webp?v=20261230a',dur:'3:22',badge:'ai',
+ t:{ar:'بيت الست وسيلة',en:'Beit El-Sett Wasila'},
+ d:{ar:'بيت في القاهرة عمره أكتر من ٣٦٠ سنة، كل الناس تعرفه باسم «الست وسيلة» ومفيش عنها كلمة واحدة في التاريخ. اللي بنى البيت كتب اسمه على الخشب جوّه، واللي سكنته اسمها على لافتة برّه، والفيلم بيدوّر في الاتنين. ٣:٢٢ على تيك توك ويوتيوب.',
+    en:'A Cairo house more than 360 years old that everyone knows as Beit El-Sett Wasila, and that history does not mention once. The man who built it wrote his name on the wood inside; the woman who lived in it has her name on a plaque outside. A 3:22 film that follows both.'},
+ links:[{k:'tiktok',u:'https://www.tiktok.com/@nadeem.hosni/video/7725166239433198855'},{k:'youtube',u:'https://www.youtube.com/watch?v=WZG2DTQrua4'}]},
 {id:'reel-ai',poster:'reel-ai.webp?v=20261228a',dur:'1:20',badge:'ai',
  t:{ar:'الأداة في إيد مين؟',en:'Whose hand is the tool in?'},
  d:{ar:'شركة بتستبدل الناس بزرار بتطلع شغل يبان حلو من بعيد ووحش لما تقرّب، ونفس الأداة في إيد مصمم بتطلع شغل كويس. أنيميشن شخصيات وإخراج فني كامل في ٨٠ ثانية.',
