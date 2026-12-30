@@ -325,11 +325,24 @@ window.PROJECTS.push({featured:true,id:'real-stories',tag:'series',
      ar:'ست دقايق ونص، متقطّعة كفيلم تشويق: بتقول النهاية في أول عشرين ثانية، والباقي كله بيرد على «إزاي». الكتابة والتصميم والأنيميشن اتعملوا هنا، بإيقاع فيلم قصير مش مقطع. وكل فيلم طويل جديد بينضم للكارت ده بدل ما يعمل كارت لوحده.'},
 });
 
+/* social media: one card for every reel and animated story published on TikTok / YouTube */
+window.PROJECTS.push({featured:true,id:'social-media',tag:'motion',
+  thumb:'social-cover.jpg',
+  videos:['yt:gprviSbQdGo','yt:DZGWcNCxNKk','yt:zuACpGB0r2E','yt:dXJ-9ptONWc','yt:DJ4Eam_LWR8','yt:B3WUkInCujs','yt:H6GW7lmeK28','yt:xMa9WEMAQSc','file:reel-paper.mp4?v=20261228a','tt:7722531277773081864'],
+  country:'eg',
+  t:{en:'Social Media Work',ar:'شغل سوشيال ميديا'},
+  a:{en:'Reels and animated stories made for my own accounts: one idea per film, twelve to ninety seconds, published on TikTok and YouTube. Written, designed and animated here, then released.',
+     ar:'ريلز وستوريهات متحركة على حساباتي: فكرة واحدة في كل فيلم، من ١٢ لـ٩٠ ثانية، بتنزل على تيك توك ويوتيوب. مكتوبة ومصممة ومتحرّكة هنا، وبعدين بتنشر.'},
+  s:{en:'The card opens with the newest: a phone habit that eats an hour and feels like rest, one mosquito that ruins a whole night, and a microbus argument where nobody is wrong. Before them: Cairo under your feet, why the ball is black and white, coffee that hides tiredness, a phone battery, school and parenting, and a sheet of paper on screen. Every new reel or story joins this card.',
+     ar:'الكارت بيفتح بالأحدث: عادة موبايل بتاخد ساعة وإنت فاكرها راحة، وناموسة واحدة بتخرّب ليلة كاملة، ومشاجرة ميكروباص محدش فيها غلطان. وقبلهم: القاهرة تحت رجلك، وليه الكورة أبيض وأسود، والقهوة اللي بتخبّي التعب، وبطارية الموبايل، والمدرسة والتربية، وورقة على الشاشة. وكل ريل أو ستوري جديد بينضم للكارت ده.'},
+});
+
 /* vertical films play tall in the modal */
 window.VMETA = Object.assign(window.VMETA||{}, {'1257971493':{w:720,h:1280},'1257971526':{w:720,h:1280}});
+window.VMETA = Object.assign(window.VMETA||{}, {'yt:gprviSbQdGo':{w:720,h:1280},'yt:DZGWcNCxNKk':{w:720,h:1280},'yt:zuACpGB0r2E':{w:720,h:1280},'yt:dXJ-9ptONWc':{w:720,h:1280},'yt:DJ4Eam_LWR8':{w:720,h:1280},'yt:B3WUkInCujs':{w:720,h:1280},'yt:H6GW7lmeK28':{w:720,h:1280},'yt:xMa9WEMAQSc':{w:720,h:1280},'file:reel-paper.mp4?v=20261228a':{w:720,h:1280},'tt:7722531277773081864':{w:720,h:1280}});
 
 /* display order: top of the grid first (strongest work first, types mixed, branding never leads) */
-window.DISPLAY_ORDER = ["marei", "real-stories", "etimad", "sama", "financial-academy", "ivory", "founding-day", "lamah", "holiday-best", "toon", "shorts-2d", "map3d", "character-collage", "e-and", "stc", "tvtc", "afaq", "ipa-discover", "kku", "ai-id", "child-protection", "qatar-heritage", "scfba", "gaming-idents", "brand-sirma", "ipa-change", "cenomi", "english-learning", "islam-web", "brand-room9", "ipa-social", "fruit-benefits", "brand-hibr", "socpa", "paper-texture", "moe", "labor-culture", "brand-thinlayer", "seu", "atom", "taqeem", "kids-interactive", "judicial-training", "fozan", "ipa", "salam", "know-ademy", "avatar", "knowledgecity", "content-development"];
+window.DISPLAY_ORDER = ["marei", "real-stories", "social-media", "etimad", "sama", "financial-academy", "ivory", "founding-day", "lamah", "holiday-best", "toon", "shorts-2d", "map3d", "character-collage", "e-and", "stc", "tvtc", "afaq", "ipa-discover", "kku", "ai-id", "child-protection", "qatar-heritage", "scfba", "gaming-idents", "brand-sirma", "ipa-change", "cenomi", "english-learning", "islam-web", "brand-room9", "ipa-social", "fruit-benefits", "brand-hibr", "socpa", "paper-texture", "moe", "labor-culture", "brand-thinlayer", "seu", "atom", "taqeem", "kids-interactive", "judicial-training", "fozan", "ipa", "salam", "know-ademy", "avatar", "knowledgecity", "content-development"];
 window.PROJECTS.sort((a,b)=>{const O=window.DISPLAY_ORDER;const i=O.indexOf(a.id),j=O.indexOf(b.id);return (i<0?1e9:i)-(j<0?1e9:j)});
 
 /* Social reels — short vertical films made for his own accounts (28 Dec 2026) */

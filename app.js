@@ -133,6 +133,8 @@ function setVideo(id,v){
  const meta=window.VMETA&&window.VMETA[id];
  const el=$('#player');el.className='player'+(meta&&meta.h>meta.w?' tall':'');
  if(String(id).startsWith('yt:')){el.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${String(id).slice(3)}?rel=0&modestbranding=1&autoplay=1" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen title="${curP.t[lang]}"></iframe>`;}
+ else if(String(id).startsWith('tt:')){el.innerHTML=`<iframe src="https://www.tiktok.com/embed/v2/${String(id).slice(3)}" allow="autoplay; fullscreen; encrypted-media" allowfullscreen title="${curP.t[lang]}"></iframe>`;}
+ else if(String(id).startsWith('file:')){el.innerHTML=`<video src="${String(id).slice(5)}" controls autoplay playsinline style="width:100%;height:100%;object-fit:contain;background:#000"></video>`;}
  else el.innerHTML=`<iframe src="https://player.vimeo.com/video/${String(id).split(':')[0]}?${String(id).includes(':')?'h='+String(id).split(':')[1]+'&':''}dnt=1&autoplay=1&title=0&byline=0&portrait=0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${curP.t[lang]}"></iframe>`;
  $$('#vtabs button').forEach((b,i)=>b.classList.toggle('on',i===v));
 }
